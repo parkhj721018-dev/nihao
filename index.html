@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중국 유학·중국 대학원 유학 | 니하오유학</title>
+<meta name="description" content="1999년부터 베이징 현지에서 함께한 중국 유학 전문. 2027학년도 석·박사 입학요강과 마감일을 매일 확인해 정리하고, 학교 선정부터 원서·비자까지 상담합니다.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= 상단 D-DAY 알림 바 ================= -->
+<div class="daybar" id="daybar">
+  <div class="daybar-in">
+    <span class="daybar-label"><i></i>마감 임박</span>
+    <div class="rot" aria-live="polite">
+      <a class="rot-item is-on" href="#deadlines">
+        <span class="dd" data-date="2026-12-03"></span>
+        <span class="rot-t">HSK 12월 IBT 접수 마감 · 12월 3일(목) 자정</span>
+      </a>
+      <a class="rot-item" href="#deadlines">
+        <span class="dd" data-date="2026-12-10"></span>
+        <span class="rot-t">복단대 석·박사 1차 접수 마감 · 12월 10일</span>
+      </a>
+      <a class="rot-item" href="#deadlines">
+        <span class="dd" data-date="2026-12-25"></span>
+        <span class="rot-t">베이징대(본과) 접수 마감 · 12월 25일</span>
+      </a>
+      <a class="rot-item" href="#deadlines">
+        <span class="dd" data-date="2027-01-25"></span>
+        <span class="rot-t">베이징사범대 CSC 장학금 마감 · 2027년 1월 25일</span>
+      </a>
+    </div>
+    <a class="daybar-link" href="#deadlines">2027 마감 일정 전체 <span aria-hidden="true">→</span></a>
+    <button class="daybar-x" id="daybarClose" type="button" aria-label="알림 닫기">✕</button>
+  </div>
+</div>
+
+<!-- ================= 헤더 ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="니하오유학 홈">
+      <span class="brand-mark" aria-hidden="true">你好</span>
+      <span class="brand-text">
+        <strong>니하오유학</strong>
+        <small>1999 · BEIJING</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#deadlines">석·박사 입학요강</a>
+      <a href="#courses">학부·어학연수</a>
+      <a href="#channels">카페·블로그</a>
+      <a href="#about">회사 소개</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="언어 선택">
+        <button type="button" class="lang-btn is-active" aria-pressed="true">KR <span>한국어</span></button>
+        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-navy btn-sm header-cta" href="#consult">상담 신청</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#deadlines">석·박사 입학요강</a>
+    <a href="#courses">학부·어학연수</a>
+    <a href="#channels">카페·블로그</a>
+    <a href="#about">회사 소개</a>
+    <a href="#consult">상담 신청</a>
+  </div>
+</header>
+
+<!-- ================= 히어로 ================= -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="assets/hero-banner.png" width="1492" height="941" alt="베이징 캠퍼스의 전통 문 — 니하오유학 중국 유학 상담">
+  </div>
+  <div class="hero-veil"></div>
+  <span class="hero-ghost" aria-hidden="true">1999</span>
+
+  <div class="wrap hero-in">
+    <p class="eyebrow eyebrow-light">니하오유학 1999</p>
+    <h1>1999년부터 베이징 현지에서<br>함께한 중국 유학 전문</h1>
+    <p class="hero-lead">중국 대학·대학원 유학,<br class="only-mobile"> 입학요강 확인부터 상담까지 한 곳에서</p>
+    <p class="hero-sub">2027학년도 석·박사 모집요강을 베이징 소재 대학에서 매일 확인해 한국어로 정리합니다. 학교 선택부터 서류 준비, 원서 제출, 비자까지 중국과 한국 양쪽 사무소에서 함께합니다.</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#deadlines">2027 석·박사 입학요강 보기</a>
+      <a class="btn btn-ghost" href="#consult">상담 신청하기</a>
+      <a class="hero-link" href="https://cafe.naver.com/nihaouhak01" target="_blank" rel="noopener">카페에서 요강 전체 보기 <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <ul class="hero-facts">
+      <li>모든 마감일은 학교 공식 유학생 입학 페이지에서 확인해 기준일과 함께 표기합니다</li>
+      <li>중국 베이징 · 한국, 두 곳에서 직접 상담합니다</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 과정 카드 4 ================= -->
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="course-grid">
+
+      <article class="course-card">
+        <span class="cc-no">01</span>
+        <p class="cc-tag">EARLY STUDY</p>
+        <h3>초·중·고 조기유학</h3>
+        <p class="cc-desc">중국 초·중·고 입학요강과 기숙사, 현지 생활까지 함께 준비합니다.</p>
+        <a class="cc-link" href="#consult">상담으로 알아보기 <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="course-card">
+        <span class="cc-no">02</span>
+        <p class="cc-tag">UNDERGRADUATE</p>
+        <h3>명문대 본과·북경대 예과</h3>
+        <p class="cc-desc">고등학교 졸업 후 중국 대학 본과 진학과 베이징대 예과 과정을 안내합니다.</p>
+        <a class="cc-link" href="#consult">상담으로 알아보기 <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="course-card">
+        <span class="cc-no">03</span>
+        <p class="cc-tag">GRADUATE · CSC</p>
+        <h3>석·박사·CSC 장학금</h3>
+        <p class="cc-desc">2027학년도 석·박사 요강과 대학별 마감일, 중국정부장학금 조건을 정리했습니다.</p>
+        <a class="cc-link" href="#deadlines">마감일 표 보기 <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="course-card is-soon">
+        <span class="cc-no">04</span>
+        <p class="cc-tag">INBOUND <em class="soon-badge">준비중</em></p>
+        <h3>한국 유학</h3>
+        <p class="cc-desc">중국·영어권 학생을 위한 한국 대학 입학 안내를 준비하고 있습니다.</p>
+        <span class="cc-link is-disabled">준비 중 · <span class="zh">准备中</span> · Coming soon</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= 마감일 표 ================= -->
+<section class="section deadlines" id="deadlines">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">2027 ADMISSIONS</p>
+      <h2>지금 확인해야 할 2027학년도 마감</h2>
+      <div class="sec-head-row">
+        <p class="sec-sub">표의 첫 날짜가 그 학교에서 가장 먼저 닫히는 문입니다. 대개 장학금 마감이고, 자비는 그보다 두세 달 늦습니다.</p>
+        <p class="badge-update"><i></i>기준일 2026. 11. 27 · 학교 공식 유학생 입학 페이지 확인분</p>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <table class="dl">
+        <thead>
+          <tr>
+            <th class="c-uni">대학</th>
+            <th class="c-date">가장 먼저 닫히는 문</th>
+            <th class="c-date2">자비·일반 접수</th>
+            <th class="c-note">비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="uni" data-label="대학"><strong>복단대</strong><span class="zh">复旦大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2026. 12. 10</b><span class="dd" data-date="2026-12-10"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 03. 31</td>
+            <td class="note" data-label="비고">1차만 중국정부·상하이시 장학금 대상</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>베이징대</strong><span class="zh">北京大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2026. 12. 25</b><span class="dd" data-date="2026-12-25"></span></td>
+            <td class="date2" data-label="자비·일반 접수"><span class="dash">—</span></td>
+            <td class="note" data-label="비고">본과 기준 · 영문 석사 프로젝트는 별도 마감</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>베이징항공항천대</strong><span class="zh">北京航空航天大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2026. 12. 28</b><span class="dd" data-date="2026-12-28"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 05. 30</td>
+            <td class="note" data-label="비고">CSC 고수평 2차 · 3차 2027. 01. 22</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>절강대</strong><span class="zh">浙江大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2026. 12. 31</b><span class="dd" data-date="2026-12-31"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 02. 28</td>
+            <td class="note" data-label="비고">CSC 고수평(영문) 12. 31 · 일부 전공 2027. 05. 31</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>인민대</strong><span class="zh">中国人民大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2027. 01. 15</b><span class="dd" data-date="2027-01-15"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 03. 31</td>
+            <td class="note" data-label="비고">CSC 고수평(B)은 1차에만 신청</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>베이징사범대</strong><span class="zh">北京师范大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2027. 01. 25</b><span class="dd" data-date="2027-01-25"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 03. 10</td>
+            <td class="note" data-label="비고">접수비 600위안 · 1차 심사 후 서류 원본 우편 필수</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>중앙민족대</strong><span class="zh">中央民族大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2027. 01. 31</b><span class="dd" data-date="2027-01-31"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 05. 31</td>
+            <td class="note" data-label="비고">국제중국어교사 장학금 2027. 05. 15</td>
+          </tr>
+          <tr>
+            <td class="uni" data-label="대학"><strong>베이징이공대</strong><span class="zh">北京理工大学</span></td>
+            <td class="date" data-label="가장 먼저 닫히는 문"><b>2027. 02. 15</b><span class="dd" data-date="2027-02-15"></span></td>
+            <td class="date2" data-label="자비·일반 접수">2027. 06. 01</td>
+            <td class="note" data-label="비고">CSC 고수평 1차 · 2차 2027. 04. 15</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-foot">
+      <p>2027학년도 공고에서 확인한 날짜만 실었습니다. 대학별 요강 전문과 나머지 대학의 마감일은 카페에 정리해 두었습니다.</p>
+      <a class="btn btn-line btn-sm" href="https://cafe.naver.com/nihaouhak01" target="_blank" rel="noopener">카페에서 대학별 요강 전체 보기 <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 상담 4단계 ================= -->
+<section class="section process" id="process">
+  <div class="wrap process-grid">
+    <div class="process-head">
+      <p class="eyebrow">CONSULTATION</p>
+      <h2>상담은 이렇게<br>진행됩니다</h2>
+      <p class="sec-sub">지금 상황을 알려 주시면, 요강에 적힌 지원 자격과 하나씩 맞춰 봅니다.</p>
+      <div class="promise">
+        합격을 보장하지는 않습니다. 대신 요강 기준으로 가능한 곳과 준비할 것을 정확히 알려 드립니다.
+      </div>
+      <a class="btn btn-navy" href="#consult">상담 신청하기</a>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <span class="step-no">01</span>
+        <div class="step-body">
+          <h3>상황 정리</h3>
+          <p>희망 전공, 학교 성적, 어학 성적, 예산을 확인합니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">02</span>
+        <div class="step-body">
+          <h3>학교·전공 후보 정리</h3>
+          <p>요강에 적힌 지원 자격과 비교해 가능한 곳을 3~5곳으로 좁힙니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">03</span>
+        <div class="step-body">
+          <h3>서류 준비</h3>
+          <p>요강에 적힌 서류 그대로 준비합니다. 원본 우편 발송이 필요한 학교는 일정까지 함께 짭니다.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">04</span>
+        <div class="step-body">
+          <h3>원서 제출과 이후</h3>
+          <p>지원 시스템 입력, 접수비 납부, 합격 후 등록·비자까지 안내합니다.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 채널 바 ================= -->
+<section class="channels" id="channels">
+  <div class="wrap">
+    <div class="chan-head">
+      <p class="eyebrow eyebrow-light">ALL CHANNELS</p>
+      <h2>요강 전문은 카페에서,<br>비교·해설은 블로그에서</h2>
+      <p>지금 보시는 채널에서 바로 이어집니다. 새 창으로 열립니다.</p>
+    </div>
+
+    <div class="chan-grid">
+      <a class="chan" href="https://cafe.naver.com/nihaouhak01" target="_blank" rel="noopener">
+        <span class="chan-ic">N</span>
+        <span class="chan-txt"><strong>네이버 카페</strong><small>니하오 유학원 1999 · 요강 전문</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <a class="chan" href="https://cafe.daum.net/nihaoabroad" target="_blank" rel="noopener">
+        <span class="chan-ic">D</span>
+        <span class="chan-txt"><strong>다음 카페</strong><small>니하오유학 · 회원용 요강 보관</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <a class="chan" href="https://blog.naver.com/parkhj1018" target="_blank" rel="noopener">
+        <span class="chan-ic">B</span>
+        <span class="chan-txt"><strong>유학블로그</strong><small>리얼 베이징 · 대학·비용·장학금</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <a class="chan" href="https://blog.naver.com/nihaouhak01" target="_blank" rel="noopener">
+        <span class="chan-ic">B</span>
+        <span class="chan-txt"><strong>문화블로그</strong><small>중국문화대통령 · 베이징 생활</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <a class="chan" href="https://www.youtube.com/channel/UCG9w4H1hdzgDnflJ1P5QCqA" target="_blank" rel="noopener">
+        <span class="chan-ic">▶</span>
+        <span class="chan-txt"><strong>유튜브</strong><small>니하오 베이징</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <a class="chan" href="https://www.instagram.com/nihaohyunjung" target="_blank" rel="noopener">
+        <span class="chan-ic">◎</span>
+        <span class="chan-txt"><strong>인스타그램</strong><small>@nihaohyunjung</small></span>
+        <span class="chan-out" aria-hidden="true">↗</span>
+      </a>
+      <span class="chan is-off" aria-disabled="true">
+        <span class="chan-ic">f</span>
+        <span class="chan-txt"><strong>페이스북</strong><small>페이지 준비 중</small></span>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 원칙 / 회사 ================= -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-head">
+      <p class="eyebrow">HOW WE WORK</p>
+      <h2>입학요강, 이렇게<br>정리합니다</h2>
+      <p class="sec-sub">1999년부터 베이징 현지에서 해 온 방식을 그대로 지킵니다. 확인하지 못한 것은 확인했다고 말하지 않습니다.</p>
+      <ul class="about-facts">
+        <li><span>1999</span>베이징에서 시작</li>
+        <li><span>2곳</span>베이징 · 한국 사무소</li>
+        <li><span>매일</span>요강 확인과 갱신</li>
+      </ul>
+    </div>
+
+    <ul class="principles">
+      <li>
+        <span class="pr-no">01</span>
+        <h3>학교 공식 페이지만 봅니다</h3>
+        <p>유학원·중개 사이트의 요약은 쓰지 않습니다.</p>
+      </li>
+      <li>
+        <span class="pr-no">02</span>
+        <h3>기준일을 적습니다</h3>
+        <p>언제 확인한 자료인지 표시합니다.</p>
+      </li>
+      <li>
+        <span class="pr-no">03</span>
+        <h3>작년과 달라진 점을 표시합니다</h3>
+        <p>마감일·등록금·서류가 바뀐 학교는 따로 짚습니다.</p>
+      </li>
+      <li>
+        <span class="pr-no">04</span>
+        <h3>확인하지 못한 항목은 비워 둡니다</h3>
+        <p>그럴듯한 숫자로 채우지 않습니다.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 상담 · 문의 ================= -->
+<section class="section contact" id="consult">
+  <div class="wrap">
+    <div class="cta-panel">
+      <div class="cta-txt">
+        <p class="eyebrow eyebrow-light">FREE CONSULTATION</p>
+        <h2>어디로 갈지, 무엇부터 준비할지<br>모르겠다면 먼저 물어보세요</h2>
+        <p>희망 전공과 지금 상황을 알려 주시면, 요강 기준으로 가능한 학교와 준비할 서류를 정리해 답변드립니다.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-gold" href="#consult">상담 신청하기</a>
+        <a class="btn btn-ghost" href="#consult">카톡으로 바로 문의</a>
+        <p class="cta-ids">카카오톡 97zhen · 위챗 parkhj1018<br>한국 010-3019-6990 · 중국 +86 135-0100-8924</p>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="ct-card">
+        <p class="ct-label">위챗 WeChat</p>
+        <p class="ct-val">parkhj1018</p>
+        <p class="ct-val2">nihao1999china</p>
+      </div>
+      <div class="ct-card">
+        <p class="ct-label">카카오톡 KakaoTalk</p>
+        <p class="ct-val">97zhen</p>
+        <p class="ct-val2">parkhj1018</p>
+      </div>
+      <div class="ct-card">
+        <p class="ct-label">전화 (한국)</p>
+        <p class="ct-val">010-3019-6990</p>
+        <p class="ct-val2">중국 +86 135-0100-8924</p>
+      </div>
+      <div class="ct-card">
+        <p class="ct-label">이메일</p>
+        <p class="ct-val">97zhen@hanmail.net</p>
+        <p class="ct-val2">nihaouhak01@naver.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 푸터 ================= -->
+<footer class="site-footer">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a class="brand brand-light" href="#top">
+        <span class="brand-mark" aria-hidden="true">你好</span>
+        <span class="brand-text"><strong>니하오유학</strong><small>1999 · BEIJING</small></span>
+      </a>
+      <p>1999년부터 베이징 현지에서 함께한 중국 유학 전문.<br>베이징과 한국, 두 곳에서 직접 상담합니다.</p>
+    </div>
+
+    <div class="foot-cols">
+      <div class="foot-col">
+        <p class="foot-title">채널</p>
+        <a href="https://cafe.naver.com/nihaouhak01" target="_blank" rel="noopener">네이버 카페</a>
+        <a href="https://cafe.daum.net/nihaoabroad" target="_blank" rel="noopener">다음 카페</a>
+        <a href="https://blog.naver.com/parkhj1018" target="_blank" rel="noopener">유학블로그</a>
+        <a href="https://blog.naver.com/nihaouhak01" target="_blank" rel="noopener">문화블로그</a>
+        <a href="https://www.youtube.com/channel/UCG9w4H1hdzgDnflJ1P5QCqA" target="_blank" rel="noopener">유튜브</a>
+      </div>
+      <div class="foot-col">
+        <p class="foot-title">문의</p>
+        <span>카카오톡 97zhen</span>
+        <span>위챗 parkhj1018</span>
+        <span>한국 010-3019-6990</span>
+        <span>중국 +86 135-0100-8924</span>
+        <span>97zhen@hanmail.net</span>
+      </div>
+      <div class="foot-col">
+        <p class="foot-title">언어</p>
+        <div class="lang lang-foot" role="group" aria-label="언어 선택">
+          <button type="button" class="lang-btn is-active" aria-pressed="true">KR</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="foot-cta" href="#consult">상담 신청 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap foot-bottom">
+    <p>© 2026 니하오유학. All rights reserved.</p>
+    <p>합격을 보장하지 않습니다. 개인에 따라 결과는 다릅니다.</p>
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 버튼 -->
+<div class="m-bar">
+  <a class="btn btn-gold" href="#consult">상담 신청</a>
+  <a class="btn btn-line" href="#consult">카톡 상담</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

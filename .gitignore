@@ -1,0 +1,8 @@
+# 미리보기 캡처 (tools/capture.py가 만드는 임시 파일)
+preview-*.png
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
