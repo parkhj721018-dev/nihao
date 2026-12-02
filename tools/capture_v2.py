@@ -10,6 +10,8 @@ URL = "file://" + os.path.join(ROOT, "index.html")
 
 
 async def shots(page, prefix, sections):
+    # 섹션 단독 캡처에서는 sticky 헤더가 중간에 겹치지 않도록 고정을 푼다
+    await page.add_style_tag(content=".site-header{position:static !important}")
     for name in sections:
         el = await page.query_selector("#" + name)
         if el:
