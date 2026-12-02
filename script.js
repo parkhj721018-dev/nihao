@@ -81,6 +81,47 @@
     }
   }
 
+  /* ---------- FAQ 아코디언 (한 번에 하나만 열기) ---------- */
+  var faqItems = document.querySelectorAll(".faq-item");
+  for (var f = 0; f < faqItems.length; f++) {
+    faqItems[f].addEventListener("toggle", function () {
+      if (!this.open) return;
+      for (var g = 0; g < faqItems.length; g++) {
+        if (faqItems[g] !== this) faqItems[g].open = false;
+      }
+    });
+  }
+
+  /* ---------- 상담 ID 복사 (카톡·위챗) ---------- */
+  function copyText(text) {
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  var copyBtns = document.querySelectorAll("[data-copy]");
+  for (var c = 0; c < copyBtns.length; c++) {
+    copyBtns[c].addEventListener("click", function () {
+      var val = this.getAttribute("data-copy");
+      var label = this.getAttribute("data-copy-label") || "ID";
+      copyText(val);
+      say(label + " " + val + " 을 복사했습니다. 상담 창에 붙여넣어 주세요.");
+    });
+  }
+
   /* ---------- 언어 토글 (중국어·영어는 준비 중) ---------- */
   var toast = document.getElementById("toast");
   var toastTimer = null;
