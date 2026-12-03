@@ -347,6 +347,19 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
 .cc-link span { color: var(--gold); transition: transform .25s ease; display: inline-block; }
 .cc-link:hover span { transform: translateX(3px); }
 .cc-link.is-disabled { color: #A9A294; font-weight: 500; font-size: 12px; cursor: default; }
+.cc-link-ext { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.cc-link-ext span { font-size: 11.5px; color: #C0AD84; }
+.cc-link + .cc-link-ext { margin-top: 10px; display: flex; }
+.cc-link-ext:hover { color: var(--gold-2); }
+.cc-link-ext:hover span { transform: translate(2px, -2px); }
+.courses-ext { margin-top: 26px; font-size: 13px; color: var(--muted); }
+.courses-ext a {
+  color: var(--navy); font-weight: 600; text-decoration: none;
+  border-bottom: 1px solid rgba(184, 142, 61, .45); padding-bottom: 1px;
+  transition: color .18s ease, border-color .18s ease;
+}
+.courses-ext a span { font-style: normal; font-size: 11.5px; color: var(--gold); }
+.courses-ext a:hover { color: var(--gold-2); border-color: var(--gold); }
 .course-card.is-soon { background: #FCFAF5; }
 
 /* ---------------------------------------------------------------- 섹션 공통 */
@@ -391,10 +404,26 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
 .dl tbody tr:hover { background: #FDFBF7; }
 .dl td { padding: 18px 22px; vertical-align: middle; }
 
-.dl td.uni strong {
-  display: block; font-size: 16.5px; font-weight: 600; color: var(--navy);
+/* 대학명 → 다음 카페 요강 링크 */
+.dl td.uni .uni-link {
+  display: inline-flex; align-items: baseline; gap: 5px;
+  font-size: 16.5px; font-weight: 600; color: var(--navy);
   letter-spacing: -0.03em; line-height: 1.35;
+  text-decoration: none; transition: color .18s ease;
 }
+.dl td.uni .uni-link strong {
+  font-size: inherit; font-weight: inherit; letter-spacing: inherit; color: inherit;
+}
+.dl td.uni .uni-link .ext {
+  font-style: normal; font-size: 11px; line-height: 1; color: #C0AD84;
+  transition: color .18s ease, transform .2s ease;
+}
+.dl td.uni .uni-link:hover { color: var(--gold-2); }
+.dl td.uni .uni-link:hover strong {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.dl td.uni .uni-link:hover .ext { color: var(--gold-2); transform: translate(2px, -2px); }
+.dl td.uni .uni-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
 .dl td.uni .zh {
   display: block; margin-top: 3px; font-size: 12.5px; color: #A29C8E; letter-spacing: 0.01em;
 }
@@ -416,6 +445,7 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   margin-top: 22px; flex-wrap: wrap;
 }
 .table-foot p { font-size: 13px; color: var(--muted); max-width: 620px; line-height: 1.7; }
+.table-foot-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* ---------------------------------------------------------------- 상담 4단계 */
 .process { background: #fff; }
@@ -728,7 +758,8 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   .dl tbody tr { padding: 18px 20px 16px; }
   .dl td { padding: 0; }
   .dl td.uni { margin-bottom: 10px; }
-  .dl td.uni strong { font-size: 17px; display: inline-block; margin-right: 8px; }
+  .dl td.uni .uni-link { font-size: 17px; margin-right: 8px; }
+  .dl td.uni .uni-link .ext { font-size: 12px; }
   .dl td.uni .zh { display: inline-block; margin-top: 0; font-size: 12px; }
   .dl td.date, .dl td.date2 {
     display: flex; align-items: baseline; gap: 10px; margin-top: 6px; font-size: 14px;
@@ -746,6 +777,8 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   .dl td.note::before { display: none; }
   .table-foot { flex-direction: column; align-items: stretch; gap: 16px; }
   .table-foot .btn { width: 100%; }
+  .table-foot-btns { flex-direction: column; gap: 10px; }
+  .courses-ext { margin-top: 20px; font-size: 12.5px; }
 
   /* 상담 단계 */
   .promise { margin: 24px 0; padding: 17px 18px; font-size: 13px; }
@@ -872,6 +905,14 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   font-size: 10.5px; font-weight: 600; color: #9A9384;
   letter-spacing: 0.02em; padding-top: 2px;
 }
+.sch-link {
+  display: inline-flex; align-items: center; gap: 5px; margin-top: 18px;
+  font-size: 12.5px; font-weight: 600; color: var(--navy); text-decoration: none;
+  transition: color .18s ease;
+}
+.sch-link span { font-size: 11px; color: var(--gold); transition: transform .2s ease; }
+.sch-link:hover { color: var(--gold-2); }
+.sch-link:hover span { transform: translate(2px, -2px); }
 .sch-foot {
   margin-top: 22px; max-width: 920px;
   font-size: 12.5px; color: var(--muted); line-height: 1.85;
