@@ -1,8 +1,30 @@
 /* 니하오유학 1999 — 메인 화면 샘플 스크립트
    1) 오늘 날짜로 D-day 계산  2) 상단 마감 알림 회전  3) 알림 닫기
-   4) 모바일 메뉴  5) 언어 토글 안내                                     */
+   4) 모바일 메뉴  5) 상담 ID 복사 (한국어·중국어·영어 페이지 공통)        */
 (function () {
   "use strict";
+
+  /* ---------- 페이지 언어 ---------- */
+  var rawLang = (document.documentElement.lang || "ko").toLowerCase();
+  var LANG = rawLang.indexOf("zh") === 0 ? "zh" : (rawLang.indexOf("en") === 0 ? "en" : "ko");
+
+  var TXT = {
+    ko: {
+      end: "마감", today: "오늘 마감", day: function (d) { return "D-" + d; },
+      open: "메뉴 열기", close: "메뉴 닫기",
+      copy: function (label, val) { return label + " " + val + " 을 복사했습니다. 상담 창에 붙여넣어 주세요."; }
+    },
+    zh: {
+      end: "已截止", today: "今天截止", day: function (d) { return "D-" + d; },
+      open: "打开菜单", close: "关闭菜单",
+      copy: function (label, val) { return label + " " + val + " 已复制，请粘贴到咨询窗口。"; }
+    },
+    en: {
+      end: "Closed", today: "Closes today", day: function (d) { return "D-" + d; },
+      open: "Open menu", close: "Close menu",
+      copy: function (label, val) { return label + " " + val + " copied. Please paste it into the chat."; }
+    }
+  }[LANG];
 
   /* ---------- 오늘(한국 시간) ---------- */
   var todayUTC;
@@ -22,9 +44,9 @@
   }
 
   function ddText(d) {
-    if (d < 0) return "마감";
-    if (d === 0) return "오늘 마감";
-    return "D-" + d;
+    if (d < 0) return TXT.end;
+    if (d === 0) return TXT.today;
+    return TXT.day(d);
   }
 
   function ddClass(d) {
@@ -69,14 +91,14 @@
     burger.addEventListener("click", function () {
       var open = document.body.classList.toggle("nav-open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
-      burger.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+      burger.setAttribute("aria-label", open ? TXT.close : TXT.open);
     });
     var links = mobileNav.querySelectorAll("a");
     for (var j = 0; j < links.length; j++) {
       links[j].addEventListener("click", function () {
         document.body.classList.remove("nav-open");
         burger.setAttribute("aria-expanded", "false");
-        burger.setAttribute("aria-label", "메뉴 열기");
+        burger.setAttribute("aria-label", TXT.open);
       });
     }
   }
@@ -112,17 +134,6 @@
     }
   }
 
-  var copyBtns = document.querySelectorAll("[data-copy]");
-  for (var c = 0; c < copyBtns.length; c++) {
-    copyBtns[c].addEventListener("click", function () {
-      var val = this.getAttribute("data-copy");
-      var label = this.getAttribute("data-copy-label") || "ID";
-      copyText(val);
-      say(label + " " + val + " 을 복사했습니다. 상담 창에 붙여넣어 주세요.");
-    });
-  }
-
-  /* ---------- 언어 토글 (중국어·영어는 준비 중) ---------- */
   var toast = document.getElementById("toast");
   var toastTimer = null;
   function say(msg) {
@@ -133,17 +144,17 @@
     toastTimer = setTimeout(function () { toast.classList.remove("is-on"); }, 2600);
   }
 
-  var langBtns = document.querySelectorAll(".lang-btn");
-  for (var k = 0; k < langBtns.length; k++) {
-    langBtns[k].addEventListener("click", function () {
-      var lang = this.getAttribute("data-lang");
-      if (!lang) {
-        say("한국어 버전으로 보고 계십니다.");
-        return;
-      }
-      say(lang === "zh"
-        ? "중국어 버전은 2단계에서 열립니다. (준비 중)"
-        : "English version is coming in stage 2. (준비 중)");
+  var copyBtns = document.querySelectorAll("[data-copy]");
+  for (var c = 0; c < copyBtns.length; c++) {
+    copyBtns[c].addEventListener("click", function () {
+      var val = this.getAttribute("data-copy");
+      var label = this.getAttribute("data-copy-label") || "ID";
+      copyText(val);
+      say(TXT.copy(label, val));
     });
   }
+
+  /* ---------- 언어 전환 ----------
+     상단·푸터의 한국어 / 中文 / English 는 각 언어 정적 페이지로 이동하는 링크입니다.
+     (index.html → en/, zh/ · en/index.html · zh/index.html 상호 링크)              */
 })();
