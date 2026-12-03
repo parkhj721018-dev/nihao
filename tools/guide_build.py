@@ -30,6 +30,7 @@ L10N = {
         "home": "首页",
         "admissions": "招生简章",
         "consult": "预约咨询",
+        "consult_head": "预约咨询",
         "korean": "韩语原版",
         "cta_more": "查看其他简章",
         "facts_head": "关键信息",
@@ -47,6 +48,7 @@ L10N = {
         "home": "Home",
         "admissions": "Admissions",
         "consult": "Book a consultation",
+        "consult_head": "Consult",
         "korean": "Korean original",
         "cta_more": "See other guides",
         "facts_head": "Key facts",
@@ -97,7 +99,7 @@ HEAD = """<!DOCTYPE html>
       <a class="lang-btn{zh_on}" href="{zh_url}"{zh_cur}><span class="lb lb-zh">中文</span></a>
       <a class="lang-btn{en_on}" href="{en_url}"{en_cur}><span class="lb lb-long">English</span><span class="lb lb-short">EN</span></a>
     </div>
-    <a class="btn btn-navy btn-sm" href="../#consult">{consult}</a>
+    <a class="btn btn-navy btn-sm" href="../#consult">{consult_head}</a>
   </div>
 </header>
 
@@ -227,6 +229,7 @@ def build_page(p, lang, all_pages):
         zh_cur=' aria-current="true"' if lang == "zh" else "",
         en_cur=' aria-current="true"' if lang == "en" else "",
         consult=L["consult"],
+        consult_head=L["consult_head"],
     )
 
     hero = f"""<section class="g-hero">
@@ -300,6 +303,7 @@ def build_hub(pages, lang):
         zh_cur=' aria-current="true"' if lang == "zh" else "",
         en_cur=' aria-current="true"' if lang == "en" else "",
         consult=L["consult"],
+        consult_head=L["consult_head"],
     )
     hero = f"""<section class="g-hero">
   <div class="wrap">
