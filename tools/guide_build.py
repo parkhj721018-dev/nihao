@@ -272,7 +272,7 @@ def build_hub(pages, lang):
             continue
         links = "".join(
             f'<li><a href="{p["slug"]}.html"><strong>{esc(p[f"crumb_{lang}"])}</strong>'
-            f'<span>{esc(p[f"sub_{lang}"])}</span></a></li>'
+            f'<span>{esc(p[f"sub_{lang}"].split(chr(183))[0].strip() if lang == "zh" else p[f"sub_{lang}"])}</span></a></li>'
             for p in items
         )
         groups.append(
