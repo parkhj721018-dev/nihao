@@ -1211,3 +1211,13 @@ table.g-tb tr:last-child td { border-bottom: 0; }
   table.g-tb th, table.g-tb td { padding: 10px 12px; }
   .g-src { padding: 18px; }
 }
+
+/* 요강 상세 — 목록(허브) 페이지 */
+.g-hub { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.g-hub a { display: block; padding: 14px 16px; background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); transition: border-color .2s ease, transform .2s ease; }
+.g-hub a:hover { border-color: var(--gold); transform: translateY(-1px); }
+.g-hub strong { display: block; font-size: 15px; color: var(--navy); font-weight: 600; }
+.g-hub span { display: block; margin-top: 4px; font-size: 12.5px; color: var(--muted-2); }
+@media (max-width: 760px) { .g-hub { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .g-hub a { padding: 11px 12px; } .g-hub strong { font-size: 13.5px; } .g-hub span { font-size: 11.5px; } }

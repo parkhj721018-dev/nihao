@@ -262,6 +262,71 @@ def build_page(p, lang, all_pages):
     return head + hero + foot
 
 
+def build_hub(pages, lang):
+    L = L10N[lang]
+    groups = []
+    order = ["grad", "scholarship", "course"]
+    for cat in order:
+        items = [p for p in pages if p["cat"] == cat]
+        if not items:
+            continue
+        links = "".join(
+            f'<li><a href="{p["slug"]}.html"><strong>{esc(p[f"crumb_{lang}"])}</strong>'
+            f'<span>{esc(p[f"sub_{lang}"])}</span></a></li>'
+            for p in items
+        )
+        groups.append(
+            f'<section class="g-sec"><h2><em>{esc(CATS[cat][lang])}</em>{esc(CATS[cat][lang])}</h2>'
+            f'<ul class="g-hub">{links}</ul></section>'
+        )
+    title = "2027 招生简章" if lang == "zh" else "2027 admissions guides"
+    lead = (
+        "按大学、奖学金与课程整理。每页包含日程、申请资格、材料、学费与奖学金，并附韩语原版与学校官网链接。"
+        if lang == "zh" else
+        "Organised by university, scholarship and course. Each page carries dates, eligibility, documents, tuition and scholarships, with links to the Korean original and the university's own site."
+    )
+    head = HEAD.format(
+        lang=L["lang"], title=title + L["suffix"], desc=lead,
+        canonical=f"{SITE}/{lang}/guide/",
+        alt_ko=f"{SITE}/" if lang == "zh" else f"{SITE}/",
+        alt_zh=f"{SITE}/zh/guide/", alt_en=f"{SITE}/en/guide/", og="zh_CN" if lang == "zh" else "en_US",
+        brand_home=L["home"], brand_mark="你好",
+        brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
+        home=L["home"], cat_anchor="deadlines",
+        cat="2027" if lang == "zh" else "2027", crumb=title,
+        ko_url=f"{SITE}/", zh_url="index.html" if lang == "zh" else "../../zh/guide/",
+        en_url="index.html" if lang == "en" else "../../en/guide/",
+        zh_on=" is-active" if lang == "zh" else "", en_on=" is-active" if lang == "en" else "",
+        zh_cur=' aria-current="true"' if lang == "zh" else "",
+        en_cur=' aria-current="true"' if lang == "en" else "",
+        consult=L["consult"],
+    )
+    hero = f"""<section class="g-hero">
+  <div class="wrap">
+    <p class="eyebrow">2027 ADMISSIONS</p>
+    <h1>{esc(title)}</h1>
+    <p class="g-lead">{esc(lead)}</p>
+    <div class="g-cta">
+      <a class="btn btn-gold" href="../#consult">{L["consult"]}</a>
+      <a class="btn btn-line" href="../#deadlines">{L["admissions"]}</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  {''.join(groups)}
+</div>
+"""
+    foot = FOOT.format(
+        brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
+        city="北京" if lang == "zh" else "Beijing",
+        note=esc(L["foot_note"]), home=L["home"], consult=L["consult"], admissions=L["admissions"],
+    )
+    out = os.path.join(ROOT, lang, "guide", "index.html")
+    with open(out, "w", encoding="utf-8") as fh:
+        fh.write(head + hero + foot)
+
+
 def main():
     pages = []
     here = os.path.dirname(os.path.abspath(__file__))
@@ -297,7 +362,9 @@ def main():
             os.makedirs(os.path.dirname(out), exist_ok=True)
             with open(out, "w", encoding="utf-8") as fh:
                 fh.write(build_page(p, lang, pages))
-    print(f"built {len(pages)} pages x 2 languages = {len(pages)*2} files")
+    for lang in ("zh", "en"):
+        build_hub(pages, lang)
+    print(f"built {len(pages)} pages x 2 languages = {len(pages)*2} files + 2 hub pages")
     for p in pages:
         print(f"  {p['cat']:11s} {p['slug']}")
 
