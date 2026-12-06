@@ -45,7 +45,7 @@ PAGES = [
         ("推荐", "具备博雅计划推荐资质的高中校长实名推荐 · 每校不超过 5 人"),
         ("成绩门槛", "中国大陆高中：全年级来华留学生前 15% · 境外高中：全年级学生前 5%（原则上）"),
         ("年龄", "18~25 周岁（2002. 09. 01 ~ 2009. 09. 01 出生）"),
-        ("学制", "4~6 年 · 中文授课 · 按院系录取，入学后第二年起选专业"),
+        ("学制", "4~6 年 · 中文授课 · 按院系录取，第二年以后选专业"),
         ("志愿限制", "同年不得同时申请两个及以上北大来华留学本科项目"),
         ("材料语言", "中文或英文；其他语种须附公证译文"),
     ],
@@ -59,7 +59,7 @@ PAGES = [
         ("Nomination", "Named recommendation by the principal of a high school with Boya nomination rights · five nominees per school at most"),
         ("Academic floor", "Mainland Chinese high schools: top 15% of international students in the year · overseas high schools: top 5% of the year group (in principle)"),
         ("Age", "18–25 (born 1 September 2002 – 1 September 2009)"),
-        ("Duration", "Four to six years, Chinese-taught; admitted by school, major chosen from the second year"),
+        ("Duration", "Four to six years, Chinese-taught; admitted by school, major chosen after the second year"),
         ("Applications", "No more than one PKU international undergraduate programme in the same year"),
         ("Language of documents", "Chinese or English; other languages need a notarised translation"),
     ],
@@ -212,7 +212,7 @@ PAGES = [
             ("note", "The brochure adds a catch-all line for other supporting documents. The undertaking and the video look like the lightest items, but missing either sends the file straight back."),
         ]},
         {"id": "departments", "label": "SCHOOLS", "h": "Schools and departments", "body": [
-            ("p", "Admission is by school, not by major: students choose a major and a direction from the second year on, so the application names only the school. The medical school is not on this list; applicants to it follow its own brochure."),
+            ("p", "Admission is by school, not by major: students choose a major and a direction after the second year, so the application names only the school. The medical school is not on this list; applicants to it follow its own brochure."),
             ("table", {"head": ["Division", "School", "Programme"], "rows": [
                 ["Science", "School of Mathematical Sciences", "Mathematics"],
                 ["Science", "School of Physics", "Physics · Astronomy"],
