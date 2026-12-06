@@ -20,6 +20,7 @@ SITE = "https://nihaouhak.com"
 
 CATS = {
     "grad": {"zh": "研究生课程", "en": "Graduate programs"},
+    "undergrad": {"zh": "本科课程", "en": "Undergraduate programs"},
     "scholarship": {"zh": "奖学金", "en": "Scholarships"},
     "course": {"zh": "课程", "en": "Programs"},
 }
@@ -173,7 +174,7 @@ def build_page(p, lang, all_pages):
     crumb = p[f"crumb_{lang}"]
     brand_home = L["home"]
     cat = CATS[p["cat"]][lang]
-    cat_anchor = {"grad": "deadlines", "scholarship": "scholarships", "course": "courses"}[p["cat"]]
+    cat_anchor = {"grad": "deadlines", "undergrad": "courses", "scholarship": "scholarships", "course": "courses"}[p["cat"]]
 
     facts = "".join(f"<dt>{esc(k)}</dt><dd>{render_inline(v)}</dd>" for k, v in p[f"facts_{lang}"])
     tags = "".join(
@@ -268,7 +269,7 @@ def build_page(p, lang, all_pages):
 def build_hub(pages, lang):
     L = L10N[lang]
     groups = []
-    order = ["grad", "scholarship", "course"]
+    order = ["grad", "undergrad", "scholarship", "course"]
     for cat in order:
         items = [p for p in pages if p["cat"] == cat]
         if not items:
@@ -345,7 +346,7 @@ def main():
         pages.extend(m.PAGES)
 
     # 순서: 대학(마감일표 순) → 장학금 → 과정
-    order = {"grad": 0, "scholarship": 1, "course": 2}
+    order = {"grad": 0, "undergrad": 1, "scholarship": 2, "course": 3}
     pages.sort(key=lambda p: (order[p["cat"]], p.get("order", 99)))
 
     if "--check" in sys.argv:
