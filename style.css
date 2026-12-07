@@ -599,7 +599,7 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
 
 .ct-label-row { display: block; margin: 28px 0 10px; }
 .branch-row {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
   border: 0; border-radius: 0;
 }
 .branch-item {
@@ -686,7 +686,7 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   .contact-grid { grid-template-columns: repeat(6, 1fr); }
   .ct-card { grid-column: span 2; }
   .ct-card:nth-child(4), .ct-card:nth-child(5) { grid-column: span 3; }
-  .branch-row { grid-template-columns: repeat(3, 1fr); }
+  .branch-row { grid-template-columns: repeat(2, 1fr); }
   .section { padding: 78px 0; }
 }
 
