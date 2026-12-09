@@ -221,7 +221,7 @@ PAGES = [
 {
     "slug": "scls-intl",
     "cat": "course",
-    "order": 5,
+    "order": 6,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul4/245",
     "checked": "2026. 12. 07",
     "title_zh": "上海宋庆龄学校 国际部 2027-2028 招生简章（1~12 年级）",
@@ -458,7 +458,7 @@ PAGES = [
 {
     "slug": "this",
     "cat": "course",
-    "order": 6,
+    "order": 7,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul4/244",
     "checked": "2026. 12. 07",
     "title_zh": "清华附中国际部（THIS）2027-2028 招生简章（1~11 年级 · 英语授课）",
