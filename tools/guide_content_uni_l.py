@@ -292,7 +292,7 @@ PAGES = [
         {"kind": "official", "label_zh": "同简章英文版（PhD Program Information）", "label_en": "The same brochure in English", "url": "https://ensie.nankai.edu.cn/DEGREE_PROGRAMS/phd/pro.htm"},
         {"kind": "official", "label_zh": "2027 中国政府奖学金—高水平研究生项目（B 类）", "label_en": "2027 Chinese Government Scholarship, High-level graduate programme (Type B)", "url": "https://sie.nankai.edu.cn/info/1046/1906.htm"},
         {"kind": "official", "label_zh": "“新汉学计划”奖学金", "label_en": "New Sinology scholarship", "url": "https://sie.nankai.edu.cn/jxj/xhxjh.htm"},
-        {"kind": "official", "label_zh": "HSK 3.0 正式开考公告（2026. 12. 13）", "label_en": "HSK 3.0 launch announcement (13 Dec 2026)", "url": "https://admin.chinesetest.cn/gonewcontent.do?id=51336724"},
+        {"kind": "official", "label_zh": "HSK 3.0 正式开考公告（2026. 12. 13）", "label_en": "HSK 3.0 launch announcement (13 Dec 2026)", "note_zh": "汉语考试服务机构公告", "note_en": "Testing authority announcement", "url": "https://admin.chinesetest.cn/gonewcontent.do?id=51336724"},
     ],
 },
 

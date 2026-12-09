@@ -190,7 +190,7 @@ def build_page(p, lang, all_pages):
 
     srcs = []
     for s in p["sources"]:
-        label = L["src_korean"] if s.get("kind") == "cafe" else L["src_official"]
+        label = s.get(f"note_{lang}") or (L["src_korean"] if s.get("kind") == "cafe" else L["src_official"])
         srcs.append(f'<li><a href="{s["url"]}" target="_blank" rel="noopener">{esc(s[f"label_{lang}"])} ↗</a>'
                     f"<span>{esc(label)}</span></li>")
     checked = p.get("checked", "2026. 12. 03")
