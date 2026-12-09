@@ -25,7 +25,7 @@ PAGES = [
 {
     "slug": "cufe-undergrad",
     "cat": "undergrad",
-    "order": 9,
+    "order": 12,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/922",
     "checked": "2026. 12. 07",
     "title_zh": "中央财经大学 2027 来华留学本科招生简章（29 个专业 · 中文 28 · 英文 1）",

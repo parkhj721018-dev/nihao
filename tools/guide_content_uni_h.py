@@ -20,7 +20,7 @@ PAGES = [
 {
     "slug": "nju-undergrad",
     "cat": "undergrad",
-    "order": 6,
+    "order": 9,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/920",
     "checked": "2026. 12. 07",
     "title_zh": "南京大学 2027 国际学生本科招生简章（C9 联盟 · 中文授课）",
@@ -253,7 +253,7 @@ PAGES = [
 {
     "slug": "sufe-undergrad",
     "cat": "undergrad",
-    "order": 7,
+    "order": 10,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/919",
     "checked": "2026. 12. 07",
     "title_zh": "上海财经大学 2027 国际学生本科招生简章（14 个专业 · 中文·英文授课）",
@@ -480,7 +480,7 @@ PAGES = [
 {
     "slug": "shu-undergrad",
     "cat": "undergrad",
-    "order": 8,
+    "order": 11,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/918",
     "checked": "2026. 12. 07",
     "title_zh": "上海大学 2027 国际学生本科招生简章（中文·英文授课 · GPA 3.0）",
