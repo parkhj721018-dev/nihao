@@ -2,8 +2,8 @@
 """요강 상세 페이지 콘텐츠 — 대학 11 : 哈尔滨工业大学 2027/2028 학부, 武汉大学 2027 석·박사
 
 출처:
-- 다음 카페 공개 발행 글 (Oul3/929, 2026-12-09 14:49) 하얼빈공업대
-  https://cafe.daum.net/nihaoabroad/Oul3/929
+- 다음 카페 공개 발행 글 (Oul3/929, 2026-12-09 14:49 → 같은 내용으로 Oul3/932 에 2026-12-10 10:58 재발행) 하얼빈공업대
+  https://cafe.daum.net/nihaoabroad/Oul3/932
 - 哈尔滨工业大学 国际教育学院 「本科生项目」 (2027/2028 简章)
   https://cie.hit.edu.cn/18285/list.htm · 영문판 https://studyathit.hit.edu.cn/18337/list.htm
 - 2027/2028 국제학생 본과 전공목록 + CSCA 과목 (xls)
@@ -32,8 +32,8 @@ PAGES = [
     "slug": "hit-undergrad",
     "cat": "undergrad",
     "order": 15,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/929",
-    "checked": "2026. 12. 09",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/932",
+    "checked": "2026. 12. 10",
     "title_zh": "哈尔滨工业大学 2027/2028 国际学生本科招生简章（中文 73 · 英文 35 专业，CSCA 必交）",
     "title_en": "Harbin Institute of Technology 2027/2028 international undergraduate admissions (73 Chinese-taught, 35 English-taught)",
     "crumb_zh": "哈尔滨工业大学 本科",
@@ -311,7 +311,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "label_zh": "2027/2028 哈尔滨工业大学本科简章（韩语版）", "label_en": "2027/2028 HIT undergraduate guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/929"},
+        {"kind": "cafe", "label_zh": "2027/2028 哈尔滨工业大学本科简章（韩语版）", "label_en": "2027/2028 HIT undergraduate guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/932"},
         {"kind": "official", "label_zh": "哈尔滨工业大学国际教育学院 — 本科生项目（2027/2028 简章）", "label_en": "HIT College of International Education — undergraduate programme brochure", "url": "https://cie.hit.edu.cn/18285/list.htm"},
         {"kind": "official", "label_zh": "同简章英文版（Bachelor）", "label_en": "The same brochure in English", "url": "https://studyathit.hit.edu.cn/18337/list.htm"},
         {"kind": "official", "label_zh": "2027/2028 本科招生专业目录及 CSCA 测试科目（xls）", "label_en": "2027/2028 undergraduate major list and CSCA subjects (xls)", "note_zh": "专业数·CSCA 科目统计来源", "note_en": "Source for the major counts and CSCA subjects", "url": "https://cie.hit.edu.cn/_upload/article/files/55/cc/0c0f7c5845a5bfe0b881f52a76bb/660d2d3a-c30c-4f5a-9299-cd9b90eaf295.xls"},
