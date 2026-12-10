@@ -138,7 +138,7 @@ PAGES = [
     "slug": "ccmu-grad",
     "cat": "grad",
     "order": 40,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/838",
     "checked": "2026. 12. 11",
     "title_zh": "首都医科大学 2027 自费硕博招生（HSK 5 级·全科 B+ · 4 月 30 日截止）",
     "title_en": "Capital Medical University 2027 self-funded master's and PhD (HSK 5, B+ average, closes 30 April)",
