@@ -127,7 +127,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{og_image}">
 {ldjson}
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261212">
 <script defer src="/assets/ga4.js"></script>
 </head>
 <body>
