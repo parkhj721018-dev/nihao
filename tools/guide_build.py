@@ -13,10 +13,93 @@ import os
 import re
 import sys
 import html
+import json
 import importlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://nihaouhak.com"
+
+OG_IMAGE = SITE + "/assets/og-default.png"
+LOGO_IMAGE = SITE + "/assets/logo-512.png"
+
+# 검색엔진·구조화 데이터에 쓰는 회사 정보(홈페이지 하단·상담 안내와 같은 값)
+ORG = {
+    "name": "니하오유학",
+    "alternateName": ["니하오유학원", "你好留学", "Nihao Study Abroad"],
+    "url": SITE + "/",
+    "logo": LOGO_IMAGE,
+    "image": OG_IMAGE,
+    "telephone": "+82-10-3019-6990",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "수영로 312, 21센츄리빌딩 603호",
+        "addressLocality": "남구",
+        "addressRegion": "부산광역시",
+        "addressCountry": "KR",
+    },
+    "sameAs": [
+        "https://cafe.daum.net/nihaoabroad",
+        "https://cafe.naver.com/nihaouhak01",
+        "https://blog.naver.com/nihaouhak01",
+        "https://www.youtube.com/@%EB%8B%88%ED%95%98%EC%98%A4%EC%9C%A0%ED%95%99",
+        "https://clip.naver.com/@nihao_beijing",
+    ],
+}
+ORG_ID = SITE + "/#organization"
+WEBSITE_ID = SITE + "/#website"
+
+def ld_block(data):
+    """ld+json 스크립트 한 덩이. 본문에 </script>가 섞이지 않게 이스케이프."""
+    s = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    return '<script type="application/ld+json">' + s.replace("</", "<\\/") + "</script>"
+
+def organization_node():
+    node = {"@type": "Organization", "@id": ORG_ID}
+    node.update(ORG)
+    return node
+
+def _tidy(out):
+    """잘린 끝이 어색하지 않도록 꼬리 조사·접속사·구두점을 턴다."""
+    out = out.rstrip(" ,，;；、·")
+    EN_STOP = {"and", "with", "for", "of", "to", "in", "on", "at", "the", "a", "an",
+               "by", "from", "plus", "or", "its", "as", "that", "than", "over", "under"}
+    ZH_STOP = ("及", "与", "和", "以及", "或")
+    changed = True
+    while changed:
+        changed = False
+        words = out.rsplit(" ", 1)
+        if len(words) == 2 and words[1].lower().strip(".,") in EN_STOP:
+            out = words[0].rstrip(" ,，;；、·")
+            changed = True
+        for suf in ZH_STOP:
+            if out.endswith(suf):
+                out = out[: -len(suf)].rstrip(" ,，;；、·")
+                changed = True
+    return out
+
+
+def fit_desc(s, limit):
+    """검색 결과에 보이는 길이(중국어 100자·영어 158자)에 맞춰 자른다.
+
+    - 조금 넘치는 길이(limit의 1.1배까지)는 그대로 둔다. 검색엔진이 자연스럽게 줄여 보여 준다.
+    - 많이 넘치면 문장 끝 → 절(쉼표) 경계 순서로 자르고, 그도 안 되면 단어 경계에서 끊는다.
+    """
+    if not s or len(s) <= limit * 1.1:
+        return s
+    window = s[:limit]
+    # 1) 문장 끝
+    cut = max((window.rfind(x) for x in (". ", "。", "！", "!", "？", "?")), default=-1)
+    if cut >= int(limit * 0.55):
+        return _tidy(window[: cut + 1])
+    # 2) 절 경계(쉼표): 구두점은 지우고 끝낸다
+    cut = max((window.rfind(x) for x in (", ", "，", "；", "; ", "、")), default=-1)
+    if cut >= int(limit * 0.6):
+        return _tidy(window[:cut])
+    # 3) 단어 경계 — 문장·절을 못 맞춘 경우엔 줄임표("…")로 잘렸음을 표시
+    cut = window.rfind(" ")
+    if cut >= int(limit * 0.6):
+        return _tidy(window[:cut]) + "…"
+    return _tidy(window) + "…"
 
 CATS = {
     "grad": {"zh": "研究生课程", "en": "Graduate programs"},
@@ -71,16 +154,30 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" hreflang="ko" href="{alt_ko}">
 <link rel="alternate" hreflang="zh-Hans" href="{alt_zh}">
 <link rel="alternate" hreflang="en" href="{alt_en}">
 <link rel="alternate" hreflang="x-default" href="{alt_zh}">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="{brand_name}">
 <meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{og_image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="니하오유학 — 중국 대학 입학요강">
 <meta property="og:locale" content="{og}">
+<meta property="og:locale:alternate" content="{og_alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{og_image}">
+{ldjson}
 <link rel="stylesheet" href="../../style.css">
+<script defer src="/assets/ga4.js"></script>
 </head>
 <body>
 
@@ -156,6 +253,54 @@ def render_body(items):
     return "\n".join(out)
 
 
+def iso_date(s):
+    """'2026. 12. 03' → '2026-12-03'. 없으면 None."""
+    m = re.match(r"\s*(\d{4})\D+(\d{1,2})\D+(\d{1,2})", s or "")
+    if not m:
+        return None
+    return "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
+
+def guide_ldjson(p, lang, title, desc_text, cat):
+    slug = p["slug"]
+    url = f"{SITE}/{lang}/guide/{slug}.html"
+    lang_name = "zh-Hans" if lang == "zh" else "en"
+    brand = "你好留学" if lang == "zh" else "Nihao Study Abroad"
+    home = f"{SITE}/{lang}/"
+    hub = f"{SITE}/{lang}/guide/"
+    date = iso_date(p.get("checked"))
+    org = {
+        "@type": "Organization",
+        "@id": ORG_ID,
+        "name": brand,
+        "url": home,
+        "logo": {"@type": "ImageObject", "url": LOGO_IMAGE, "width": 512, "height": 512},
+    }
+    article = {
+        "@type": "Article",
+        "@id": url + "#article",
+        "headline": p[f"title_{lang}"][:110],
+        "description": desc_text,
+        "inLanguage": lang_name,
+        "url": url,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "image": {"@type": "ImageObject", "url": OG_IMAGE, "width": 1200, "height": 630},
+        "author": org,
+        "publisher": org,
+        "isPartOf": {"@id": WEBSITE_ID},
+    }
+    if date:
+        article["datePublished"] = date
+        article["dateModified"] = date
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": L10N[lang]["home"], "item": home},
+            {"@type": "ListItem", "position": 2, "name": CATS[p["cat"]][lang], "item": hub},
+            {"@type": "ListItem", "position": 3, "name": p[f"crumb_{lang}"], "item": url},
+        ],
+    }
+    return ld_block({"@context": "https://schema.org", "@graph": [article, crumbs]})
+
 def build_page(p, lang, all_pages):
     L = L10N[lang]
     other = "en" if lang == "zh" else "zh"
@@ -171,6 +316,7 @@ def build_page(p, lang, all_pages):
         zh_url = f"../../zh/guide/{slug}.html"
 
     title = p[f"title_{lang}"] + L["suffix"]
+    desc_text = fit_desc(p[f"desc_{lang}"], 100 if lang == "zh" else 158)
     crumb = p[f"crumb_{lang}"]
     brand_home = L["home"]
     cat = CATS[p["cat"]][lang]
@@ -209,12 +355,15 @@ def build_page(p, lang, all_pages):
     head = HEAD.format(
         lang=L["lang"],
         title=esc(title),
-        desc=esc(p[f"desc_{lang}"]),
+        desc=esc(desc_text),
         canonical=f"{SITE}/{lang}/guide/{slug}.html",
         alt_ko=p["ko_url"],
         alt_zh=f"{SITE}/zh/guide/{slug}.html",
         alt_en=f"{SITE}/en/guide/{slug}.html",
         og="zh_CN" if lang == "zh" else "en_US",
+        og_alt="en_US" if lang == "zh" else "zh_CN",
+        og_image=OG_IMAGE,
+        ldjson=guide_ldjson(p, lang, title, desc_text, cat),
         brand_home=esc(brand_home),
         brand_mark="你好",
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
@@ -266,6 +415,30 @@ def build_page(p, lang, all_pages):
     return head + hero + foot
 
 
+def hub_ldjson(lang, title, lead):
+    """허브(요강 목록) 페이지: CollectionPage + BreadcrumbList."""
+    url = f"{SITE}/{lang}/guide/"
+    home = f"{SITE}/{lang}/"
+    brand = "你好留学" if lang == "zh" else "Nihao Study Abroad"
+    page = {
+        "@type": "CollectionPage",
+        "@id": url + "#page",
+        "name": title,
+        "description": lead,
+        "inLanguage": "zh-Hans" if lang == "zh" else "en",
+        "url": url,
+        "isPartOf": {"@id": WEBSITE_ID},
+        "publisher": {"@type": "Organization", "@id": ORG_ID, "name": brand, "url": home},
+    }
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": L10N[lang]["home"], "item": home},
+            {"@type": "ListItem", "position": 2, "name": title, "item": url},
+        ],
+    }
+    return ld_block({"@context": "https://schema.org", "@graph": [page, crumbs]})
+
 def build_hub(pages, lang):
     L = L10N[lang]
     groups = []
@@ -294,6 +467,9 @@ def build_hub(pages, lang):
         canonical=f"{SITE}/{lang}/guide/",
         alt_ko=f"{SITE}/" if lang == "zh" else f"{SITE}/",
         alt_zh=f"{SITE}/zh/guide/", alt_en=f"{SITE}/en/guide/", og="zh_CN" if lang == "zh" else "en_US",
+        og_alt="en_US" if lang == "zh" else "zh_CN",
+        og_image=OG_IMAGE,
+        ldjson=hub_ldjson(lang, title, lead),
         brand_home=L["home"], brand_mark="你好",
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
         home=L["home"], cat_anchor="deadlines",
@@ -372,6 +548,13 @@ def main():
     print(f"built {len(pages)} pages x 2 languages = {len(pages)*2} files + 2 hub pages")
     for p in pages:
         print(f"  {p['cat']:11s} {p['slug']}")
+    # sitemap.xml 도 항상 함께 갱신(새 요강이 자동으로 검색엔진 목록에 들어가게)
+    try:
+        import make_sitemap
+        ents, _ = make_sitemap.build()
+        print(f"sitemap.xml updated: {len(ents)} URLs")
+    except Exception as exc:  # 사이트맵 실패가 페이지 생성을 막지는 않는다
+        print("sitemap build skipped:", exc)
 
 
 if __name__ == "__main__":
