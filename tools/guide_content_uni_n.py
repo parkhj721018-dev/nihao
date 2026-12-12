@@ -308,8 +308,8 @@ PAGES = [
     "slug": "cjlu-undergrad",
     "cat": "undergrad",
     "order": 17,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/930",
-    "checked": "2026. 12. 09",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/943",
+    "checked": "2026. 12. 12",
     "title_zh": "中国计量大学 2027 国际学生本科招生简章（HSK 4 级 180 · 6 月 30 日截止）",
     "title_en": "China Jiliang University 2027 international undergraduate admissions (HSK 4 at 180, closes 30 June)",
     "crumb_zh": "中国计量大学 本科",
@@ -421,7 +421,7 @@ PAGES = [
                 ["住宿 · 三人间", "**3,000 元/年/床**", "原则上所有学生均需校内住宿"],
                 ["住宿 · 四人间", "**2,800 元/年/床**", ""],
             ]}),
-            ("note", "简章没有列保险费与体检费，这两项在录取后的报到材料里另说，预算时按其他浙江高校的惯例（保险约 800 元/年）留出余量，具体以学校通知为准。"),
+            ("note", "简章没有列保险费与体检费，这两项在录取后的报到材料里另说，预算时按其他浙江高校的惯例（保险约 800 元/年）留出余量，具体以学校通知为准。四年总花费按简章数字相加：人文·经管 15,000 + 四人间 2,800 = 每年 17,800 元，四年约 71,200 元；理工·药学 18,000 + 三人间 3,000 = 每年 21,000 元，四年约 84,000 元。报名费 300 元和保险费另计。"),
         ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "奖学金 — 三类，金额未在简章公布", "body": [
             ("list", [
@@ -510,7 +510,7 @@ PAGES = [
                 ["Three-bed room", "**¥3,000 a year per bed**", "On-campus living is expected of all students"],
                 ["Four-bed room", "**¥2,800 a year per bed**", ""],
             ]}),
-            ("note", "The brochure lists neither insurance nor the medical check; both come up at registration, so budget a margin following other Zhejiang universities (insurance is usually about ¥800 a year) and confirm with the university."),
+            ("note", "The brochure lists neither insurance nor the medical check; both come up at registration, so budget a margin following other Zhejiang universities (insurance is usually about ¥800 a year) and confirm with the university. Adding the published figures, four years come to about ¥71,200 on the humanities and business side (¥15,000 tuition plus ¥2,800 for a four-bed room) and about ¥84,000 on the STEM and pharmacy side (¥18,000 plus ¥3,000 for a three-bed room), before the ¥300 fee and insurance."),
         ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "Scholarships — three kinds, amounts not published", "body": [
             ("list", [
