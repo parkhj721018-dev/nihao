@@ -103,6 +103,7 @@ PAGES = [
                 "**CSCA**：2027 学年起全体本科申请者必须参加，成绩作为审核录取的必要材料。",
             ]),
             ("p", "CSCA 的科目按授课语言和专业分。中文授课：文科、艺术、经管、外语类考“文科中文 + 数学”，理工、计算机、机械、土木、材料、力学、航空航天类考“理科中文 + 数学 + 物理”，生物、生物医学、化工类考“理科中文 + 数学 + 化学”。英文授课：建筑学只考数学，工科与理科考数学 + 物理，应用化学、环境生态、药学、化工、生物工程类考数学 + 化学。中文授课的申请者不能选英文试卷，英文授课的不能选中文试卷。"),
+            ("p", "**汉语言（国际中文教育方向）是例外**：这个专业单独公布语言要求，需 HSK 4 级 210 分 + HSKK（中级）60 分（成绩两年有效），学费按人文外语类 19,500 元/年，不由“5 级 180”那条通用标准管。"),
         ]},
         {"id": "documents", "label": "DOCUMENTS", "h": "12 项材料 — 体检与血液报告单列", "body": [
             ("list", [
@@ -193,6 +194,7 @@ PAGES = [
                 "**CSCA**: required of every undergraduate applicant from the 2027 intake, and its result is necessary material for review.",
             ]),
             ("p", "The CSCA paper follows the language and the field. Chinese-taught: humanities, arts, business and languages take humanities Chinese and maths; engineering, computing, mechanical, civil, materials, mechanics and aerospace take STEM Chinese with maths and physics; bioengineering, biomedical engineering and chemical engineering take STEM Chinese with maths and chemistry. English-taught: architecture takes maths alone, engineering and science take maths and physics, and applied chemistry, environmental and ecological engineering, pharmacy, chemical engineering and bioengineering take maths and chemistry. Chinese-taught applicants cannot choose the English paper, and English-taught applicants cannot choose the Chinese one."),
+            ("p", "**Chinese Language (international Chinese language education) is the exception**: that major publishes its own language requirement — HSK level 4 at 210 plus HSKK intermediate at 60, both valid two years — and charges the humanities rate of ¥19,500; the general \"level 5 at 180\" rule does not cover it."),
         ]},
         {"id": "documents", "label": "DOCUMENTS", "h": "Twelve documents, with the medical and blood reports separate", "body": [
             ("list", [
