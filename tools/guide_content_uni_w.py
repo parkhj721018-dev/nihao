@@ -657,7 +657,8 @@ PAGES = [
         {"url": "https://www.jiangnan.edu.cn/xxgk/xxjj.htm",
          "label_zh": "江南大学学校简介（2026 年 10 月）", "label_en": "Jiangnan University profile (October 2026)"},
         {"url": "https://xkjs.jiangnan.edu.cn/info/1046/1978.htm",
-         "label_zh": "2026 软科世界一流学科排名 — 食品科学与工程连续 8 年世界第一", "label_en": "ShanghaiRanking 2026 — food science and engineering world No. 1 for eight years"},
+         "label_zh": "2026 软科世界一流学科排名 — 食品科学与工程连续 8 年世界第一", "label_en": "ShanghaiRanking 2026 — food science and engineering world No. 1 for eight years",
+         "note_zh": "学校发布（排名公告）", "note_en": "University release on the ranking"},
     ],
 },
 
