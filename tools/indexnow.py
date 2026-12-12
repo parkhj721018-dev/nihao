@@ -55,7 +55,7 @@ def changed_urls(since):
             continue
         if f == "index.html":
             urls.append(f"https://{HOST}/")
-        elif f in ("zh/index.html", "en/index.html", "zh/guide/index.html", "en/guide/index.html"):
+        elif f in ("zh/index.html", "en/index.html", "zh/guide/index.html", "en/guide/index.html", "guide/index.html"):
             urls.append(f"https://{HOST}/{f.replace('index.html', '')}")
         else:
             urls.append(f"https://{HOST}/{f}")
