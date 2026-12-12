@@ -19,7 +19,7 @@ import importlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://nihaouhak.com"
 
-OG_IMAGE = SITE + "/assets/og-default.png"
+OG_IMAGE = SITE + "/assets/og-default.jpg"
 LOGO_IMAGE = SITE + "/assets/logo-512.png"
 
 # 검색엔진·구조화 데이터에 쓰는 회사 정보(홈페이지 하단·상담 안내와 같은 값)

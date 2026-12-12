@@ -38,8 +38,8 @@ def make_og():
     # 하단 주소 띠
     d.text((88, 560), "nihaouhak.com  ·  부산시 남구 수영로 312  ·  010-3019-6990",
            font=font(26), fill=(255, 255, 255) if crop.getpixel((100, 580))[0] < 120 else MUTED)
-    out = os.path.join(ROOT, "assets", "og-default.png")
-    crop.save(out, optimize=True)
+    out = os.path.join(ROOT, "assets", "og-default.jpg")
+    crop.save(out, quality=88, optimize=True, progressive=True)
     print("saved", out, crop.size)
 
 
