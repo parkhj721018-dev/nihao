@@ -108,7 +108,7 @@ PAGES = [
             ]}),
             ("p", "中文授课的强项集中在工学：农业机械化及其自动化、农业智能装备工程、农业机器人是国内最早开设农机专业的一支；机械、车辆、新能源汽车、能源与动力、储能、氢能、光电信息都在同一片校区里。食品科学与工程、生物技术按化学卷考，临床医学、医学影像学、医学检验技术、预防医学、药学按化学卷考。"),
             ("p", "**英文授课 18 个专业**（2027 招生简章英文本所列）：临床医学(MBBS) · 口腔医学(BDS) · 药学 · 国际经济与贸易 · 计算机科学与技术 · 工商管理 · 会计学 · 食品科学与工程 · 化学工程与工艺 · 机械设计制造及其自动化 · 材料科学与工程 · 能源与动力工程 · 车辆工程 · 食品质量与安全 · 工程管理（智能建造与管理）· 视觉传达设计 · 信息管理与信息系统 · 金融学。"),
-            ("note", "学校官方页面之间的英文专业清单不完全一致：2027 招生简章英文本列 18 个（上表），留学费用页另列化学、土木工程、流体机械等专业，CSCA 英文科目表又把口腔医学、工程管理、视觉传达设计、信息管理与信息系统、金融学列入。申请前请向招生办确认所选专业在春季是否开班、学费按哪一档。"),
+            ("note", "学校官方页面之间的英文专业清单不完全一致：2027 招生简章英文本列 18 个（上文所列），留学费用页另列化学、土木工程、流体机械等专业，CSCA 英文科目表又把口腔医学、工程管理、视觉传达设计、信息管理与信息系统、金融学列入。费用页只给上列 18 个英文专业中的 15 个标了学费，口腔医学、信息管理与信息系统、视觉传达设计三个专业没有列价。申请前请向招生办确认所选专业在春季是否开班、学费按哪一档。"),
         ]},
         {"id": "schedule", "label": "SCHEDULE", "h": "春季批次 — 报名 12.25，成绩单 01.06", "body": [
             ("table", {"head": ["阶段", "内容", "时间"], "rows": [
@@ -160,7 +160,7 @@ PAGES = [
                 ["学费 — 英文授课（商科）", "18,000 / 年"],
                 ["学费 — 英文授课（理工）", "20,000 / 年"],
                 ["学费 — 英文授课（药学）", "22,000 / 年"],
-                ["学费 — 英文授课（临床医学·口腔医学）", "34,000 / 年"],
+                ["学费 — 英文授课（临床医学 MBBS）", "34,000 / 年"],
                 ["报名费", "200（不退）"],
                 ["预留学额费", "3,000（MBBS 6,000 · 不退 · 入学后抵扣）"],
                 ["注册费", "400（第一年一次）"],
@@ -229,7 +229,7 @@ PAGES = [
             ]}),
             ("p", "The Chinese-taught strength is engineering. Agricultural mechanisation and automation, agricultural intelligent equipment and agricultural robotics belong to one of the earliest agricultural machinery schools in the country; mechanical, vehicle, new-energy vehicle, energy and power, energy storage, hydrogen and optoelectronic engineering sit on the same campus. Food science and biotechnology sit the chemistry paper, as do clinical medicine, medical imaging, medical laboratory technology, preventive medicine and pharmacy."),
             ("p", "**The 18 English-taught majors** listed in the 2027 English brochure: Clinical Medicine (MBBS), Dentistry (BDS), Pharmacy, International Economics and Trade, Computer Science and Technology, Business Administration, Accounting, Food Science and Engineering, Chemical Engineering and Processes, Mechanical Design, Manufacturing and Automation, Materials Science and Engineering, Energy and Power Engineering, Vehicle Engineering, Food Quality and Safety, Construction Management (intelligent construction and management), Visual Communication Design, Information Management and Information Systems, and Finance."),
-            ("note", "The university's own pages do not list the same English-taught set: the 2027 brochure lists the 18 above, the cost page adds chemistry, civil engineering and fluid machinery, and the CSCA subject sheet also counts dentistry, construction management, visual communication design, information management and finance. Before applying, ask admissions whether the major you want opens in spring and which tuition band applies."),
+            ("note", "The university's own pages do not list the same English-taught set: the 2027 brochure lists the 18 above, the cost page adds chemistry, civil engineering and fluid machinery, and the CSCA subject sheet also counts dentistry, construction management, visual communication design, information management and finance. The cost page prices only 15 of the 18 English-taught majors, leaving dentistry, information management and visual communication design without a listed fee. Before applying, ask admissions whether the major you want opens in spring and which tuition band applies."),
         ]},
         {"id": "schedule", "label": "SCHEDULE", "h": "Spring round — apply by 25 December, transcript by 6 January", "body": [
             ("table", {"head": ["Stage", "What happens", "When"], "rows": [
@@ -281,7 +281,7 @@ PAGES = [
                 ["Tuition, English-taught (business)", "18,000 a year"],
                 ["Tuition, English-taught (science, engineering)", "20,000 a year"],
                 ["Tuition, English-taught (pharmacy)", "22,000 a year"],
-                ["Tuition, English-taught (clinical medicine, dentistry)", "34,000 a year"],
+                ["Tuition, English-taught (clinical medicine, MBBS)", "34,000 a year"],
                 ["Application fee", "200, non-refundable"],
                 ["Seat reservation fee", "3,000 (MBBS 6,000; non-refundable, deducted from tuition)"],
                 ["Registration fee", "400, once in the first year"],
