@@ -1,0 +1,280 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-13 05시 동기화분 (본과 1편)
+
+- 华侨大学 2027 本科（外国留学生） — 카페 Oul3/952 (2026. 12. 13 02:55 공개)
+
+근거
+  华侨大学「招生简章 | 华侨大学2027年招收外国留学生简章」
+  https://zsc.hqu.edu.cn/info/1079/9342.htm (2026-11-17 게시)
+  — 지원 자격·신청 방법(신청심사 / 지난대·화교대 연합入学考试)·서류·국적 요건(교외함〔2020〕12호),
+    전공표(취안저우 01~29·샤먼 30~64, 예과 2개 포함), 학비표(학점제), 숙소표, 생활비, 장학 표,
+    학교 소개(1960년·11개 학문문류·27개 학원·67개 전공·THE 2027 중국본토 89위).
+  카페 글과 대조: 학비·숙소·마감·서류 값은 일치. 장학 이름은 원문이 '陈江和奖学金'
+  (3만 위안/년, 工商·旅游·计算机·信息·新传·经金·文·化工·信息学院 지원자 대상)이라
+  원문 표기를 그대로 썼다. CSC B 실크로드 지정 전공 5개(土木·材料·智能制造·计算机·建筑)도 원문 기준.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────── 华侨大学 2027 本科
+{
+    "slug": "hqu-undergrad",
+    "cat": "undergrad",
+    "order": 36,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/952",
+    "checked": "2026. 12. 13",
+    "title_zh": "华侨大学 2027 本科外国留学生（泉州·厦门两地 · 67 个专业 · 5 月 31 日截止 · 学费 1.4 万元起）",
+    "title_en": "Huaqiao University 2027 bachelor's for international students (Quanzhou and Xiamen, 67 majors, closes 31 May, tuition from 14,000 RMB)",
+    "crumb_zh": "华侨大学 本科",
+    "crumb_en": "Huaqiao University (bachelor's)",
+    "eyebrow_zh": "2027 年 9 月入学 / 67 个本科专业 / 5 月 31 日截止 / 学费 14,000 元起 / CSCA 数学必考",
+    "eyebrow_en": "SEPTEMBER 2027 / 67 BACHELOR'S MAJORS / CLOSES 31 MAY / TUITION FROM 14,000 RMB / CSCA MATHS REQUIRED",
+    "h1_zh": "华侨大学 2027 本科（外国留学生）",
+    "h1_en": "Huaqiao University 2027 bachelor's for international students",
+    "sub_zh": "泉州与厦门两地办学，67 个本科专业 · 1960 年创办 · 国家部委直属 · 港澳台侨及外国留学生逾 1 万人",
+    "sub_en": "Founded 1960 · directly under a national ministry · campuses in Quanzhou and Xiamen · more than 10,000 students from Hong Kong, Macao, Taiwan, overseas Chinese families and abroad",
+    "desc_zh": "华侨大学 2027 年外国留学生本科招生：67 个本科专业（国家级一流 35 个、省级一流 17 个），泉州、厦门两地校区，申请截止 2027 年 5 月 31 日。一般专业学费 14,000 元一年，临床医学与药学 17,000 元，全英文教学专业 28,000 元，按学分制收取；住宿 1,300 元起。文史与文理兼报专业须 HSK 5 级，或 HSK 4 级且 CSCA 中文 60 分以上；CSCA 数学必考。",
+    "desc_en": "Huaqiao University's 2027 intake for international bachelor's students: 67 majors, 35 of them national first-class and 17 provincial first-class, across the Quanzhou and Xiamen campuses, with applications closing on 31 May 2027. Tuition is charged by credit at 14,000 RMB a year for general majors, 17,000 for clinical medicine and pharmacy and 28,000 for English-taught programmes; housing starts at 1,300 RMB. Chinese-taught majors need HSK level 5, or level 4 with 60 on the CSCA Chinese paper, and CSCA maths is compulsory.",
+    "lead_zh": "华侨大学是内地最早面向海外招生的高校之一，校内港澳台侨与外国留学生超过一万人，这个比例在国内高校里很少见。对申请者来说，真正要算的是三件事：第一年落在泉州还是厦门，专业要交哪几科 CSCA，以及 14,000 元起的学费只是基准——临床医学、全英文专业和艺术类各差一档。",
+    "lead_en": "Huaqiao University was among the first mainland universities to recruit overseas, and more than 10,000 of its students come from Hong Kong, Macao, Taiwan, overseas Chinese families or abroad — a proportion few mainland universities match. For an applicant, three things decide the plan: which campus the first year is on, which CSCA papers the major requires, and the fact that the 14,000 RMB starting tuition is only the base, with clinical medicine, English-taught programmes and the arts each a step higher.",
+    "tags_zh": ["即日起至 2027. 05. 31", "67 个专业 · 4 年（临床·建筑 5 年）", "学费 14,000 元起 · 学分制收费"],
+    "tags_en": ["Open now to 31 May 2027", "67 majors, four years (clinical medicine and architecture five)", "Tuition from 14,000 RMB, charged by credit"],
+    "facts_zh": [
+        ("学校", "**华侨大学** · 1960 年创办 · 国家部委直属 · **泉州、厦门**两地办学（另有龙舟池校区）"),
+        ("招生专业", "**67 个本科专业** · 国家级一流本科专业 35 个 · 省级一流 17 个 · 11 个学科门类 · 27 个学院"),
+        ("学制", "**4 年** · 临床医学、建筑学 **5 年** · 部分专业「1+3」两校区培养"),
+        ("申请截止", "**2027. 05. 31**（申请审核入学 · 线上报名系统 · 逾期未补齐材料视为放弃）"),
+        ("考试入学", "暨南大学、华侨大学联合招收港澳台和华侨、华人及其他外籍学生入学考试 · **3 月报名 · 5 月考试**"),
+        ("年龄·学历", "**原则上不超过 25 周岁** · 高中毕业（学历教育）· 持外国护照且不能同时拥有中国国籍"),
+        ("语言", "文史类、文理兼报、理工类：**HSK 5 级**，或 **HSK 4 级 + CSCA 专业中文 60 分以上** · 汉语言、华文教育 **免 HSK** · 全英文专业 HSK 3 级水平"),
+        ("CSCA", "**专业中文**（全英文专业免考；汉语言专业持有效 HSK 4 级可免）· **数学必考** · 理化选考一门（理工农医原则要求）"),
+        ("学费（元/学年）", "一般 14,000 · 临床医学与药学 17,000 · 音乐·舞蹈·美术·产品设计·视觉传达 18,000 · 全英文 28,000 · 汉语言 15,000 · 预科 12,000 / 15,000"),
+        ("住宿（元/学年）", "双人房 3,800（泉州·厦门）/ 5,600（龙舟池）· 四人房 1,300 / 2,400 · 六人房 1,600（龙舟池）"),
+        ("生活费", "膳食 **约 1,500 元/月** · 教材·保险·体检等代收 **约 2,000 元**"),
+        ("护照·体检", "护照有效期 **2029 年及以后** · 体检日期 **2027 年 2 月之后**"),
+        ("国籍（教外函〔2020〕12 号）", "移民后取得外国国籍、或父母一方为中国公民而本人出生即外国国籍者：持外国护照 **4 年以上** + 最近 4 年在外实际居住 **2 年以上**（截至入学年度 4 月 30 日）"),
+        ("奖学金", "中国政府奖学金 **B 类丝绸之路（10 国，韩国不在其中）** · **A 类经中国使领馆** · 福建省政府 3 万元 · 陈江和 3 万元/年 · 桑梓 1 万港币 · 境外生专项（全免或半免学费）"),
+    ],
+    "facts_en": [
+        ("University", "**Huaqiao University**, founded 1960 and directly under a national ministry, with campuses in **Quanzhou and Xiamen** and a third at Longzhouchi"),
+        ("Majors", "**67 bachelor's majors**, 35 national first-class and 17 provincial first-class, across 11 disciplines and 27 schools"),
+        ("Duration", "**Four years**; clinical medicine and architecture **five**; some majors run a 1+3 split between the two campuses"),
+        ("Deadline", "**31 May 2027** through the online application system, by document review; incomplete files by the deadline count as withdrawn"),
+        ("Entrance exam route", "The joint Jinan University-Huaqiao University entrance examination for students from Hong Kong, Macao, Taiwan, overseas Chinese families and other foreign students: **register in March, sit in May**"),
+        ("Age and schooling", "**In principle under 25**; senior high school graduation as formal education; a foreign passport and no concurrent Chinese nationality"),
+        ("Language", "Chinese-taught and mixed majors and the sciences: **HSK level 5**, or **level 4 with 60 or more on the CSCA Chinese paper**; Chinese language and Chinese-language education are **exempt from HSK**; English-taught majors need about HSK level 3"),
+        ("CSCA", "**Chinese for the major** (waived for English-taught programmes, and for the Chinese language major with a valid HSK 4), **maths compulsory**, and one of physics or chemistry for science, engineering, agriculture and medicine"),
+        ("Tuition (RMB/year)", "14,000 general; 17,000 clinical medicine and pharmacy; 18,000 music, dance, fine art, product design and visual communication; 28,000 English-taught; 15,000 Chinese language; 12,000 or 15,000 preparatory"),
+        ("Housing (RMB/year)", "Double 3,800 (Quanzhou and Xiamen) or 5,600 (Longzhouchi); four-bed 1,300 or 2,400; six-bed 1,600 at Longzhouchi"),
+        ("Living costs", "Meals about **1,500 RMB a month**; textbooks, insurance and medical checks collected separately, about **2,000 RMB**"),
+        ("Passport and medical", "Passport valid to **2029 or later**; medical examination dated **after February 2027**"),
+        ("Nationality (Notice JWH [2020] No. 12)", "Those who took foreign nationality after emigrating, or were born abroad to a Chinese parent: a foreign passport held **four years or more** and **two years of actual residence abroad** within the last four, counted to 30 April of the intake year"),
+        ("Scholarships", "CSC **Type B Silk Road, ten countries, Korea not among them**; **Type A through a Chinese embassy or consulate**; Fujian provincial 30,000 RMB; Chen Jianghe 30,000 RMB a year; Sangzi 10,000 Hong Kong dollars; overseas-student awards covering all or half of tuition"),
+    ],
+    "secs_zh": [
+        {"id": "campuses", "label": "CAMPUSES", "h": "泉州与厦门，67 个专业分在两个城市", "body": [
+            ("p", "华侨大学 1960 年创办，是国家部委直属高校，在福建省泉州市和厦门市两地办学，住宿表上还列有龙舟池校区。学校有 11 个学科门类、27 个学院、11 个一级学科博士点、28 个一级学科硕士点、5 个博士后流动站；工程学、化学、材料科学、计算机科学、社会科学总论 5 个学科进入 ESI 世界排名前 5‰。"),
+            ("p", "本科招生专业 67 个，其中 35 个是国家级一流本科专业、17 个是省级一流本科专业。《泰晤士高等教育 2027 年世界大学排名》里列中国内地第 89 位。在校生 3.7 万余人，港澳台侨及外国留学生超过 1 万人，学生来自 100 多个国家和地区。"),
+            ("p", "泉州校区以经济、金融、法学、体育、文学、外语、数学、工科、医学、管理、行政、旅游、美术为主；厦门校区以哲学、国际关系、华文教育、新闻传播、机械与汽车、智能制造、材料与化学、电气与电子、计算机与软件、土木、化工、建筑、音乐舞蹈为主。临床医学与建筑学是 5 年制，其余 4 年。"),
+            ("note", "部分专业实行「1+3」两校区融合培养：第一学年与之后学年不在同一校区，报到校区以学校最终安排为准。被录取时不能想当然地按专业名称判断城市。"),
+        ]},
+        {"id": "deadline", "label": "DEADLINE", "h": "5 月 31 日，两条入学通道", "body": [
+            ("table", {"head": ["通道", "怎么报名", "时间"], "rows": [
+                ["申请审核入学", "华侨大学境外生网上报名系统，提交材料后由学校审核录取", "**即日起至 2027. 05. 31**"],
+                ["考试入学", "暨南大学、华侨大学联合招收港澳台和华侨、华人及其他外籍学生入学考试", "**3 月报名 · 5 月考试**"],
+            ]}),
+            ("p", "申请审核通道的截止日是硬线：未在规定时间内补充完整材料的，视为放弃申请资格。系统里能随时看到审核进度与录取意见，录取后可以在系统下载「录取通知函」，同时看到奖学金授予情况。"),
+            ("p", "录取之后学校办理《外国留学人员来华确认表》（JW202 表或 DQ 表），学生自己从邮箱下载，再持材料到中国驻所在国使领馆办 X1 或 X2 学习签证。"),
+            ("note", "新生须按录取通知书上的期限到校办入学手续；未请假或请假逾期，除不可抗力等正当事由外视为放弃入学资格。入学后学校仍会复核体检结果与身份条件。"),
+        ]},
+        {"id": "language", "label": "LANGUAGE", "h": "HSK 5 级，或 4 级加 CSCA 中文 60 分", "body": [
+            ("p", "华侨大学把语言门槛分成四档，按专业走。汉语言、华文教育两个专业免 HSK 证书；全英文授课专业原则上要求 HSK 2.0 达到 3 级（或 HSK 3.0 同等水平），必要时学院组织面试；其他文史类与文理兼报专业要求 HSK 2.0 达到 5 级（或 HSK 3.0 同等水平），或者 HSK 4 级且 CSCA 中文科目 60 分及以上；理工类专业原则上同样是 5 级，或 4 级加 CSCA 中文 60 分。"),
+            ("table", {"head": ["专业类别", "汉语要求"], "rows": [
+                ["汉语言 · 华文教育", "**免 HSK 证书**"],
+                ["全英文授课（国际学院 3 个专业等）", "HSK 3 级水平，必要时面试"],
+                ["文史类 · 文理兼报", "**HSK 5 级**，或 HSK 4 级 + CSCA 中文 60 分以上"],
+                ["理工类", "**HSK 5 级**，或 HSK 4 级 + CSCA 中文 60 分以上"],
+            ]}),
+            ("p", "报读英语与全英文教学专业的学生，学校会适当参考英语单科成绩；报读金融学、财务管理、数学与应用数学等专业的学生，会参考数学单科成绩。高中阶段的英语、数学成绩因此不是可有可无的附件。"),
+            ("p", "汉语水平达不到本科录取线的学生，可以先读汉语言预科班，按「汉语+专业」体系强化一学年，结业合格后衔接本科专业。大学预科班分文科班与理科班，完成预科并符合要求者有机会直接升入本校相关本科专业。"),
+            ("note", "术科专业（音乐学、舞蹈学、体育教育、美术学、产品设计、视觉传达设计）要求相应的专业基础，学校原则上只招第一志愿填报术科专业的学生，必要时组织复核。"),
+        ]},
+        {"id": "csca", "label": "CSCA", "h": "四科里考几科，由专业决定", "body": [
+            ("p", "CSCA（来华留学本科入学学业水平测试）分专业中文、数学、物理、化学四科。中文授课的本科申请者按所申请专业类别参加相应方向的专业中文测试；全英文授课本科申请者无需参加专业中文测试；汉语言本科专业申请人如能提供有效期内的 HSK 四级成绩报告，可以免考专业中文。"),
+            ("p", "数学无论申请什么专业都必考。物理和化学是选考，原则上理、工、农、医类专业至少选考其中一门。CSCA 成绩单也是中国政府奖学金评审的必备材料，即使不走奖学金，成绩单也在申请材料清单里。"),
+            ("table", {"head": ["科目", "谁要考"], "rows": [
+                ["专业中文", "中文授课专业必考（全英文专业免；汉语言专业持 HSK 4 可免）"],
+                ["数学", "**所有专业必考**"],
+                ["物理 / 化学", "理工农医类至少选一门"],
+            ]}),
+            ("note", "考试大纲与具体时间以 CSCA 官方网站公布为准。艺术、体育类可以视情况提交个人术科作品、获奖证书与课外活动证明。"),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "学费按学分收，住宿按学年收", "body": [
+            ("table", {"head": ["项目", "金额（元）"], "rows": [
+                ["一般科类", "**14,000 / 学年**"],
+                ["临床医学 · 药学", "**17,000 / 学年**"],
+                ["音乐学 · 舞蹈学 · 美术学 · 产品设计 · 视觉传达设计", "**18,000 / 学年**"],
+                ["全英文教学专业", "**28,000 / 学年**"],
+                ["汉语言", "**15,000 / 学年**"],
+                ["大学预科班（文科 / 理科）", "**12,000**"],
+                ["汉语言预科班", "**15,000**"],
+                ["双人房（泉州 · 厦门 / 龙舟池）", "**3,800 / 5,600**"],
+                ["四人房（泉州 · 厦门 / 龙舟池）", "**1,300 / 2,400**"],
+                ["六人房（龙舟池）", "**1,600**"],
+                ["膳食费", "约 **1,500 / 月**"],
+                ["教材 · 保险 · 体检等代收", "约 **2,000**"],
+            ]}),
+            ("p", "本科课程采用学分制收费，实际金额按学生当年选修学分计算，上表是学校公布的学年基准。全英文教学专业的学生赴外期间按外方大学标准缴纳学费与住宿费，外方合作大学会提供一定奖学金，额度以实际申请结果为准。"),
+            ("p", "宿舍配空调、独立洗手间、热水器、24 小时网络、书桌与衣柜，24 小时保安值班。学费与住宿费最终以福建省物价部门审批为准。"),
+            ("note", "全英文教学专业（国际学院 3 个专业）、术科专业、华文教育专业的学生入学后不能申请转入其他普通类本科专业，其他普通本科生也不能转入这些专业。选之前要想清楚。"),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "九项材料里，两样有明确的时间窗口", "body": [
+            ("table", {"head": ["#", "材料"], "rows": [
+                ["1", "报名系统填写个人信息与有效联系方式"],
+                ["2", "护照身份页（有效期应在 2029 年及之后）"],
+                ["3", "一寸彩色免冠证件照（JPG，不得修图、不得遮挡眉眼）"],
+                ["4", "经公证或认证的中/英文高中及以上毕业证书与高中各年级成绩单"],
+                ["5", "生源国高中统考成绩或国际通行标准化测试成绩原件及翻译件"],
+                ["6", "推荐信 1 封（毕业高中、海外侨团、侨社、知名侨领或学校海外招生处主任）"],
+                ["7", "体检材料（体检日期须在 2027 年 2 月之后）"],
+                ["8", "华侨大学留学生入学申请承诺书"],
+                ["9", "国籍与出入境材料（按教外函〔2020〕12 号，见下）"],
+            ]}),
+            ("p", "国籍这一项最容易漏。曾为内地、香港、澳门、台湾居民、移居外国后取得外国国籍的申请者，要交中国国籍或户籍注销证明、加入外国国籍证明，以及近四年出入境记录（截至 2027 年 4 月 30 日前）。在外国出生即取得外国国籍、父母双方或一方为中国公民的，要交出生即取得外国国籍的证明、父母（中国公民一方）在申请人出生前的国外永久居留证明，以及近四年出入境记录。"),
+            ("p", "两类人都还要满足持外国护照 4 年以上、最近 4 年内在外国实际居住 2 年以上；一年中在外实际居住满 9 个月可按一年计算，以出入境签章为准。"),
+            ("note", "护照有效期写的是 2029 年及之后，不足的要在申请前换发，否则会影响 JW202 表或 DQ 表办理。体检则要等到 2027 年 2 月之后再去做。"),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "丝绸之路 B 类没有韩国，韩国学生走 A 类", "body": [
+            ("p", "新生可以同时了解多条奖助学金，入学后表现优秀的还能再申请在校生奖学金。最需要注意的是国家级奖学金的招生国别：中国政府奖学金 B 类「丝绸之路」项目限马来西亚、泰国、印度尼西亚、缅甸、菲律宾、老挝、越南、柬埔寨、蒙古国、安哥拉十国，招生专业也限定在土木工程、材料科学与工程、智能制造工程、计算机科学与技术、建筑学五个。韩国不在这份名单里，韩国学生要通过中国驻所在国大使馆或总领事馆申请 A 类国别项目。"),
+            ("table", {"head": ["奖学金", "金额", "对象"], "rows": [
+                ["中国政府奖学金 B 类丝绸之路", "全免学费、住宿费 + 生活补贴", "**10 国（不含韩国）** · 5 个指定专业"],
+                ["中国政府奖学金 A 类国别项目", "全免学费、住宿费 + 生活补贴", "经中国使领馆申请"],
+                ["国际中文教师奖学金", "全免学费、住宿费 + 生活补贴", "汉语国际教育专业、一学期/一学年研修生"],
+                ["华文教育专业奖学金", "全免学费、住宿费 + 生活补贴", "有志从事华文教育的学生"],
+                ["福建省政府外国留学生奖学金", "**3 万元**", "优秀留学生本科新生"],
+                ["华侨大学陈江和奖学金", "**3 万元/年**", "工商、旅游、计算机、信息、新传、经金、文、化工、信息学院相关专业优秀新生"],
+                ["华侨大学桑梓奖学金", "**1 万港币**", "优秀东南亚国家留学生新生"],
+                ["境外生专项奖助学金", "全免或半免学费", "优秀留学生本科新生"],
+            ]}),
+            ("p", "在校生阶段还有以华裔与华侨学生为对象的几项：王彬成优秀华裔留学生奖学金（一等 5,000 元/年、二等 4,000、三等 3,000，单项 2,000 与 1,000）、黄仲咸华侨华人学生及海外留学生奖助学金（一等 5,000、二等 4,000、三等 3,000，助学金一等 2,000、二等 1,000）、林伟柬埔寨优秀学生奖学金（一等 6,000、二等 3,000）。"),
+            ("note", "奖学金金额与名额以当年公布的奖学金招生简章为准。同一名学生一般只享受一项，申报前要看清是否与拟申请专业一致。"),
+        ]},
+        {"id": "notes", "label": "NOTES", "h": "报名前先确认这四件事", "body": [
+            ("list", [
+                "**第一年在哪个城市**：部分专业「1+3」，报到校区以学校最终安排为准，不要按专业名猜。",
+                "**CSCA 考几科**：数学所有专业必考；理工农医至少选物理或化学一门；全英文专业免专业中文。",
+                "**HSK 走哪一档**：文史、文理兼报、理工都要 5 级，或 4 级加 CSCA 中文 60 分；汉语言、华文教育免 HSK。",
+                "**奖学金国别限制**：CSC B 类丝绸之路 10 国没有韩国，韩国学生走 A 类；陈江和奖学金只面向指定学院专业。",
+            ]),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "campuses", "label": "CAMPUSES", "h": "Quanzhou and Xiamen, with 67 majors across two cities", "body": [
+            ("p", "Huaqiao University was founded in 1960 and is directly under a national ministry, teaching in Quanzhou and Xiamen in Fujian; its housing table also lists a Longzhouchi campus. It runs 11 disciplines through 27 schools, with 11 first-level doctoral programmes, 28 first-level master's programmes and five postdoctoral stations. Engineering, chemistry, materials science, computer science and social sciences in general sit in the top 5 per mille of the ESI ranking."),
+            ("p", "It recruits for 67 bachelor's majors, 35 of them national first-class and 17 provincial first-class, and the Times Higher Education World University Rankings 2027 place it 89th in mainland China. Total enrolment is about 37,000, of whom more than 10,000 come from Hong Kong, Macao, Taiwan, overseas Chinese families or abroad, from over 100 countries and regions."),
+            ("p", "Quanzhou covers economics, finance, law, sport, literature, foreign languages, mathematics, engineering, medicine, management, public administration, tourism and fine art. Xiamen covers philosophy, international relations, Chinese-language education, journalism, mechanical and automotive engineering, intelligent manufacturing, materials and chemistry, electrical and electronic engineering, computing and software, civil engineering, chemical engineering, architecture, music and dance. Clinical medicine and architecture take five years; the rest take four."),
+            ("note", "Some majors run a 1+3 arrangement across the two campuses, so the first year and the later years are not in the same city. The campus assigned is confirmed by the university, not by the major's name."),
+        ]},
+        {"id": "deadline", "label": "DEADLINE", "h": "31 May, with two routes in", "body": [
+            ("table", {"head": ["Route", "How to apply", "When"], "rows": [
+                ["Application and review", "The university's online system for overseas students; the university reviews the file and admits", "**Now to 31 May 2027**"],
+                ["Entrance examination", "The joint Jinan University-Huaqiao University examination for students from Hong Kong, Macao, Taiwan, overseas Chinese families and other foreign students", "**Register in March, sit in May**"],
+            ]}),
+            ("p", "The review route has a hard deadline: a file left incomplete by the closing date counts as withdrawn. Progress and the admission decision appear in the system, and admitted students download the admission letter there and see any scholarship awarded at the same time."),
+            ("p", "After admission the university issues the Foreign Student Visa Application Form (JW202 or DQ), which students download from their own email, then apply at a Chinese embassy or consulate for an X1 or X2 study visa."),
+            ("note", "New students must register within the period on the admission letter; an unapproved or overrun absence otherwise forfeits the place, barring force majeure. After enrolment the university still reviews the medical results and identity conditions."),
+        ]},
+        {"id": "language", "label": "LANGUAGE", "h": "HSK 5, or level 4 plus 60 on CSCA Chinese", "body": [
+            ("p", "The Chinese requirement runs in four bands by major. The Chinese language and Chinese-language education majors need no HSK certificate. English-taught programmes in principle need HSK 2.0 level 3, or the equivalent under HSK 3.0, with an interview from the school if needed. Other Chinese-taught humanities and mixed majors need HSK 2.0 level 5, or the HSK 3.0 equivalent, or level 4 with 60 or more on the CSCA Chinese paper. Science and engineering majors are held to the same 5, or 4 plus 60."),
+            ("table", {"head": ["Major group", "Chinese requirement"], "rows": [
+                ["Chinese language, Chinese-language education", "**No HSK certificate**"],
+                ["English-taught (the three International College majors and others)", "About HSK level 3, interview if needed"],
+                ["Humanities and mixed majors", "**HSK level 5**, or level 4 with CSCA Chinese 60 or more"],
+                ["Science and engineering", "**HSK level 5**, or level 4 with CSCA Chinese 60 or more"],
+            ]}),
+            ("p", "For English and English-taught programmes the university also weighs the English subject score, and for finance, financial management and applied mathematics it weighs the maths score. High school results in those two subjects are therefore part of the file, not an optional extra."),
+            ("p", "An applicant below the Chinese level for a bachelor's can enter the Chinese language preparatory class first, a year of intensive Chinese plus subject preparation under a Chinese-plus-major model, then move into the degree once the class is passed. The general preparatory class, split into arts and science streams, consolidates high school material, and completing it can lead directly into a related bachelor's programme."),
+            ("note", "Practice-based majors — music, dance, physical education, fine art, product design and visual communication — require the relevant foundation, and the university in principle admits only applicants who put the major as their first choice, with a review where needed."),
+        ]},
+        {"id": "csca", "label": "CSCA", "h": "How many of the four papers depends on the major", "body": [
+            ("p", "CSCA has four papers: Chinese for the major, maths, physics and chemistry. Applicants for Chinese-taught bachelor's programmes sit the Chinese paper for their subject area; applicants for English-taught programmes do not sit it at all; and applicants for the Chinese language major are exempt with a valid HSK level 4 report."),
+            ("p", "Maths is compulsory whatever the major. Physics and chemistry are optional papers, with at least one expected of science, engineering, agriculture and medicine. The CSCA report is also a required document for CSC review, so it sits in the checklist even for applicants who are not applying for a scholarship."),
+            ("table", {"head": ["Paper", "Who sits it"], "rows": [
+                ["Chinese for the major", "Chinese-taught applicants (waived for English-taught; waived for the Chinese language major with HSK 4)"],
+                ["Maths", "**Everyone**"],
+                ["Physics or chemistry", "At least one for science, engineering, agriculture and medicine"],
+            ]}),
+            ("note", "Syllabus and dates follow the official CSCA site. Arts and sports applicants may add a portfolio, award certificates and evidence of extracurricular activity."),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "Tuition by credit, housing by year", "body": [
+            ("table", {"head": ["Item", "Amount (RMB)"], "rows": [
+                ["General majors", "**14,000 a year**"],
+                ["Clinical medicine, pharmacy", "**17,000 a year**"],
+                ["Music, dance, fine art, product design, visual communication", "**18,000 a year**"],
+                ["English-taught programmes", "**28,000 a year**"],
+                ["Chinese language", "**15,000 a year**"],
+                ["General preparatory class (arts or science)", "**12,000**"],
+                ["Chinese language preparatory class", "**15,000**"],
+                ["Double room (Quanzhou, Xiamen / Longzhouchi)", "**3,800 / 5,600**"],
+                ["Four-bed room (Quanzhou, Xiamen / Longzhouchi)", "**1,300 / 2,400**"],
+                ["Six-bed room (Longzhouchi)", "**1,600**"],
+                ["Meals", "About **1,500 a month**"],
+                ["Textbooks, insurance, medical check", "About **2,000**"],
+            ]}),
+            ("p", "Bachelor's courses are charged by credit, so the actual amount follows the credits a student takes that year; the table is the university's annual baseline. Students on English-taught programmes pay the partner university's tuition and housing while abroad, and the partner provides some scholarship, with the amount depending on the outcome of that application."),
+            ("p", "Rooms have air conditioning, a private bathroom, a water heater, 24-hour internet, a desk and a wardrobe, with security on duty around the clock. Tuition and housing are ultimately subject to approval by the Fujian price authority."),
+            ("note", "Students in the English-taught International College majors, the practice-based majors and Chinese-language education cannot transfer into other ordinary bachelor's majors after enrolment, and other students cannot transfer into them. That choice has to be made before applying."),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "Nine documents, and two with a fixed window", "body": [
+            ("table", {"head": ["#", "Document"], "rows": [
+                ["1", "Personal details and a working contact in the application system"],
+                ["2", "Passport identity page, valid to 2029 or later"],
+                ["3", "One-inch colour photograph, JPG, unedited, with brows and ears visible"],
+                ["4", "Notarised or authenticated high school diploma and transcripts for every year, in Chinese or English"],
+                ["5", "The home country's school-leaving results or an international standardised test, with translation"],
+                ["6", "One recommendation letter from the high school, an overseas Chinese association or community leader, or the university's overseas admissions director"],
+                ["7", "Medical examination dated after February 2027"],
+                ["8", "The university's signed application undertaking"],
+                ["9", "Nationality and travel records under Notice JWH [2020] No. 12, below"],
+            ]}),
+            ("p", "Nationality is the item most often missed. Applicants who were residents of the mainland, Hong Kong, Macao or Taiwan and later took foreign nationality submit proof of cancelled Chinese nationality or household registration, proof of the foreign nationality, and travel records for the last four years counted back from 30 April 2027. Applicants born abroad with foreign nationality to one or two Chinese parents submit proof of that birth nationality, the Chinese parent's permanent residence abroad before the birth, and the same four years of travel records."),
+            ("p", "Both groups must also have held a foreign passport for four years or more and lived abroad for at least two of the last four years, counting nine months abroad in a year as a full year, as shown by entry and exit stamps."),
+            ("note", "The passport is required to run to 2029 or later; one that does not should be renewed before applying, or the JW202 or DQ form will be held up. The medical examination, by contrast, should not be done before February 2027."),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "No Korea in the Silk Road list, so Korean applicants use Type A", "body": [
+            ("p", "New students can apply for several awards and, once enrolled, for in-course scholarships as well. The national awards turn on country: the CSC Type B Silk Road project covers Malaysia, Thailand, Indonesia, Myanmar, the Philippines, Laos, Vietnam, Cambodia, Mongolia and Angola, and only five majors — civil engineering, materials science and engineering, intelligent manufacturing engineering, computer science and technology, and architecture. Korea is not on that list, so Korean applicants apply for a Type A country programme through the Chinese embassy or consulate."),
+            ("table", {"head": ["Award", "Amount", "Who"], "rows": [
+                ["CSC Type B Silk Road", "Tuition, housing and a stipend", "**Ten countries, not Korea**; five designated majors"],
+                ["CSC Type A country programme", "Tuition, housing and a stipend", "Through a Chinese embassy or consulate"],
+                ["International Chinese Language Teachers Scholarship", "Tuition, housing and a stipend", "Teaching Chinese to speakers of other languages; one-term and one-year students"],
+                ["Chinese-language education scholarship", "Tuition, housing and a stipend", "Students committed to teaching Chinese abroad"],
+                ["Fujian provincial scholarship for international students", "**30,000 RMB**", "Outstanding new bachelor's students"],
+                ["Huaqiao University Chen Jianghe scholarship", "**30,000 RMB a year**", "Outstanding new students in the business, tourism, computing, information, journalism, economics and finance, literature, chemical engineering and information schools"],
+                ["Huaqiao University Sangzi scholarship", "**10,000 Hong Kong dollars**", "Outstanding new students from Southeast Asia"],
+                ["Overseas-student special awards", "All or half of tuition", "Outstanding new bachelor's students"],
+            ]}),
+            ("p", "Once enrolled, several awards target Chinese-heritage and overseas Chinese students: the Wang Bincheng scholarship (first class 5,000 a year, second 4,000, third 3,000, single-item 2,000 and 1,000), the Huang Zhongxian awards and bursaries (5,000, 4,000 and 3,000; bursaries 2,000 and 1,000) and the Lin Wei scholarship for Cambodian students (6,000 and 3,000)."),
+            ("note", "Amounts and quotas follow the scholarship prospectus issued that year. A student normally holds one award, so check that the award matches the intended major before applying."),
+        ]},
+        {"id": "notes", "label": "NOTES", "h": "Four things to settle before applying", "body": [
+            ("list", [
+                "**Which city the first year is in**: some majors are 1+3 and the campus is assigned by the university, so do not infer it from the major's name.",
+                "**How many CSCA papers**: maths for everyone; at least physics or chemistry for science, engineering, agriculture and medicine; no Chinese paper for English-taught programmes.",
+                "**Which HSK band applies**: humanities, mixed and science majors all need level 5, or level 4 with CSCA Chinese at 60; Chinese language and Chinese-language education need none.",
+                "**Country limits on scholarships**: the CSC Type B Silk Road list of ten countries excludes Korea, so Korean applicants use Type A, and the Chen Jianghe award covers only designated schools and majors.",
+            ]),
+        ]},
+    ],
+    "sources": [
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/952",
+         "label_zh": "韩语原版简章 — 华侨大学 2027 本科", "label_en": "Korean original — Huaqiao University 2027 bachelor's"},
+        {"kind": "official", "url": "https://zsc.hqu.edu.cn/info/1079/9342.htm",
+         "label_zh": "华侨大学 2027 年招收外国留学生简章（报名条件·材料·专业目录·学费住宿·奖助学金）", "label_en": "Huaqiao University 2027 prospectus for international students (eligibility, documents, majors, fees, awards)"},
+        {"kind": "official", "url": "https://admissions.hqu.edu.cn/",
+         "label_zh": "华侨大学境外生网上报名系统", "label_en": "Huaqiao University online application system for overseas students"},
+        {"kind": "official", "url": "https://lxlz.jnu.edu.cn",
+         "label_zh": "暨南大学、华侨大学联合招收港澳台和华侨、华人及其他外籍学生入学考试报名", "label_en": "Joint Jinan-Huaqiao entrance examination registration"},
+    ],
+},
+
+]
