@@ -1,0 +1,251 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-12 17시 동기화분 (석·박사 1편)
+
+- 安徽大学 2027-2028 中国政府奖学金 高水平研究生 (카페 Oul2/841)
+
+근거: sie.ahu.edu.cn 2027-2028 학년 중국정부장학금 고수평연구생 항목 간장 PDF(2026-10),
+     같은 문서 영문판, 학교 学校简介(캠퍼스·학원·ESI 지표).
+카페 글의 수치와 대조한 결과 값은 모두 일치했고, 개강(접수 시작)일 2027-01-15가 카페 글에 없다(보완 후보).
+장학금 금액(석 3,000·박 3,500·보험 800)은 학교 간장에 없고 CSC 규정 기준이라 페이지에 그렇게 표기했다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────── 安徽大学 2027-2028 CSC 高水平研究生
+{
+    "slug": "ahu-csc-grad",
+    "cat": "grad",
+    "order": 43,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/841",
+    "checked": "2026. 12. 12",
+    "title_zh": "安徽大学 2027-2028 中国政府奖学金 高水平研究生（硕士·博士 · 3 月 15 日 17:00 截止 · HSK 5 级 210）",
+    "title_en": "Anhui University 2027-2028 Chinese Government Scholarship, High-Level Graduate (master's and PhD, closes 15 March at 17:00, HSK 5 at 210)",
+    "crumb_zh": "安徽大学 硕士·博士（CSC 高水平）",
+    "crumb_en": "Anhui University (CSC high-level master's and PhD)",
+    "eyebrow_zh": "2027-2028 CSC 高水平 / 仅硕士·博士 / 受理机构编号 10357 / 1 月 15 日开放 · 3 月 15 日 17:00 截止 / 导师接收意向书先行",
+    "eyebrow_en": "2027-2028 CSC HIGH-LEVEL / MASTER'S AND PHD ONLY / AGENCY NUMBER 10357 / OPENS 15 JANUARY, CLOSES 15 MARCH AT 17:00 / SUPERVISOR LETTER COMES FIRST",
+    "h1_zh": "安徽大学 2027-2028 CSC 高水平研究生",
+    "h1_en": "Anhui University: 2027-2028 CSC High-Level Graduate programme",
+    "sub_zh": "安徽合肥 · 211·双一流 · 学费·住宿·生活费·保险全额资助 · 申请费 400 元不退",
+    "sub_en": "Hefei, Anhui · Project 211 and Double First-Class · tuition, housing, stipend and insurance covered · ¥400 application fee, non-refundable",
+    "desc_zh": "安徽大学 2027-2028 学年中国政府奖学金“高水平研究生”项目只接收硕士、博士申请，申请时间为北京时间 2027 年 1 月 15 日 08:00 至 3 月 15 日 17:00，受理机构编号 10357。资助内容包括学费、住宿（或住宿补贴）、生活费与综合医疗保险，申请费 400 元不退。中文授课须 HSK 5 级 210 分以上，英文授课非英语母语者须 TOEFL 75 或 IELTS 6.0。硕士不超过 35 岁、博士不超过 40 岁，材料 12 项，其中导师接收意向表与国际教育学院预录取通知书为必备。",
+    "desc_en": "Anhui University's 2027-2028 CSC High-Level Graduate programme takes master's and doctoral applicants only, from 08:00 on 15 January to 17:00 on 15 March 2027 Beijing time, under agency number 10357. The award covers tuition, accommodation or a housing subsidy, a monthly stipend and medical insurance; the ¥400 application fee is non-refundable. Chinese-taught study needs HSK 5 at 210 or above, English-taught study TOEFL 75 or IELTS 6.0 for non-native speakers. Master's applicants are under 35 and doctoral under 40, and twelve documents are required, including the supervisor's acceptance form and the pre-admission notice.",
+    "lead_zh": "这所学校的实际起点不是 3 月 15 日，而是导师。安徽大学要求申请材料里同时有“导师接收意向表”（导师签字、院系盖章）和“国际教育学院预录取通知书”，这两样拿不到，3 月 15 日交了材料也不会进评审。所以时间要倒过来排：先定专业、联系导师、拿签字盖章，再回头填 CSC 系统。奖学金本身是全额的——学费、住宿、生活费、保险都含——但名额由学校推荐、CSC 终审决定，不是学校说了算。",
+    "lead_en": "The real starting line here is not 15 March but the supervisor. Anhui requires both a supervisor's acceptance form (signed by the supervisor and stamped by the school) and a pre-admission notice from the School of International Education in the file, and without them a 15 March submission does not reach review. So the calendar runs backwards: choose the major, approach a supervisor, get the signature and stamp, then fill in the CSC system. The award itself is full — tuition, housing, stipend and insurance — but the university nominates and CSC decides, so the university alone cannot promise it.",
+    "tags_zh": ["2027. 01. 15 08:00 ~ 03. 15 17:00", "HSK 5 级 210 / TOEFL 75", "导师接收意向书必备"],
+    "tags_en": ["15 January to 15 March 2027", "HSK 5 at 210, TOEFL 75", "Supervisor's acceptance required"],
+    "facts_zh": [
+        ("项目", "中国政府奖学金 **高水平研究生**（Type B · 受理机构编号 **10357**）"),
+        ("层次", "**硕士 · 博士**（不接收本科）"),
+        ("申请时间", "**2027. 01. 15 08:00 ~ 03. 15 17:00**（北京时间）"),
+        ("申请费", "**400 元** · 不退 · 未缴不予受理"),
+        ("资助内容", "学费 + 住宿（或住宿补贴） + 生活费 + 综合医疗保险"),
+        ("生活费", "按 CSC 标准：硕士 **3,000 元/月** · 博士 **3,500 元/月**"),
+        ("保险", "按 CSC 标准：**800 元/年**（学习期不满 6 个月 400 元）"),
+        ("语言（中文）", "HSK **5 级 210 分以上**"),
+        ("语言（英文）", "非英语母语者 **TOEFL 75 / IELTS 6.0** 以上"),
+        ("年龄·学历", "硕士：学士 · 一般不超过 **35 岁** / 博士：硕士 · 一般不超过 **40 岁**"),
+        ("必备材料", "**导师接收意向表**（导师签字 + 院系公章） + **国际教育学院预录取通知书**"),
+        ("护照", "有效期须晚于 **2027 年 9 月**"),
+        ("材料", "12 项"),
+        ("结果", "学校初审·面试 → 推荐名单 → CSC 终审 → 《录取通知书》 + JW201"),
+    ],
+    "facts_en": [
+        ("Programme", "Chinese Government Scholarship, **High-Level Graduate** (Type B, agency number **10357**)"),
+        ("Levels", "**Master's and PhD only** — no bachelor's intake"),
+        ("Application window", "**08:00 on 15 January to 17:00 on 15 March 2027**, Beijing time"),
+        ("Application fee", "**¥400**, non-refundable; an unpaid file is not processed"),
+        ("What it covers", "Tuition, accommodation or a housing subsidy, a monthly stipend and medical insurance"),
+        ("Stipend", "Per CSC rules: **¥3,000 a month** at master's level, **¥3,500** at doctoral"),
+        ("Insurance", "Per CSC rules: **¥800 a year** (¥400 for study under six months)"),
+        ("Language, Chinese", "HSK **level 5 at 210 or above**"),
+        ("Language, English", "**TOEFL 75 or IELTS 6.0** and above for non-native speakers"),
+        ("Age and degree", "Master's: a bachelor's degree, generally **under 35**; PhD: a master's, generally **under 40**"),
+        ("Compulsory", "**Supervisor's acceptance form** (signature and school stamp) and the **School of International Education's pre-admission notice**"),
+        ("Passport", "Valid beyond **September 2027**"),
+        ("Documents", "Twelve items"),
+        ("Outcome", "University review and interview, nomination, CSC's final approval, then the admission notice and JW201"),
+    ],
+    "secs_zh": [
+        {"id": "award", "label": "AWARD", "h": "全额资助 — 学费、住宿、生活费、保险", "body": [
+            ("table", {"head": ["项目", "资助内容"], "rows": [
+                ["学费", "免除"],
+                ["住宿", "校内宿舍免费提供，或发给住宿补贴"],
+                ["生活费", "硕士 **3,000 元/月** · 博士 **3,500 元/月**（按 CSC 标准）"],
+                ["综合医疗保险", "**800 元/年**（学习期不满 6 个月为 400 元）"],
+                ["自己承担", "申请费 400 元 · 国际旅费 · 部分生活开销"],
+            ]}),
+            ("p", "安徽大学的简章本身没有写生活费和保险的金额，只写“资助内容与标准按中国政府奖学金有关规定执行”。上表的金额是中国政府奖学金现行标准，同一项目在全国各校一致，写在这里是为了让预算能算，申请前建议在学校或 CSC 系统再核对一次。"),
+            ("p", "奖学金是一人一项。同时被几所学校录取，CSC 只保留一所的奖学金资格；入学后不能换学校、换专业、改学习期限。"),
+        ]},
+        {"id": "schedule", "label": "SCHEDULE", "h": "3 月 15 日是终点，起点是导师", "body": [
+            ("table", {"head": ["顺序", "要做什么", "时间"], "rows": [
+                ["1. 定专业·找导师", "在 CSC 系统查看安徽大学专业与授课语言，选定后给该专业导师发研究计划", "**越早越好（10~12 月）**"],
+                ["2. 导师接收意向表", "导师签字 + 相关院系公章，表格在学校网站下载", "拿到为止"],
+                ["3. 预录取通知书", "凭接收意向表向国际教育学院申请", "拿到为止"],
+                ["4. 系统申请", "CSC 留学管理信息系统中填写并上传 12 项材料", "**2027. 01. 15 08:00 起**"],
+                ["5. 缴申请费", "400 元转账，附言写护照姓名与号码，凭证随材料提交", "与申请同步"],
+                ["6. 初审·面试", "学校审核，必要时电话或视频面试", "**至 03. 15 17:00**"],
+                ["7. 确认邮件", "进入预录取名单后按邮件要求回复确认，逾期由候补替代", "通知期限内"],
+                ["8. CSC 终审", "学校报送推荐名单，CSC 审批", "—"],
+                ["9. 结果", "邮件通知，发《录取通知书》与 JW201", "—"],
+            ]}),
+            ("p", "导师联系通常要一个月以上：研究计划要按导师方向改，签字和院系盖章还要走流程。把这一步放到 2 月才动手，3 月 15 日就只能交一份没有预录取材料的申请。"),
+            ("note", "2027 年 1 月 15 日 08:00 之前系统不开放，早于此准备的只能先做导师和材料两件事。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "学历、年龄、语言三条线", "body": [
+            ("list", [
+                "**国籍**：非中国籍公民，身心健康。",
+                "**硕士**：具有学士学位或同等学历，学习成绩优秀，年龄一般不超过 35 周岁。",
+                "**博士**：具有硕士学位或同等学历，学习成绩优秀，年龄一般不超过 40 周岁。",
+                "**中文授课**：HSK 5 级 210 分以上（须在有效期内，且与所申请专业的语言要求相符）。",
+                "**英文授课**：非英语母语者提交 TOEFL 75 分以上或 IELTS 6.0 以上；英语为母语者按学校要求处理。",
+                "**专业与授课语言**：以 CSC 系统中安徽大学的专业信息为准，简章不另列专业目录。",
+            ]),
+            ("p", "“一般不超过”是留有例外余地的写法。学位取得时间与年龄同时卡线的申请人（例如工作几年后再申请硕士），报名前先和招生办确认自己的情况是否受理，比交费后再问省事。"),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "12 项 — 预录取材料与学习计划最关键", "body": [
+            ("table", {"head": ["#", "材料"], "rows": [
+                ["1", "《中国政府奖学金申请表》（中文或英文填写）"],
+                ["2", "护照首页（有效期晚于 2027 年 9 月；不符请先换发）"],
+                ["3", "经公证的最高学历证明；在校生提交预计毕业证明或在学证明"],
+                ["4", "成绩单（自本科阶段起，至最近一学期，教务/研究生院/学生管理部门开具并盖章）"],
+                ["5", "语言能力证明（HSK 成绩报告，或 IELTS·TOEFL 成绩单）"],
+                ["6", "预录取材料：① 导师接收意向表（导师签字 + 院系公章）② 国际教育学院预录取通知书"],
+                ["7", "来华学习计划（1,000 字以上，中文或英文；博士须中方导师签字）"],
+                ["8", "推荐信 2 封（教授或副教授，中文或英文）"],
+                ["9", "未满 18 周岁者的在华法定监护人法律文件"],
+                ["10", "《外国人体格检查表》复印件（英文填写，6 个月内有效）"],
+                ["11", "无犯罪记录证明（提交日前 6 个月内签发）"],
+                ["12", "其他材料（论文、获奖、科研成果等）"],
+            ]}),
+            ("p", "体检表缺项、没贴照片、照片上没有骑缝章、没有医师与医院签章的，一律无效。无犯罪记录证明和体检都要 6 个月内的，正好是最容易拖到最后的两个——倒排时间时把它们放在 1 月。"),
+            ("note", "材料不清晰或无法识别，后果由申请人承担。学历与成绩单非中文或英文的，要附公证译文。"),
+        ]},
+        {"id": "step", "label": "STEP", "h": "申请费 400 元与评审流程", "body": [
+            ("p", "申请费 400 元人民币，转账到学校指定账户（户名安徽大学，中国农业银行合肥金寨路支行），附言写护照姓名和护照号码，转账凭证提交到国际教育学院。未缴申请费的申请不予受理，无论录取与否都不退。"),
+            ("p", "评审顺序是：学校初审材料 → 必要时电话或视频面试 → 确定预录取名单并发出确认邮件 → 学生本人确认 → 报送国家留学基金委终审 → CSC 审批录取名单 → 邮件通知并发《录取通知书》和 JW201。评审看的是申请材料、学业成绩、综合素质、研究成果和此前导师的评价。"),
+            ("note", "进入预录取名单后没在规定时间内回确认邮件的，名额由候补人选替代。提交后每天看一次邮箱，别只看垃圾箱以外的地方。"),
+        ]},
+        {"id": "conditions", "label": "CONDITIONS", "h": "拿到之后的义务", "body": [
+            ("list", [
+                "**全日制**：在安徽大学全日制学习，遵守学校各项校纪校规。",
+                "**年度评审**：每年参加奖学金年度评审，合格才继续享受；未通过会被中止或终止。",
+                "**按期报到**：不能按报到期限来华的，奖学金资格不予保留。",
+                "**不得变更**：来华后不得变更录取院校、学习专业及学习期限。",
+                "**一项奖学金**：同时被多校录取，CSC 只保留一所的资格。",
+            ]),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "合肥的 211，材料与工程是双一流学科", "body": [
+            ("p", "安徽大学 1928 年在安庆建校，1956 年迁到省会合肥，1958 年 9 月 16 日毛泽东题写校名，这一天被定为校庆日。学校是教育部与安徽省共建高校、1996 年进入“211 工程”、2017 年起进入国家“双一流”建设。"),
+            ("p", "校园有磬苑、龙河、史河路、泗州路四个校区加一个国家大学科技园，占地 2,831 亩，设 33 个学院（教学部）。一级学科博士点与专业学位博士点共 23 个，硕士点 65 个；世界一流建设学科 1 个（材料科学与工程），国家级重点学科 2 个，省级重点学科 25 个。"),
+            ("p", "国际指标上，材料科学、化学、工程、计算机、数学、环境/生态、物理、生物/生化、一般社会科学、临床医学、地球科学 11 个学科进入 ESI 全球前 1%，其中 3 个在前 2‰。计算机科学与技术、化学、应用经济学在 2024 软科中国最好学科排名中进入前 20。"),
+            ("p", "国际学生由国际教育学院负责，办公地点在龙河校区。合肥是高铁枢纽，到南京约一小时、到上海约两小时，生活成本比一线城市低，工科与材料方向的实验室资源是它在这一档里的优势。"),
+        ]},
+        {"id": "notes", "label": "NOTES", "h": "报名前先确认这四件事", "body": [
+            ("list", [
+                "**先拿导师接收意向表**：没有它和预录取通知书，3 月 15 日交的材料进不了评审。",
+                "**1 月 15 日才开放系统**：之前只能做导师和材料，别以为可以更早提交。",
+                "**HSK 5 级 210 分**：中文授课的门槛高于不少学校的 180 分，5 级 180~209 分的要重考或改走英文授课。",
+                "**生活费与保险按 CSC 标准**：简章没写金额，预算按硕士 3,000 / 博士 3,500 元/月计，申请前再核对一次。",
+            ]),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "award", "label": "AWARD", "h": "Fully funded: tuition, housing, stipend and insurance", "body": [
+            ("table", {"head": ["Item", "What the award covers"], "rows": [
+                ["Tuition", "Waived"],
+                ["Accommodation", "Free on-campus housing, or a housing subsidy"],
+                ["Stipend", "**¥3,000 a month** at master's level, **¥3,500** at doctoral (CSC standard)"],
+                ["Medical insurance", "**¥800 a year** (¥400 for study under six months)"],
+                ["Your own cost", "The ¥400 application fee, international travel and some living expenses"],
+            ]}),
+            ("p", "Anhui's own guide does not state the stipend or insurance amounts, saying only that coverage and standards follow the Chinese Government Scholarship rules. The figures above are those current rules, the same at every university under this programme; they are here so the budget can be built, and worth re-checking on the university or CSC page before applying."),
+            ("p", "One person, one award. Where several universities admit the same applicant, CSC keeps the scholarship at one of them, and after arrival the university, major and study period cannot be changed."),
+        ]},
+        {"id": "schedule", "label": "SCHEDULE", "h": "15 March is the finish; the supervisor is the start", "body": [
+            ("table", {"head": ["Order", "What to do", "When"], "rows": [
+                ["1. Major and supervisor", "Check Anhui's majors and teaching languages in the CSC system, then send a research plan to a supervisor in that field", "**As early as possible (October to December)**"],
+                ["2. Acceptance form", "Signed by the supervisor and stamped by the school; the form is on the university site", "Until obtained"],
+                ["3. Pre-admission notice", "Apply to the School of International Education with the acceptance form", "Until obtained"],
+                ["4. System application", "Complete the CSC application system and upload the twelve documents", "**From 08:00 on 15 January 2027**"],
+                ["5. Application fee", "Transfer ¥400 with the passport name and number in the reference, and submit the receipt", "With the application"],
+                ["6. Review and interview", "The university reviews and may interview by phone or video", "**Until 17:00 on 15 March**"],
+                ["7. Confirmation email", "If nominated, reply as the email requires; a late reply is replaced from the waiting list", "Within the stated period"],
+                ["8. CSC approval", "The university submits its nominees and CSC approves", "—"],
+                ["9. Result", "Notified by email, with the admission notice and JW201", "—"],
+            ]}),
+            ("p", "Contacting a supervisor usually takes over a month: the research plan is revised to their field, and the signature and school stamp have their own queue. Starting that in February leaves a 15 March file with no pre-admission papers in it."),
+            ("note", "The system does not open before 08:00 on 15 January 2027, so work before that is the supervisor and the documents."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "Three lines: degree, age and language", "body": [
+            ("list", [
+                "**Nationality**: a non-Chinese citizen in good physical and mental health.",
+                "**Master's**: a bachelor's degree or equivalent and strong results, generally under 35.",
+                "**PhD**: a master's degree or equivalent and strong results, generally under 40.",
+                "**Chinese-taught**: HSK level 5 at 210 or above, within validity and matching the major's requirement.",
+                "**English-taught**: non-native speakers submit TOEFL 75 or above, or IELTS 6.0 or above.",
+                "**Major and language**: follow Anhui's programme information in the CSC system; the guide does not print a separate major list.",
+            ]),
+            ("p", "\"Generally under\" leaves room for exceptions. An applicant whose graduation date and age both sit near the line — someone returning to a master's after several years of work, for instance — should check with admissions before paying, not after."),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "Twelve items, with the pre-admission papers and study plan the heaviest", "body": [
+            ("table", {"head": ["#", "Document"], "rows": [
+                ["1", "Chinese Government Scholarship application form, in Chinese or English"],
+                ["2", "Passport identity page, valid beyond September 2027; renew first if not"],
+                ["3", "Notarised highest diploma; current students submit expected-graduation or enrolment proof"],
+                ["4", "Transcripts from the bachelor's level to the latest semester, issued and stamped by the school"],
+                ["5", "Language evidence: an HSK report, or IELTS or TOEFL"],
+                ["6", "Pre-admission papers: (a) the supervisor's acceptance form, signed and stamped; (b) the School of International Education's pre-admission notice"],
+                ["7", "Study plan of over 1,000 characters or words in Chinese or English, signed by the Chinese supervisor for PhD applicants"],
+                ["8", "Two recommendation letters from professors or associate professors"],
+                ["9", "Legal guardianship documents in China for applicants under 18"],
+                ["10", "Copy of the Foreigner Physical Examination Form, completed in English, valid six months"],
+                ["11", "Non-criminal record certificate issued within six months before submission"],
+                ["12", "Other material such as papers, awards and research output"],
+            ]}),
+            ("p", "A physical examination form with missing items, no photograph, no sealed stamp over the photograph, or no doctor's and hospital's stamp is invalid. Both the medical form and the police certificate must be under six months old, which makes them the two easiest to leave too late — put them in January when planning backwards."),
+            ("note", "Unclear or unreadable uploads are the applicant's risk. Diplomas and transcripts not in Chinese or English need notarised translations."),
+        ]},
+        {"id": "step", "label": "STEP", "h": "The ¥400 fee and how the review runs", "body": [
+            ("p", "The application fee is ¥400, transferred to the university's account (Anhui University, Agricultural Bank of China, Hefei Jinzhai Road branch) with the passport name and number in the reference, and the receipt submitted to the School of International Education. An unpaid application is not processed, and the fee is not refunded whether or not the applicant is admitted."),
+            ("p", "The order is: the university's first review, a phone or video interview if needed, a nominated list with a confirmation email, the applicant's own confirmation, submission to the China Scholarship Council, CSC's approval, then email notification with the admission notice and JW201. The decision weighs the documents, academic record, overall merit, research output and the supervisor's view."),
+            ("note", "A nominee who does not confirm within the stated period is replaced from the waiting list. Check mail daily after submitting, including the folders mail tends to hide in."),
+        ]},
+        {"id": "conditions", "label": "CONDITIONS", "h": "What comes with the award", "body": [
+            ("list", [
+                "**Full-time study** at Anhui University, following all university rules.",
+                "**Annual review** each year; funding continues only on passing, and failure means suspension or termination.",
+                "**Register on time**: a student who cannot arrive by the registration deadline loses the award.",
+                "**No changes**: the host university, major and study period cannot be altered after arrival.",
+                "**One award only**: where several universities admit the same person, CSC keeps one.",
+            ]),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "A Project 211 university in Hefei, with materials as its Double First-Class discipline", "body": [
+            ("p", "Anhui University was founded in Anqing in 1928 and moved to the provincial capital Hefei in 1956. Mao Zedong wrote the university's name on 16 September 1958, and that date is kept as its anniversary. It is jointly supported by the Ministry of Education and Anhui Province, joined Project 211 in 1996 and the national Double First-Class build in 2017."),
+            ("p", "It has four campuses — Qingyuan, Longhe, Shihe Road and Sizhou Road — plus a national university science park, covering 2,831 mu, with 33 schools and teaching departments. It offers 23 doctoral degree points at first level and in professional degrees, and 65 master's points, with one world-class discipline (materials science and engineering), two national key disciplines and 25 provincial ones."),
+            ("p", "Eleven disciplines are in the ESI global top 1% — materials, chemistry, engineering, computer science, mathematics, environment and ecology, physics, biology and biochemistry, social sciences generally, clinical medicine and geoscience — three of them in the top 2‰. Computer science, chemistry and applied economics were ranked in the Chinese top 20 by ShanghaiRanking in 2024."),
+            ("p", "International students are handled by the School of International Education on the Longhe campus. Hefei is a high-speed rail hub about an hour from Nanjing and two from Shanghai, with living costs below the first-tier cities; the laboratory base in engineering and materials is what this university offers at its level."),
+        ]},
+        {"id": "notes", "label": "NOTES", "h": "Four things to settle before applying", "body": [
+            ("list", [
+                "**Get the acceptance form first**: without it and the pre-admission notice, a 15 March file does not reach review.",
+                "**The system opens on 15 January**: before that, only the supervisor and the documents can move.",
+                "**HSK 5 at 210**: higher than the 180 many universities accept — a 5 at 180 to 209 means retaking it or switching to an English-taught major.",
+                "**Stipend and insurance follow CSC rules**: the guide prints no figures, so budget ¥3,000 (master's) or ¥3,500 (PhD) a month and re-check before applying.",
+            ]),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/841", "kind": "cafe",
+         "label_zh": "韩语原版简章 — 安徽大学 2027-2028 CSC 高水平研究生", "label_en": "Korean original — Anhui University 2027-2028 CSC high-level graduate"},
+        {"url": "https://sie.ahu.edu.cn/_upload/article/files/37/e5/c758d1c04c1b9f8bed8385aec3bd/8f645b78-fba5-4907-b5d4-958842af660e.pdf",
+         "label_zh": "安徽大学 2027-2028 学年中国政府奖学金高水平研究生项目招生简章（PDF·2026 年 10 月）", "label_en": "Anhui University 2027-2028 CSC High-Level Graduate brochure (PDF, October 2026)"},
+        {"url": "https://sie.ahu.edu.cn",
+         "label_zh": "安徽大学国际教育学院（招生通知与导师接收意向表下载）", "label_en": "Anhui University School of International Education (notices and supervisor acceptance form)"},
+        {"url": "https://www.campuschina.org",
+         "label_zh": "中国政府奖学金来华留学管理信息系统（CSC 申请入口）", "label_en": "Chinese Government Scholarship application system (CSC entry)"},
+    ],
+},
+
+]
