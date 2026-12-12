@@ -692,6 +692,130 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/zju.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/csc-high-level.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-high-level.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csc-high-level.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/csc-high-level.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/csc-high-level.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/csc-korea-type-a.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-korea-type-a.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csc-korea-type-a.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/csc-korea-type-a.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/csc-korea-type-a.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/early-study.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/early-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/early-study.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/fudan.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/fudan.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fudan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/fudan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/fudan.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/language.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/language.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/language.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/medicine-compare.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/medicine-compare.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/medicine-compare.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/medicine.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/medicine.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/undergraduate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/undergraduate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/medicine.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/pku-grad.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/pku-grad.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/pku-grad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/pku-undergrad.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/pku-undergrad.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku-routes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku-routes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/pku-undergrad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/sjtu.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/sjtu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sjtu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/sjtu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/sjtu.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/tsinghua.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/tsinghua.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tsinghua.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/tsinghua.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/tsinghua.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/guide/zju.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/zju.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zju.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/zju.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/guide/zju.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>

@@ -60,6 +60,25 @@ def collect():
         "alts": {"ko": SITE + "/", "zh-Hans": SITE + "/zh/", "en": SITE + "/en/", "x-default": SITE + "/"},
     })
 
+    # 한국어 요강 (/guide/) — ko_guide_build.py 가 만드는 12쪽 + 허브
+    kdir = os.path.join(ROOT, "guide")
+    if os.path.isdir(kdir):
+        for name in sorted(os.listdir(kdir)):
+            if not name.endswith(".html"):
+                continue
+            rel = f"guide/{name}"
+            canon, alts = head_links(rel)
+            if not canon:
+                continue
+            hub = name == "index.html"
+            entries.append({
+                "loc": canon,
+                "lastmod": git_date(rel),
+                "priority": "0.9" if hub else "0.8",
+                "changefreq": "weekly" if hub else "monthly",
+                "alts": alts,
+            })
+
     for lang in ("zh", "en"):
         for name in sorted(os.listdir(os.path.join(ROOT, lang, "guide"))):
             if not name.endswith(".html"):
