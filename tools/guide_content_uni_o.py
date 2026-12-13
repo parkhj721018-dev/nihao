@@ -2,8 +2,11 @@
 """요강 상세 페이지 콘텐츠 — 대학 13 : 清华大学 2027 丘成桐数学科学领军人才培养计划（第二批次 · 境外）
 
 출처:
-- 다음 카페 공개 발행 글 (Oul3/931, 2026-12-10 10:57) 「[칭화대학교] 2027 수학과학 선도인재 2차(해외)」
-  https://cafe.daum.net/nihaoabroad/Oul3/931
+- 다음 카페 공개 발행 글 (Oul3/931, 2026-12-10 10:57 → Oul3/954로 재발행 2026-12-13 12:04)
+  「[본과][칭화대학교] 2027 수학과학 선도인재 2차(해외) — 9~12학년, 12월 20일 마감」
+  https://cafe.daum.net/nihaoabroad/Oul3/954
+  — 954는 931의 문장을 새로 쓴 재발행본이다. 마감 12.20·9~12학년·수학 I·II와 물리(영어·온라인)·
+    베이징 영어 면접·2~6월 예과·응시료 없음이 모두 같아 페이지 내용은 바꾸지 않고 카페 링크만 954로 교체했다.
 - Tsinghua University 2027 Yau Mathematical Sciences Leaders Program (Second Round)
   Admissions Guidelines (영문, 2026-12-08)
   https://join-tsinghua.edu.cn/info/1179/2287.htm
@@ -25,8 +28,8 @@ PAGES = [
     "slug": "tsinghua-leaders",
     "cat": "undergrad",
     "order": 18,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/931",
-    "checked": "2026. 12. 10",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/954",
+    "checked": "2026. 12. 13",
     "title_zh": "清华大学 2027 丘成桐数学科学领军人才培养计划（第二批次）招生简章（境外 9~12 年级 · 12 月 20 日截止）",
     "title_en": "Tsinghua University 2027 Yau Mathematical Sciences Leaders Program, second round (Grades 9–12 outside mainland China, closes 20 December)",
     "crumb_zh": "清华大学 数学领军计划",
