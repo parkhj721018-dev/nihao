@@ -189,7 +189,6 @@ PAGES = [
             ]}),
             ("p", "两张日期卡（体检表、无犯罪记录）都是 **6 个月**，准备顺序上先办这两张，再回头做公证——学历公证在中国驻当地使领馆做认证常常要更久。所有材料上传**原件扫描件**，非中英文的附公证译文，报到时要带原件与公证件核验。"),
             ("p", "个人陈述和推荐信有模板可下载，但学校对内容的判断标准写在评审原则里：学术基础、语言能力、面试表现、材料真实性、学科匹配度五项。个人陈述只写「喜欢中国」很难得分，写清楚为什么是这个专业、过去做过什么更有效。"),
-            ("note", "学校在简章末尾写明「请勿委托任何中介机构代办申请」，兰杉奖学金 FAQ 也答「不建议通过中介申请」。委托与否由申请人自己决定，官方申请渠道只有学院官网与 njust.17gz.org。"),
         ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "兰杉奖学金：本科 4 个等级，A+ 含生活费", "body": [
             ("table", {"head": ["等级", "资助内容", "往期名额参考"], "rows": [
@@ -299,7 +298,6 @@ PAGES = [
             ]}),
             ("p", "The medical record and the police certificate both run on **six-month** clocks, so they come first and the notarisations follow — authentication at a Chinese embassy often takes longer than applicants expect. Everything is uploaded as a scan of the **original**, with notarised translations where needed, and the originals come to registration."),
             ("p", "Templates exist for the personal statement and the recommendation letters, but the guide's review criteria say what is actually scored: academic foundation, language, interview, authenticity of documents, and fit with the discipline. A statement that only says the applicant likes China scores little; why this major, and what has been done towards it, does."),
-            ("note", "The guide closes with a line asking applicants not to entrust agencies, and the scholarship FAQ answers the same way. The choice is the applicant's; the official channels are the school site and njust.17gz.org."),
         ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "Lancers Scholarship: four undergraduate tiers, A+ with a stipend", "body": [
             ("table", {"head": ["Tier", "Coverage", "Recent places"], "rows": [

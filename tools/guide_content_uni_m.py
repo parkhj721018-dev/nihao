@@ -458,7 +458,7 @@ PAGES = [
             ]}),
             ("list", [
                 "**B 类要跑两个系统**：先在 CSC 系统（campuschina.org）填申请、机构代码填 10486、类别选 B；再到武大校内系统申请，经费来源选 CGS(Type B)。拿到推荐资格后，还要回 CSC 系统补交预录取通知书。",
-                "**B 类免申请费**：学校明确“高水平研究生项目不需要缴纳申请费”，也不委托中介招生。",
+                "**B 类免申请费**：学校明确“高水平研究生项目不需要缴纳申请费”。",
                 "**青年优才 2 个专业**：摄影测量与遥感（测绘遥感信息工程国家重点实验室）、公共卫生（公共卫生学院），英文授课、2 年“1+1”——第一年在武大上课与准备论文，第二年回本国边工作边写论文，回中国答辩。",
                 "**青年优才资格**：未满 45 周岁、学士以上学历、3 年以上工作经历，且为处级及以上公务员、机构企业高管、高校科研机构行政管理人员、国际组织任职或实习经历四类之一。",
                 "**不能叠加**：已获其他各类奖学金者不能申请 B 类；奖学金生每年须参加年度评审。",
@@ -572,7 +572,7 @@ PAGES = [
             ]}),
             ("list", [
                 "**Type B means two systems**: complete the CSC application at campuschina.org under agency 10486 and category B, then apply in the university system choosing CGS (Type B). Once recommended, go back to the CSC system to add the pre-admission notice.",
-                "**Type B charges no application fee**: the university states the programme is free to apply to and uses no agents.",
+                "**Type B charges no application fee**: the university states the programme is free to apply to.",
                 "**Two Youth of Excellence programmes**: photogrammetry and remote sensing (State Key Laboratory of Surveying, Mapping and Remote Sensing Information Engineering) and public health (School of Public Health), taught in English over two years in a 1+1 pattern — the first year at Wuhan for coursework and thesis preparation, the second back home writing while working, with the defence in China.",
                 "**Youth of Excellence eligibility**: under 45, a bachelor's degree or above, three years' work experience, and one of four backgrounds — a division-chief level official or above, a senior manager of an institution or enterprise, a university or research institute administrator, or relevant work or internship in an international organisation.",
                 "**No stacking**: Type B is closed to anyone holding another scholarship, and scholarship holders go through an annual review.",
