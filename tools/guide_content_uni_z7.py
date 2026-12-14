@@ -405,8 +405,8 @@ PAGES = [
         ]},
         {"id": "majors", "label": "MAJORS", "h": "37 个专业：中文 30 个、英文 7 个，同一价", "body": [
             ("table", {"head": ["授课语言", "专业数", "CSCA 科目分组", "学费"], "rows": [
-                ["中文", "**30**", "中文+数学（15 个）· 中文+数学+物理（4 个）· 中文+数学+化学（8 个）· 文科中文+数学（2 个）· 中文+数学（设计 2 个）", "**18,000 元/年**"],
-                ["英文", "**7**", "数学（4 个）· 数学+物理（2 个）· 数学+化学（1 个）", "**18,000 元/年**"],
+                ["中文", "**30**", "中文+数学（16 个）· 中文+数学+物理（5 个）· 中文+数学+化学（7 个）· 文科中文+数学（2 个）", "**18,000 元/年**"],
+                ["英文", "**7**", "数学（3 个）· 数学+物理（3 个）· 数学+化学（1 个）", "**18,000 元/年**"],
             ]}),
             ("p", "中文授课 30 个专业里，师范与中文类是主体：**汉语国际教育、汉语言、特殊教育、学前教育、科学教育**，加上地理科学、城乡规划、法学、行政管理、思想政治教育、智能制造工程、交通运输、机器人工程、计算机科学与技术、软件工程、电子商务、国际经济与贸易、化学（能源与催化材料）、药学、生物技术（制药）、生物科学、产品设计、环境设计、数字媒体艺术、艺术与科技、应用心理学、美术学、戏剧影视文学、舞蹈学、音乐学。"),
             ("p", "英文授课 7 个：**环境科学与工程、智能制造工程、计算机科学与技术、工商管理、国际经济与贸易、电子信息工程、应用心理学**。这条线不需要 HSK，CSCA 也不考中文科目，但要按专业考数学，理工三个专业再加物理，环境科学与工程加的是化学。"),
@@ -541,8 +541,8 @@ PAGES = [
         ]},
         {"id": "majors", "label": "MAJORS", "h": "37 majors, 30 in Chinese and 7 in English, all at one price", "body": [
             ("table", {"head": ["Teaching language", "Majors", "CSCA groups", "Tuition"], "rows": [
-                ["Chinese", "**30**", "Chinese and mathematics (15) · Chinese, mathematics and physics (4) · Chinese, mathematics and chemistry (8) · humanities Chinese and mathematics (2) · Chinese and mathematics for design (2)", "**18,000 RMB a year**"],
-                ["English", "**7**", "Mathematics (4) · mathematics and physics (2) · mathematics and chemistry (1)", "**18,000 RMB a year**"],
+                ["Chinese", "**30**", "Chinese and mathematics (16) · Chinese, mathematics and physics (5) · Chinese, mathematics and chemistry (7) · humanities Chinese and mathematics (2)", "**18,000 RMB a year**"],
+                ["English", "**7**", "Mathematics (3) · mathematics and physics (3) · mathematics and chemistry (1)", "**18,000 RMB a year**"],
             ]}),
             ("p", "Among the 30 Chinese-taught majors, teaching and Chinese language dominate: **teaching Chinese to speakers of other languages, Chinese language, special education, early childhood education and science education**, alongside geography, urban planning, law, public administration, ideological and political education, intelligent manufacturing engineering, transportation, robotics, computer science and technology, software engineering, e-commerce, international economics and trade, chemistry (energy and catalytic materials), pharmacy, biotechnology (pharmacy), biology, product design, environmental design, digital media arts, art and technology, applied psychology, fine arts, theatre film and television literature, dance and musicology."),
             ("p", "The seven English-taught majors are **environmental science and engineering, intelligent manufacturing engineering, computer science and technology, business administration, international economics and trade, electronic and information engineering, and applied psychology**. This track needs no HSK and the CSCA carries no Chinese paper, but mathematics is common, physics comes with the three engineering majors, and environmental science and engineering adds chemistry."),
