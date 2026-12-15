@@ -44,9 +44,9 @@ PAGES = [
     "sub_en": "Xiamen, Fujian · founded by Tan Kah Kee in 1921 as China's first university created by overseas Chinese · 211, 985, Double First-Class · chemistry, materials science and engineering in the top 1 per mille of ESI · four campuses in Siming, Xiang'an, Zhangzhou and Malaysia · tuition 26,000 to 45,000 RMB",
     "desc_zh": "厦门大学 2027 年国际学生硕士：2027 年 9 月入学，中文授课 3 年、英文授课 2 年。自费申请 2026 年 12 月 1 日开网、2027 年 5 月 31 日截止；中国政府奖学金 B 类 2 月 20 日，福建省政府奖学金、厦大新生奖学金与海岸带奖学金 4 月 30 日。中文授课人文社科、经管法、艺术要求 HSK 五级 210 分，理工医与体育要求 HSK 四级 210 分；英文授课要求 TOEFL iBT 80 或 IELTS 6.0。年龄一般不超过 45 周岁。学费按授课语言与学科分档，中文 2.6 万或 3 万元、英文 3.9 万或 4.5 万元，报名费 400 元不退。",
     "desc_en": "Xiamen University admits international master's students for September 2027, over three years in Chinese-taught and two years in English-taught programmes. Self-funded applications open on 1 December 2026 and close on 31 May 2027; CSC Type B closes on 20 February and the Fujian provincial, XMU newcomer and coastal scholarships on 30 April. Chinese-taught humanities, business, law and arts ask for HSK level 5 at 210, while science, engineering, medicine and sport ask for level 4 at 210; English-taught programmes ask for TOEFL iBT 80 or IELTS 6.0. Applicants should generally be under 45. Tuition runs 26,000 or 30,000 RMB a year in Chinese and 39,000 or 45,000 in English, with a non-refundable 400 RMB application fee.",
-    "lead_zh": "厦大这份简章里，最容易被看错的是三件事。第一，**同一门学科，中文授课和英文授课的学制和学费都不同**——中文 3 年、英文 2 年，学费相差 1.3 万~1.5 万元一年，所以先定授课语言，再比学校。第二，**中文门槛不是一条线**：人文社科、经管法、艺术要 HSK 五级 210 分，理工医和体育只要 HSK 四级 210 分，两条线差一整级，理工科学生拿四级成绩也能进。第三，**截止日有三个**：CSC B 类 2 月 20 日、福建省与学校奖学金 4 月 30 日、自费 5 月 31 日。想拿奖学金的人按 2 月排，别按 5 月排。",
-    "lead_en": "Three things are easy to misread here. First, **the same university and often the same subject run different lengths and prices depending on the language of instruction** — three years in Chinese, two in English, with tuition 13,000 to 15,000 RMB apart per year, so settle the language before comparing schools. Second, **the Chinese threshold is not one line**: humanities, business, law and arts need HSK level 5 at 210, while science, engineering, medicine and sport need only level 4 at 210, a whole level lower, so a science student can enter with a level 4 result. Third, **there are three closing dates** — CSC Type B on 20 February, the Fujian provincial and university newcomer scholarships on 30 April, and self-funded on 31 May. Anyone wanting a scholarship should plan for February, not May.",
-    "tags_zh": ["中文 3 年·英文 2 年，学费差 1.3 万", "理工医 HSK 4 级 210 即可", "自费 5 月 31 日·CSC B 类 2 月 20 日"],
+    "lead_zh": "厦大这份简章里，最容易被看错的是三件事。第一，**同一门学科，中文授课和英文授课的学制和学费都不同**——中文 3 年、英文 2 年，同一门学科每年学费差 9,000~15,000 元，所以先定授课语言，再比学校。第二，**中文门槛不是一条线**：人文社科、经管法、艺术要 HSK 五级 210 分，理工医和体育只要 HSK 四级 210 分，两条线差一整级，理工科学生拿四级成绩也能进。第三，**截止日有三个**：CSC B 类 2 月 20 日、福建省与学校奖学金 4 月 30 日、自费 5 月 31 日。想拿奖学金的人按 2 月排，别按 5 月排。",
+    "lead_en": "Three things are easy to misread here. First, **the same university and often the same subject run different lengths and prices depending on the language of instruction** — three years in Chinese, two in English, with tuition 9,000 to 15,000 RMB apart a year, so settle the language before comparing schools. Second, **the Chinese threshold is not one line**: humanities, business, law and arts need HSK level 5 at 210, while science, engineering, medicine and sport need only level 4 at 210, a whole level lower, so a science student can enter with a level 4 result. Third, **there are three closing dates** — CSC Type B on 20 February, the Fujian provincial and university newcomer scholarships on 30 April, and self-funded on 31 May. Anyone wanting a scholarship should plan for February, not May.",
+    "tags_zh": ["中文 3 年·英文 2 年，学费差 0.9 万~1.5 万", "理工医 HSK 4 级 210 即可", "自费 5 月 31 日·CSC B 类 2 月 20 日"],
     "tags_en": ["Three years in Chinese, two in English, a 13,000 RMB gap", "HSK 4 at 210 is enough for science and medicine", "Self-funded 31 May, CSC Type B 20 February"],
     "facts_zh": [
         ("学校", "**厦门大学（XMU）** · 1921 年陈嘉庚创办，中国近代教育史上第一所华侨创办的大学 · 211 工程·985 工程·「双一流」 · 化学、生物学、海洋科学、生态学、统计学、教育学 6 个学科入选第二轮「双一流」建设学科 · 化学、材料科学、工程学进入 ESI 全球前 1‰"),
@@ -182,7 +182,7 @@ PAGES = [
                         ["校外租房（参考）", "思明 2,500 元/间/月 · 翔安 500~1,000 元/间/月"],
                     ],
                 }],
-                ["note", "按学年收费，以人民币计，不含教材费。**同一个专业中文授课与英文授课学费相差 1.3 万~1.5 万元一年**，两年下来 2.6 万~3 万元；英文授课省一年时间，但每年更贵。预算要连同保险、住宿、伙食一起算：思明校区双人间按 50 元/天估算，一年住宿约 1.8 万元，比翔安贵得多。"],
+                ["note", "按学年收费，以人民币计，不含教材费。**同一门学科，中文授课与英文授课学费相差 9,000~15,000 元一年**，两年下来 1.8 万~3 万元；英文授课省一年时间，但每年更贵。预算要连同保险、住宿、伙食一起算：思明校区双人间按 50 元/天估算，一年住宿约 1.8 万元，比翔安贵得多。"],
             ],
         },
         {
@@ -323,7 +323,7 @@ PAGES = [
                         ["Off-campus rent (guide)", "About 2,500 RMB a month near Siming, 500 to 1,000 near Xiang'an"],
                     ],
                 }],
-                ["note", "Tuition is charged by the year in RMB and excludes textbooks. **The same programme costs 13,000 to 15,000 RMB more a year in English**, or 26,000 to 30,000 over the degree, in exchange for finishing a year sooner. Budget beyond tuition: a Siming twin room at 50 RMB a day comes to roughly 18,000 RMB a year, far more than Xiang'an."],
+                ["note", "Tuition is charged by the year in RMB and excludes textbooks. **The same subject costs 9,000 to 15,000 RMB more a year in English**, or 18,000 to 30,000 over the degree, in exchange for finishing a year sooner. Budget beyond tuition: a Siming twin room at 50 RMB a day comes to roughly 18,000 RMB a year, far more than Xiang'an."],
             ],
         },
         {
