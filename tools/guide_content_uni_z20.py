@@ -1,0 +1,387 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-17 02시 30분 동기화분 (2편)
+
+- 上海交通大学医学院 2027 국제학생 학부(중국어 수업) — 카페 Oul3/985 (2026. 12. 16 21:49 공개 발행)
+- 四川大学 2027 국제학생 硕士·博士 — 카페 Oul2/849 (2026. 12. 17 00:07 공개 발행)
+
+근거
+上海交通大学医学院 留学生教育中心
+  https://www.shsmu.edu.cn/iso/info/1034/1664.htm (2027 国际本科生中文授课项目招生简章, 2026-12-15)
+  https://www.shsmu.edu.cn/xygk/xyjj.htm (医学院简介)
+  https://www.shsmu.edu.cn/xygk/fzlc/xyyg.htm (医学院沿革)
+四川大学留学生管理办公室
+  https://global.scu.edu.cn/oso/article/details/7c5388ac-3600-4fc2-ae35-e802e6e09432 (2027 SCU Admission Guide)
+  https://global.scu.edu.cn/oso/article/index/1072 · 1099 · 1070 · 1100 (硕士·博士申请资格·学费)
+  https://global.scu.edu.cn/oso/article/index/1111 (申请时间)
+
+카페 글과 대조해 원문에 있는 값만 실었다. 유학원(중개) 배제 문구와 학교 직통 연락처(전화·메일)는 넣지 않았다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────── 上海交通大学医学院 2027 학부
+{
+    "slug": "shsmu-med-2027",
+    "cat": "undergrad",
+    "order": 45,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/985",
+    "checked": "2026. 12. 16",
+    "title_zh": "上海交通大学医学院 2027 国际学生本科（中文授课）— 临床医学·口腔医学各 5 年，3 月 31 日截止",
+    "title_en": "Shanghai Jiao Tong University School of Medicine 2027 international bachelor's (Chinese-taught) — five years of clinical medicine or dentistry, closing 31 March",
+    "crumb_zh": "上海交通大学医学院 本科（2027 年）",
+    "crumb_en": "SJTU School of Medicine (bachelor's, 2027)",
+    "eyebrow_zh": "临床医学·口腔医学各 5 年 / 全中文授课 / 2027 年 3 月 31 日截止 / 学费 29,000 元一年",
+    "eyebrow_en": "FIVE YEARS EACH IN CLINICAL MEDICINE AND DENTISTRY / ALL IN CHINESE / CLOSING 31 MARCH 2027 / 29,000 RMB A YEAR",
+    "h1_zh": "上海交通大学医学院 2027 年国际学生本科（中文授课）",
+    "h1_en": "Shanghai Jiao Tong University School of Medicine: 2027 bachelor's programmes for international students, taught in Chinese",
+    "sub_zh": "上海 · 1896 年圣约翰大学医学院源流 · 1997 年「211 工程」· 2005 年「985 工程」· 13 所附属医院 · 国家医学中心 5 个",
+    "sub_en": "Shanghai · descended from the medical school of St John's University, 1896 · Project 211 in 1997 and Project 985 in 2005 · 13 affiliated hospitals · five national medical centres",
+    "desc_zh": "上海交通大学医学院 2027 年 9 月入学的国际学生本科只开两个专业：临床医学和口腔医学，各 5 年，全部中文授课，学费一律 29,000 元一年。2026 年 12 月 25 日起网上报名，2027 年 3 月 31 日截止，7 月起发录取通知书。语言门槛是 HSK 5 级 200 分或 6 级 180 分，另需 CSCA 理科中文、数学、物理、化学四科成绩。报名费 800 元不退，双人间宿舍每人每天 40 元，保险 800 元一年。",
+    "desc_en": "For September 2027 the School of Medicine opens two international bachelor's programmes only — clinical medicine and dentistry, five years each, taught entirely in Chinese, at 29,000 RMB a year. Online applications open on 25 December 2026 and close on 31 March 2027, with admission letters from July. The language bar is HSK 5 at 200 or HSK 6 at 180, plus CSCA results in four science subjects: Chinese, mathematics, physics and chemistry. The 800 RMB application fee is not refunded, a twin room costs 40 RMB a day per bed and insurance is 800 RMB a year.",
+    "lead_zh": "医学部的门槛写在三处：**语言**（HSK 5 级 200 分或 6 级 180 分）、**考试**（CSCA 理科中文·数学·物理·化学四科）、**钱**（报名费 800 元不退 + 一年 29,000 元）。报名 **2026 年 12 月 25 日**开始、**2027 年 3 月 31 日**截止，只在学校国际学生系统里交。文件通过后还有面试，**录取通知书 7 月起**发放；拿到预录取结果后 **2 周内**要先交学费占位，逾期取消。",
+    "lead_en": "The bar sits in three places: **language** (HSK 5 at 200 or HSK 6 at 180), **the CSCA** (Chinese, mathematics, physics and chemistry), and **money** (an 800 RMB application fee that is never refunded plus 29,000 RMB a year). Applications run from **25 December 2026** to **31 March 2027** through the school's international student system only. Files that pass go to interview, **admission letters come from July**, and an offer must be secured by paying tuition **within two weeks** of the preliminary result or it lapses.",
+    "tags_zh": ["截至 2027. 03. 31", "临床·口腔各 5 年 · 全中文", "HSK 5 级 200 / 6 级 180"],
+    "tags_en": ["Closes 31 March 2027", "Five years each, all in Chinese", "HSK 5 at 200 or HSK 6 at 180"],
+    "facts_zh": [
+        ("学校", "**上海交通大学医学院** · 1896 年**圣约翰大学医学院**源流，1952 年三校医学系合并为**上海第二医学院**，1985 年改上海第二医科大学，2005 年与上海交通大学合并 · **1997 年「211 工程」· 2005 年「985 工程」**"),
+        ("招生专业", "**临床医学（临床医学）5 年** · **口腔医学（口腔医学）5 年** · 两个专业**全部中文授课** · 毕业授予**上海交通大学学士学位**"),
+        ("报名时间", "**2026 年 12 月 25 日 ~ 2027 年 3 月 31 日** · 学校国际学生入学申请系统在线提交 · 2027 年 9 月初开学（具体日期见录取通知书）"),
+        ("申请资格", "非中国国籍、品行端正、身心健康 · **高中毕业以上学历且成绩良好** · 父母一方为中国公民或本人原为中国国籍者，按教育部教外函〔2020〕12 号执行"),
+        ("语言（中文授课）", "**HSK 5 级 200 分以上 或 HSK 6 级 180 分以上** · 高中全程中文授课者经学校认可可免 HSK，须提交高中出具的**中文授课证明**"),
+        ("CSCA", "**理科四科**：中文 · 数学 · 物理 · 化学 · 成绩须在报名截止日前提交"),
+        ("学费与费用", "**学费 29,000 元/学年**（两个专业相同）· **报名费 800 元（不退）** · **宿舍双人间每人每天 40 元**（每床位）· **保险 800 元/学年**"),
+        ("缴费与占位", "预录取结果公布日起 **2 周内**须预缴学费确认入学 · 逾期未缴视为放弃，录取取消 · 宿舍在学校内，冷暖气和基本家具齐备、网络免费、提供寝具，也可申请校外住宿（须办手续）"),
+        ("申请材料", "**12 项**：护照信息页（有效期 12 个月以上）· 高中毕业证明 · 高中全科目成绩单 · **高中学校简介**（学校概况·入学要求·毕业生升学·课程·成绩计算方式）· HSK 成绩 · CSCA 成绩 · **中文自述书** · **推荐信 2 封**（至少 1 封由高中任课教师撰写）· 经济担保（本人或担保人 **10 万元人民币以上**）· 父母国籍·户籍证明 · 华侨相关材料 · 未成年者监护人保证书"),
+        ("审核流程", "在线提交并缴纳 **800 元报名费**后进入材料审核 → 材料合格者**面试**（时间由系统和邮件通知）→ **录取通知书 2027 年 7 月起**发放 → 办理 **X1 签证**"),
+        ("奖学金", "**中国政府奖学金（国别双边·A 类）**：经各国派遣部门在入学前另行申请，含学费·宿舍·生活费·综合医疗保险 · **上海市政府奖学金**：按学校通知申请 · 各国 A 类受理时间不同，需先查派遣部门日程"),
+        ("附属医院与规模", "**附属医院 13 所**（综合 8·专科 5）· **国家医学中心 5 个** · **国家临床医学研究中心 3 个** · 临床医学·口腔医学·基础医学·药学 **连续两轮进入国家「双一流」建设学科** · ESI 临床医学·药理学与毒理学 **全球前万分之一**，生物化学·分子生物学·遗传学·免疫学等 4 个领域 **前千分之一**"),
+        ("在校规模", "在校学生 **12,631 人**（本科生 4,201 人·国际学生 168 人）· 教职员工与医疗人员 **47,510 人** · 两院院士 **19 人** · 校区 **浦东·黄浦·崇明·海南** 四处 · 25 个学院（系）"),
+    ],
+    "facts_en": [
+        ("University", "**Shanghai Jiao Tong University School of Medicine**, descended from the medical school of **St John's University (1896)**; three medical schools merged in 1952 into the **Shanghai Second Medical College**, renamed Shanghai Second Medical University in 1985 and merged with SJTU in 2005; **Project 211 in 1997** and **Project 985 in 2005**"),
+        ("Programmes", "**Clinical medicine, five years** and **dentistry (stomatology), five years**, both **taught entirely in Chinese**, both awarding an **SJTU bachelor's degree**"),
+        ("Application window", "**25 December 2026 to 31 March 2027**, filed online in the school's international student admission system; study begins in early September 2027 (the exact date is on the admission letter)"),
+        ("Eligibility", "A non-Chinese citizen of good conduct and health with **at least a high-school diploma and good grades**; where a parent is a Chinese citizen or the applicant formerly held Chinese nationality, Ministry of Education document JWH〔2020〕12 applies"),
+        ("Language, Chinese-taught", "**HSK 5 with 200 or above, or HSK 6 with 180 or above**; students who attended high school entirely in Chinese may be exempted at the school's discretion with a **certificate of Chinese-taught study** from the school"),
+        ("CSCA", "**Four science subjects**: Chinese, mathematics, physics and chemistry; results must be in before the application deadline"),
+        ("Tuition and fees", "**29,000 RMB a year**, the same for both programmes; **application fee 800 RMB, non-refundable**; **twin room 40 RMB a day per bed**; **insurance 800 RMB a year**"),
+        ("Securing the place", "Tuition must be paid **within two weeks** of the preliminary admission result; missing that window cancels the offer. Housing is on campus with heating and cooling, basic furniture, free internet and bedding, and off-campus living is allowed with the required paperwork"),
+        ("Documents", "**Twelve items**: passport data page valid at least 12 months; high-school graduation certificate; full high-school transcripts; **a profile of the high school** (overview, entrance requirements, university placements, curriculum, grading); HSK result; CSCA result; **a statement in Chinese**; **two recommendation letters**, at least one from a high-school teacher; financial guarantee of **100,000 RMB or more**; parents' nationality and household registration; overseas-Chinese documents where relevant; a guardian's undertaking for minors"),
+        ("How files are judged", "Submit online and pay the **800 RMB fee** to enter document review; files that pass go to **interview** (time sent by system message and email); **admission letters from July 2027**; then an **X1 visa**"),
+        ("Scholarships", "The **Chinese Government Scholarship (bilateral, Type A)**, applied for separately through each country's dispatching authority before enrolment and covering tuition, dormitory, stipend and comprehensive medical insurance; and the **Shanghai Municipal Government Scholarship**, applied for on the school's notice. Type A windows differ by country, so check the dispatching authority's dates first"),
+        ("Hospitals and standing", "**13 affiliated hospitals** (8 general, 5 specialist), **five national medical centres** and **three national clinical research centres**; clinical medicine, dentistry, basic medicine and pharmacy are **in the national Double First-Class list for two rounds running**; clinical medicine and pharmacology and toxicology rank in the **global top 0.01%** by ESI, with four more fields, including biochemistry, molecular biology, genetics and immunology, in the **top 0.1%**"),
+        ("Scale", "**12,631 students** (4,201 undergraduates, 168 international students), **47,510 staff and medical personnel**, **19 academicians**, campuses at **Pudong, Huangpu, Chongming and Hainan**, and 25 schools and departments"),
+    ],
+    "secs_zh": [
+        {"id": "programs", "label": "PROGRAMMES", "h": "临床医学 5 年、口腔医学 5 年，只有两个专业", "body": [
+            ("p", "这份简章面向 2027 年 9 月入学的国际学生本科，只招**临床医学**和**口腔医学**两个专业，各 **5 年**，**全部中文授课**，毕业授予上海交通大学学士学位。"),
+            ("table", {"head": ["专业", "学制", "授课语言", "学费（元/学年）"], "rows": [
+                ["临床医学", "**5 年**", "中文", "**29,000**"],
+                ["口腔医学", "**5 年**", "中文", "**29,000**"],
+            ]}),
+            ("p", "医学院把临床医学和口腔医学分成 **8 年制（博士学位）** 和 **5 年制** 两条线，国际学生在 5 年制内以中文授课学习，课程结构与中国学生 5 年制相同。**2027 年 9 月初开学**，具体日期写在录取通知书上。"),
+            ("note", "两个专业学费相同，都是 29,000 元一年。选专业时要想清楚的是**方向**，不是学费：临床走的是内外科轮转，口腔走的是口腔专科。"),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "12 月 25 日开网，3 月 31 日截止，7 月发录取", "body": [
+            ("p", "报名窗口是 **2026 年 12 月 25 日到 2027 年 3 月 31 日**，只在上海交通大学医学院国际学生入学申请系统里在线提交，**缴纳 800 元报名费后**材料才进入审核。"),
+            ("p", "材料合格的人要**面试**，时间和方式由系统站内信和邮件通知。**录取通知书 2027 年 7 月起**发放，之后凭通知书和 JW202 表办理 **X1 签证**。"),
+            ("note", "预录取结果出来起 **2 周内**必须预缴学费占位，逾期录取取消。国际快递和签证也要时间，7 月拿到通知书后不要拖到 8 月底。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "HSK 5 级 200 分，CSCA 理科四科", "body": [
+            ("p", "**学历**：高中毕业以上、成绩良好，身心健康、品行端正的非中国国籍者。**语言**：**HSK 5 级 200 分以上**或 **HSK 6 级 180 分以上**；高中全程中文授课并经学校认可的，可用高中出具的**中文授课证明**代替 HSK。"),
+            ("p", "**考试**：CSCA **理科四科**——中文、数学、物理、化学，成绩须在报名截止日前提交，所以要倒排考试时间。"),
+            ("table", {"head": ["项目", "要求"], "rows": [
+                ["学历", "高中毕业以上，成绩良好"],
+                ["中文", "**HSK 5 级 200 分 / 6 级 180 分**（中文授课高中可免，须证明）"],
+                ["CSCA", "**中文·数学·物理·化学** 四科"],
+                ["其他", "非中国国籍 · 身心健康 · 品行端正 · 原中国国籍者按教外函〔2020〕12 号"],
+            ]}),
+            ("note", "HSK 5 级 180~199 分的成绩**不够**：5 级要 200 分。这个门槛比多数医学院高，准备时间要往前放。"),
+        ]},
+        {"id": "cost", "label": "COST", "h": "学费一年 29,000 元，报名费 800 元不退", "body": [
+            ("table", {"head": ["项目", "金额", "备注"], "rows": [
+                ["报名费", "**800 元**", "**不退**，缴费后进入审核"],
+                ["学费", "**29,000 元/学年**", "两个专业相同"],
+                ["宿舍", "**40 元/天/床位**", "双人间，校内"],
+                ["保险", "**800 元/学年**", "综合医疗保险"],
+            ]}),
+            ("p", "宿舍在学校内，房间有冷暖气和基本家具，网络免费，提供寝具；也可以申请校外住宿，但要按规定办手续。所有费用一经缴纳不予退还，预录取后 **2 周内**缴学费才能保住名额。"),
+            ("note", "五年下来学费约 145,000 元，加上宿舍与保险，预算要按 **6 年**的生活费来算才稳（5 年学制 + 报到与毕业前后的空档）。"),
+        ]},
+        {"id": "docs", "label": "DOCUMENTS", "h": "材料 12 项，推荐信至少 1 封来自高中教师", "body": [
+            ("table", {"head": ["材料", "要求"], "rows": [
+                ["1 护照信息页", "有效期 **12 个月以上**"],
+                ["2 高中毕业证明", "应届可用预毕业证明"],
+                ["3 高中成绩单", "全科目"],
+                ["4 高中学校简介", "学校概况·入学要求·毕业生升学·课程·成绩计算方式"],
+                ["5 HSK 成绩", "5 级 200 / 6 级 180 以上（或中文授课证明）"],
+                ["6 CSCA 成绩", "中文·数学·物理·化学"],
+                ["7 中文自述书", "本人撰写"],
+                ["8 推荐信 2 封", "**至少 1 封**由高中任课教师撰写"],
+                ["9 经济担保", "本人或担保人 **10 万元人民币以上**"],
+                ["10 父母国籍·户籍证明", "父母一方为中国公民者必交"],
+                ["11 华侨相关材料", "符合条件者提交"],
+                ["12 监护人保证书", "未成年申请者提交"],
+            ]}),
+            ("note", "非中文或英文的文件要附**公证翻译件**，扫描件要用扫描仪而不是手机拍照。**高中学校简介**是最容易漏的一项，它不是成绩单，而是学校出具的课程与升学说明。"),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "1896 年圣约翰源流，附属医院 13 所", "body": [
+            ("p", "医学院的源头是 **1896 年**创办的圣约翰大学医学院，1952 年与震旦大学医学院、同德医学院合并为上海第二医学院，1985 年改称上海第二医科大学，**2005 年与上海交通大学合并**。1997 年进入「211 工程」，2005 年进入「985 工程」。"),
+            ("p", "现在设 25 个学院（系），**附属医院 13 所**（综合 8·专科 5），运营**国家医学中心 5 个**、**国家临床医学研究中心 3 个**。临床医学、口腔医学、基础医学、药学四个学科**连续两轮**进入国家「双一流」建设名单；ESI 临床医学、药理学与毒理学为**全球前万分之一**。"),
+            ("p", "在校学生 **12,631 人**（本科生 4,201 人、国际学生 168 人），教职员工与医疗人员 **47,510 人**，两院院士 **19 人**。校区分布在 **浦东·黄浦·崇明·海南** 四处。"),
+            ("note", "国际学生 168 人在全校 12,631 人里占比很小，意味着中文授课班里几乎没有「留学生班」的缓冲——这是选择中文授课医学院前该知道的一点。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "programs", "label": "PROGRAMMES", "h": "Clinical medicine and dentistry, five years each — two programmes only", "body": [
+            ("p", "This notice covers the September 2027 international bachelor's intake, and it opens **clinical medicine** and **dentistry** only, **five years** each, **taught entirely in Chinese**, awarding an SJTU bachelor's degree."),
+            ("table", {"head": ["Programme", "Duration", "Language", "Tuition (RMB a year)"], "rows": [
+                ["Clinical medicine", "**5 years**", "Chinese", "**29,000**"],
+                ["Dentistry", "**5 years**", "Chinese", "**29,000**"],
+            ]}),
+            ("p", "The school runs both subjects as **eight-year doctoral** tracks and as **five-year** ones; international students join the five-year track in Chinese, following the same curriculum as Chinese students. **Study begins in early September 2027**, with the date on the admission letter."),
+            ("note", "Tuition is identical, so the choice is about **direction, not cost**: clinical medicine rotates through internal medicine and surgery, dentistry goes into the dental specialties."),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "Opens 25 December, closes 31 March, letters from July", "body": [
+            ("p", "The window is **25 December 2026 to 31 March 2027**, filed online in the School of Medicine's international student admission system; files enter review once the **800 RMB application fee** is paid."),
+            ("p", "Applicants whose documents pass are **interviewed**, with the time and format sent by system message and email. **Admission letters are issued from July 2027**, after which the letter and the JW202 form are used for an **X1 visa**."),
+            ("note", "Tuition must be paid **within two weeks** of the preliminary result to hold the place; after that the offer is cancelled. International courier and visa steps also take time, so do not wait until late August once the July letter arrives."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "HSK 5 at 200, and four CSCA science subjects", "body": [
+            ("p", "**Academic**: at least a high-school diploma with good grades, good health and conduct, and a non-Chinese nationality. **Language**: **HSK 5 with 200 or above**, or **HSK 6 with 180 or above**; applicants who attended high school entirely in Chinese may substitute a **certificate of Chinese-taught study** once the school accepts it."),
+            ("p", "**Tests**: the CSCA in **four science subjects** — Chinese, mathematics, physics and chemistry — submitted before the application deadline, which means booking the test backwards from that date."),
+            ("table", {"head": ["Item", "Requirement"], "rows": [
+                ["Academic", "High-school diploma or above, good grades"],
+                ["Chinese", "**HSK 5 at 200 or HSK 6 at 180** (exempt with a Chinese-taught certificate)"],
+                ["CSCA", "**Chinese, mathematics, physics, chemistry**"],
+                ["Other", "Non-Chinese citizen, good health and conduct; former Chinese nationals follow JWH〔2020〕12"],
+            ]}),
+            ("note", "An HSK 5 result between 180 and 199 **does not qualify** — level 5 needs 200 here. The bar is higher than at most medical schools, so preparation has to start earlier."),
+        ]},
+        {"id": "cost", "label": "COST", "h": "29,000 RMB a year and an 800 RMB fee that is not refunded", "body": [
+            ("table", {"head": ["Item", "Amount", "Note"], "rows": [
+                ["Application fee", "**800 RMB**", "**Non-refundable**; review starts after payment"],
+                ["Tuition", "**29,000 RMB a year**", "Same for both programmes"],
+                ["Housing", "**40 RMB a day per bed**", "Twin room, on campus"],
+                ["Insurance", "**800 RMB a year**", "Comprehensive medical insurance"],
+            ]}),
+            ("p", "Rooms are on campus with heating and cooling, basic furniture, free internet and bedding; off-campus living is possible with the required procedures. No fee is refunded, and the place is only held by paying tuition **within two weeks** of the preliminary result."),
+            ("note", "Five years of tuition comes to about 145,000 RMB before housing and insurance; budget living costs over **six years** to be safe, allowing for arrival and the gap around graduation."),
+        ]},
+        {"id": "docs", "label": "DOCUMENTS", "h": "Twelve documents, with at least one letter from a high-school teacher", "body": [
+            ("table", {"head": ["Document", "Requirement"], "rows": [
+                ["1 Passport data page", "Valid at least **12 months**"],
+                ["2 High-school graduation", "A pre-graduation certificate is accepted"],
+                ["3 High-school transcripts", "All subjects"],
+                ["4 High-school profile", "Overview, entrance requirements, university placements, curriculum, grading"],
+                ["5 HSK", "5 at 200 or 6 at 180 (or a Chinese-taught certificate)"],
+                ["6 CSCA", "Chinese, mathematics, physics, chemistry"],
+                ["7 Statement in Chinese", "Written by the applicant"],
+                ["8 Two recommendation letters", "**At least one** from a high-school teacher"],
+                ["9 Financial guarantee", "**100,000 RMB or more** held by the applicant or a guarantor"],
+                ["10 Parents' nationality and household registration", "Required where a parent is a Chinese citizen"],
+                ["11 Overseas-Chinese documents", "Where applicable"],
+                ["12 Guardian's undertaking", "For applicants under 18"],
+            ]}),
+            ("note", "Documents in languages other than Chinese or English need **notarised translations**, and scans should come from a scanner, not a phone camera. The **high-school profile** is the item most often missed — it is a school statement about curriculum and placements, not a transcript."),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "St John's roots in 1896, 13 affiliated hospitals", "body": [
+            ("p", "The school traces back to the medical school of **St John's University, founded in 1896**; in 1952 it merged with the medical schools of Aurora University and Tungteh into the Shanghai Second Medical College, became Shanghai Second Medical University in 1985 and **merged with SJTU in 2005**. It joined Project 211 in 1997 and Project 985 in 2005."),
+            ("p", "It now runs 25 schools and departments and **13 affiliated hospitals** (8 general, 5 specialist), operating **five national medical centres** and **three national clinical research centres**. Clinical medicine, dentistry, basic medicine and pharmacy have been **in the national Double First-Class list for two rounds**, and clinical medicine and pharmacology and toxicology sit in the **global top 0.01%** by ESI."),
+            ("p", "There are **12,631 students** (4,201 undergraduates and 168 international students), **47,510 staff and medical personnel** and **19 academicians**, across campuses at **Pudong, Huangpu, Chongming and Hainan**."),
+            ("note", "With 168 international students among 12,631, a Chinese-taught class here has almost no separate international track — worth knowing before choosing a Chinese-taught medical degree."),
+        ]},
+    ],
+    "sources": [
+        {"label_zh": "上海交通大学医学院留学生教育中心 — 2027 国际本科生中文授课项目招生简章（2026-12-15）", "label_en": "SJTU School of Medicine, International Student Education Centre — 2027 international bachelor's programmes taught in Chinese (15 December 2026)", "url": "https://www.shsmu.edu.cn/iso/info/1034/1664.htm"},
+        {"label_zh": "上海交通大学医学院 — 医学院简介", "label_en": "SJTU School of Medicine — school profile", "url": "https://www.shsmu.edu.cn/xygk/xyjj.htm"},
+        {"label_zh": "上海交通大学医学院 — 医学院沿革", "label_en": "SJTU School of Medicine — history", "url": "https://www.shsmu.edu.cn/xygk/fzlc/xyyg.htm"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 上海交通大学医学院 2027 本科", "label_en": "Daum cafe — SJTU School of Medicine 2027 bachelor's (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/985"},
+    ],
+},
+
+# ────────────────────────────────────────────── 四川大学 2027 硕士·博士
+{
+    "slug": "scu-grad-2027",
+    "cat": "grad",
+    "order": 50,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/849",
+    "checked": "2026. 12. 17",
+    "title_zh": "四川大学 2027 国际学生硕士·博士 — 268·283 个专业，第二批 2027 年 2 月 28 日截止",
+    "title_en": "Sichuan University 2027 international master's and doctoral programmes — 268 and 283 majors, second batch closing 28 February 2027",
+    "crumb_zh": "四川大学 硕士·博士（2027 年）",
+    "crumb_en": "Sichuan University (master's and doctoral, 2027)",
+    "eyebrow_zh": "四批申请，第二批 2026. 12. 16 ~ 2027. 02. 28 / 硕士 268·博士 283 个专业 / 学费硕士 22,000 元起",
+    "eyebrow_en": "FOUR BATCHES, THE SECOND FROM 16 DECEMBER 2026 TO 28 FEBRUARY 2027 / 268 MASTER'S AND 283 DOCTORAL MAJORS / MASTER'S TUITION FROM 22,000 RMB",
+    "h1_zh": "四川大学 2027 年国际学生硕士·博士招生",
+    "h1_en": "Sichuan University: 2027 master's and doctoral programmes for international students",
+    "sub_zh": "成都 · 1896 年建校 · 「211 工程」·「985 工程」· 双一流 · 望江·华西·江安·眉山四个校区 · 13 个学科门类",
+    "sub_en": "Chengdu · founded in 1896 · Project 211 and 985 · Double First-Class · four campuses at Wangjiang, Huaxi, Jiang'an and Meishan · 13 disciplinary fields",
+    "desc_zh": "四川大学 2027 学年国际学生硕士、博士分四批申请，第二批从 2026 年 12 月 16 日到 2027 年 2 月 28 日，第三批 4 月 23 日、第四批 5 月 30 日截止。硕士 268 个专业、博士 283 个专业，英文授课为硕士 20 个、博士 19 个。中文授课硕士文科类需 HSK 5 级 180 分、理工医农类 HSK 4 级 180 分；英文授课需托福 80 或雅思 6.0。学费硕士 22,000 元起、博士 26,000 元起，临床医学硕士 50,000 元、博士 60,000 元。报名费 600 元。",
+    "desc_en": "Sichuan University takes 2027 international master's and doctoral applications in four batches: the second runs from 16 December 2026 to 28 February 2027, with the third closing on 23 April and the fourth on 30 May. There are 268 master's majors and 283 doctoral ones, 20 and 19 of them taught in English. Chinese-taught master's study needs HSK 5 at 180 in the humanities and HSK 4 at 180 in science, engineering, medicine and agriculture; English-taught study needs TOEFL 80 or IELTS 6.0. Tuition starts at 22,000 RMB a year for master's and 26,000 for doctoral study, rising to 50,000 and 60,000 for clinical medicine. The application fee is 600 RMB.",
+    "lead_zh": "**第二批**窗口是 **2026 年 12 月 16 日到 2027 年 2 月 28 日**，正好从现在开始；后面还有 4 月 23 日、5 月 30 日两批。专业面很宽：**硕士 268 个、博士 283 个**，英文授课**硕士 20 个、博士 19 个**。费用分档明显——文科经管硕士 **22,000 元**，临床医学硕士 **50,000 元**、博士 **60,000 元**。报名费 **600 元**，不管是自费还是奖学金申请，**不交就不审**。",
+    "lead_en": "The **second batch** runs from **16 December 2026 to 28 February 2027** — it opens now — with a third closing on 23 April and a fourth on 30 May. The programme list is wide: **268 master's and 283 doctoral majors**, of which **20 and 19** are taught in English. Fees spread widely: **22,000 RMB** for a master's in the humanities or business, against **50,000 for clinical medicine** and **60,000** at doctoral level. The application fee is **600 RMB**, and no file is reviewed until it is paid — self-funded or scholarship alike.",
+    "tags_zh": ["第二批 2027. 02. 28 截止", "硕士 268 · 博士 283 个专业", "硕士 22,000 · 临床 50,000 元"],
+    "tags_en": ["Second batch closes 28 February 2027", "268 master's, 283 doctoral majors", "Master's 22,000, clinical medicine 50,000"],
+    "facts_zh": [
+        ("学校", "**四川大学** · **1896 年**创办 · 成都 · 「**211 工程**」·「**985 工程**」· 国家「**双一流**」建设高校 · 校区 **望江·华西·江安·眉山**"),
+        ("招生层次", "**硕士**（学制 2~3 年）· **博士**（学制 3~4 年）· 专业数以学校公布的 2027 专业目录为准（硕士 **268 个**·博士 **283 个**）· 英文授课 **硕士 20 个·博士 19 个**"),
+        ("申请批次", "**第一批 2026. 11. 01 ~ 12. 15**（已结束）· **第二批 2026. 12. 16 ~ 2027. 02. 28** · **第三批 2027. 03. 01 ~ 04. 23** · **第四批 2027. 04. 24 ~ 05. 30**"),
+        ("申请资格", "非中国国籍、身心健康 · **硕士：学士学位、18~40 周岁** · **博士：硕士学位、18~45 周岁** · 应届毕业生可先用**预毕业证明**申请，入学时补交学位证原件"),
+        ("语言（中文授课）", "文·法·经·管·史·哲·教·艺 **HSK 5 级 180 分以上** · 理·工·医·农 **HSK 4 级 180 分以上** · 最高学历为中文授课者，可凭**授课语言证明**免交 HSK"),
+        ("语言（英文授课）", "英语母语者免交 · 其他申请者 **托福 80 分以上 或 雅思 6.0 以上** · 最高学历为英文授课者可凭**授课语言证明**代替"),
+        ("学费（硕士）", "文科·经济管理 **22,000 元/年** · 理工 **25,000 元** · 药学·公共卫生 **26,000 元** · 口腔医学 **40,000 元** · 临床医学·艺术·体育 **50,000 元** · 考古学 **26,000 元** · **MBA 39,200 元** · **MEM 39,000 元**"),
+        ("学费（博士）", "文科·经济管理 **26,000 元/年** · 理工 **37,000 元** · 药学·公共卫生 **31,200 元** · 口腔医学 **48,000 元** · 临床医学·艺术·体育 **60,000 元** · 考古学 **30,000 元**"),
+        ("报名费", "**600 元**（含奖学金申请者）· **未缴费的申请不予受理** · 录取后不能更换专业、学制、授课语言"),
+        ("住宿费", "望江校区红瓦公寓：单人间 50 · 单人间（大）52 · 标间 36 · 标间（大）40 · 套房 48 元/人/天 · 望江西区：标间（双床）60 · 单人间 120 元/人/天 · 华西校区：单人间 52 · 双人间 42 · 三人间 24 · 双人间（小）33 元/人/天 · 江安校区：三人间 6,000 元/床位/年"),
+        ("申请材料", "**13 项**：护照信息页（申请日基准 **6 个月以上**有效）· 毕业证·学位证（应届交预毕业证明）· 全学段**封存成绩单** · **推荐信 2 封**（本专业教授或副教授撰写，含签名·职称·单位·电话·邮箱）· 学习·研究计划 · 语言成绩 · 《外国人体格检查记录》（6 个月以内）· 经济担保证明（建议 **5,000 美元以上**，全额奖学金申请者免）· 无犯罪记录证明（6 个月以内）· 在华者加签证页与前校表现证明 · 中文或英文以外的文件附**公证翻译件**"),
+        ("审核与录取", "材料不全不予受理 · 学校可随时要求补交，逾期不补视为放弃 · 提交后约 **4~8 周**可在申请系统查询结果 · 分批次确定预录取名单，择优录取 · 春季学期只对进修项目和海外教育学院汉语言本科开放（9. 15 ~ 11. 30）"),
+        ("奖学金", "**中国政府奖学金（CSC）**：CSC 系统与四川大学留学生管理办公室系统**各交一份** · **国际中文教师奖学金**：中外语言交流合作中心系统与学校系统**各交一份** · **「留学川大」优秀学生奖学金**（校内）· 每个奖学金截止与材料不同，先定奖学金再准备材料"),
+        ("学校规模", "**2026 年 ARWU 世界大学学术排名第 77 位** · 2025 年 ESI **化学·材料科学·临床医学·药理学与毒理学·工程学·计算机科学·生物学与生物化学·分子生物学与遗传学** 8 个领域进入全球前 0.1%，21 个领域前 1% · 全日制本科生 3.8 万余人、硕博 3.3 万余人 · 国际学生与港澳台学生约 3,000 人"),
+    ],
+    "facts_en": [
+        ("University", "**Sichuan University**, founded in **1896**, in Chengdu; **Project 211** and **Project 985** and a national **Double First-Class** university; campuses at **Wangjiang, Huaxi, Jiang'an and Meishan**"),
+        ("Levels", "**Master's** (2-3 years) and **doctoral** (3-4 years) programmes, with the numbers in the university's 2027 catalogue: **268 master's** and **283 doctoral majors**, of which **20** and **19** are taught in English"),
+        ("Batches", "**Batch one 1 November to 15 December 2026** (closed); **batch two 16 December 2026 to 28 February 2027**; **batch three 1 March to 23 April 2027**; **batch four 24 April to 30 May 2027**"),
+        ("Eligibility", "A non-Chinese citizen in good health; **master's: a bachelor's degree and aged 18-40**; **doctoral: a master's degree and aged 18-45**; final-year students may apply with a **pre-graduation certificate** and supply the diploma at enrolment"),
+        ("Language, Chinese-taught", "**HSK 5 at 180** for literature, law, economics, management, history, philosophy, education and arts; **HSK 4 at 180** for science, engineering, medicine and agriculture; a **certificate of Chinese-taught study** for the previous degree replaces HSK"),
+        ("Language, English-taught", "Native English speakers are exempt; others submit **TOEFL 80 or above, or IELTS 6.0 or above**; a certificate of English-taught study replaces the test"),
+        ("Master's tuition", "Humanities and business **22,000 RMB a year**; science and engineering **25,000**; pharmacy and public health **26,000**; dentistry **40,000**; clinical medicine, arts and sports **50,000**; archaeology **26,000**; **MBA 39,200**; **Master of Engineering Management 39,000**"),
+        ("Doctoral tuition", "Humanities and business **26,000 RMB a year**; science and engineering **37,000**; pharmacy and public health **31,200**; dentistry **48,000**; clinical medicine, arts and sports **60,000**; archaeology **30,000**"),
+        ("Application fee", "**600 RMB**, including for scholarship applicants; **an unpaid file is not processed**; after admission the major, length of study and language of instruction cannot be changed"),
+        ("Housing", "Wangjiang Hongwa: single 50, large single 52, twin 36, large twin 40, suite 48 RMB a day; Wangjiang West: twin (two beds) 60, single 120 RMB a day; Huaxi: single 52, twin 42, triple 24, small twin 33 RMB a day; Jiang'an: triple **6,000 RMB a bed a year**"),
+        ("Documents", "**Thirteen items**: passport page valid **six months** beyond the application date; graduation and degree certificates (a pre-graduation certificate for final-year students); **sealed transcripts** for every stage; **two recommendation letters** from professors or associate professors in the field, signed with title, affiliation, phone and email; a study and research plan; language results; the **Foreigner Physical Examination Form** within six months; proof of funding (**5,000 USD or more** recommended, waived for full-scholarship applicants); a police clearance within six months; for applicants in China, the visa page and a conduct letter from the previous school; **notarised translations** for documents in other languages"),
+        ("Review and admission", "Incomplete files are not processed; the university may ask for more documents at any time and a missed deadline counts as withdrawal; results are visible in the application system about **4-8 weeks** after submission, with shortlists decided batch by batch; the spring semester is open only to visiting programmes and the Chinese-language bachelor's at the School of Overseas Education (15 September to 30 November)"),
+        ("Scholarships", "The **Chinese Government Scholarship**, filed **both** in the CSC system and in the Overseas Students Office system; the **International Chinese Language Teachers Scholarship**, filed both with the Center for Language Education and Cooperation and the university; and the university's own **Study at SCU** award. Deadlines and documents differ, so choose the scholarship before assembling the file"),
+        ("Scale", "**77th in the 2026 ARWU** world ranking; by ESI in 2025, eight fields — chemistry, materials science, clinical medicine, pharmacology and toxicology, engineering, computer science, biology and biochemistry, and molecular biology and genetics — are in the global **top 0.1%**, with 21 fields in the top 1%; over 38,000 full-time undergraduates and over 33,000 master's and doctoral students, with about 3,000 international and Hong Kong, Macao and Taiwan students"),
+    ],
+    "secs_zh": [
+        {"id": "apply", "label": "APPLY", "h": "第二批 12 月 16 日开网，2 月 28 日截止", "body": [
+            ("p", "2027 学年的申请分成四批，**第二批从 2026 年 12 月 16 日到 2027 年 2 月 28 日**。第一批已经在 12 月 15 日结束；第三批 2027 年 3 月 1 日到 4 月 23 日，第四批 4 月 24 日到 5 月 30 日。本科、硕士、博士、进修用同一套日程。"),
+            ("table", {"head": ["批次", "申请期间", "状态（2026. 12. 17 基准）"], "rows": [
+                ["第一批", "2026. 11. 01 ~ 12. 15", "已结束"],
+                ["**第二批**", "**2026. 12. 16 ~ 2027. 02. 28**", "**进行中**"],
+                ["第三批", "2027. 03. 01 ~ 04. 23", "预定期"],
+                ["第四批", "2027. 04. 24 ~ 05. 30", "预定期"],
+            ]}),
+            ("p", "提交后约 **4~8 周**可以在申请系统里查到审核结果，学校按批次确定预录取名单。"),
+            ("note", "**报名费 600 元**是分水岭：不缴费，材料不进审核，奖学金申请也一样。想赶第二批，缴费要在 2 月 28 日之前完成。"),
+        ]},
+        {"id": "programs", "label": "PROGRAMMES", "h": "硕士 268 个、博士 283 个，英文授课 20·19 个", "body": [
+            ("p", "硕士 **268 个专业**（学制 2~3 年）、博士 **283 个专业**（学制 3~4 年）。英文授课集中在**机械工程、数学与统计、管理学、考古学、旅游管理、历史学**等方向，硕士 **20 个**、博士 **19 个**。"),
+            ("p", "中文授课是主体，所以语言要求按学科分档：**文科类**（文·法·经·管·史·哲·教·艺）要 **HSK 5 级 180 分**，**理工医农**要 **HSK 4 级 180 分**。英文授课要 **托福 80 或雅思 6.0**。"),
+            ("note", "专业目录按学院分册发布，同一个专业名在不同学院可能有不同课程与导师。申请前先确认**学院**，再确认专业。"),
+        ]},
+        {"id": "cost", "label": "COST", "h": "文科硕士 22,000 元，临床医学 50,000 元", "body": [
+            ("table", {"head": ["类别", "硕士（元/年）", "博士（元/年）"], "rows": [
+                ["文科·经济管理", "**22,000**", "**26,000**"],
+                ["理工", "**25,000**", "**37,000**"],
+                ["药学·公共卫生", "**26,000**", "**31,200**"],
+                ["口腔医学", "**40,000**", "**48,000**"],
+                ["临床医学·艺术·体育", "**50,000**", "**60,000**"],
+                ["考古学", "**26,000**", "**30,000**"],
+                ["MBA / MEM", "**39,200 / 39,000**", "—"],
+            ]}),
+            ("p", "**报名费 600 元**，录取后不能更换专业、学制和授课语言。住宿按校区和房型另计：望江红瓦公寓单人间 **50 元/天**、标间 **36 元/天**，华西校区单人间 **52 元/天**，江安校区三人间 **6,000 元/床位/年**。"),
+            ("note", "同一所学校里，文科硕士和临床医学硕士差 **28,000 元一年**。医学类五年制本科之后读硕，费用要按医学档算，不要按学校平均看。"),
+        ]},
+        {"id": "docs", "label": "DOCUMENTS", "h": "材料 13 项，推荐信 2 封与 6 个月有效期", "body": [
+            ("table", {"head": ["材料", "要求"], "rows": [
+                ["1 护照信息页", "申请日基准 **6 个月以上**有效"],
+                ["2 毕业证·学位证", "应届交预毕业证明，入学时补原件"],
+                ["3 成绩单", "全学段，**封存**"],
+                ["4 推荐信", "**2 封**，本专业教授或副教授，含签名·职称·单位·电话·邮箱"],
+                ["5 学习·研究计划", "本人撰写"],
+                ["6 语言成绩", "HSK / 托福 / 雅思"],
+                ["7 体格检查记录", "**6 个月以内**"],
+                ["8 经济担保", "建议 **5,000 美元以上**（全额奖学金申请者免）"],
+                ["9 无犯罪记录证明", "**6 个月以内**"],
+                ["10 在华者附加", "签证页 + 前校表现证明"],
+                ["11 翻译件", "中·英文以外文件需**公证翻译**"],
+                ["12 奖学金材料", "按所选奖学金另备"],
+                ["13 其他", "学校要求的补充材料"],
+            ]}),
+            ("note", "体格检查和无犯罪记录都只有 **6 个月**有效期，太早办会过期，太晚办又赶不上 2 月 28 日。倒着算：**1 月中旬**办体检与无犯罪证明最稳。"),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "三条线，都要在两个系统各交一份", "body": [
+            ("p", "**中国政府奖学金（CSC）**：除了四川大学留学生管理办公室系统，还要在 **CSC 系统**另交一份。**国际中文教师奖学金**：在中外语言交流合作中心系统和学校系统**各交一份**。**「留学川大」优秀学生奖学金**是校内奖学金，按学校通知申请。"),
+            ("p", "三个奖学金的截止日期和材料不同，先把奖学金定下来再准备材料，比先交申请再改方向省事。"),
+            ("note", "全额奖学金申请者不用交经济担保，但**报名费 600 元**仍然要交。CSC 系统里四川大学的机构编号以 CSC 公布为准，填错会影响匹配。"),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "1896 年建校，ARWU 第 77 位", "body": [
+            ("p", "四川大学 **1896 年**创办，在成都，是「211 工程」「985 工程」和国家「双一流」建设高校，学科覆盖文·理·工·医·经·管·法 13 个门类。校区有 **望江·华西·江安·眉山** 四处。"),
+            ("p", "**2026 年 ARWU 世界大学学术排名第 77 位**。2025 年 ESI 数据里，**化学、材料科学、临床医学、药理学与毒理学、工程学、计算机科学、生物学与生物化学、分子生物学与遗传学** 8 个领域进入全球前 **0.1%**，另有 21 个领域进入前 1%。"),
+            ("p", "全日制本科生 3.8 万余人、硕博 3.3 万余人，国际学生与港澳台学生约 **3,000 人**。华西校区集中了华西医学中心的各学院，报考医学类的先确认专业是否在华西。"),
+            ("note", "校区不同，学院不同，宿舍价格也不同。望江在市中心，华西是医学板块，江安以本科低年级为主——录取后住宿申请前要看清自己在哪个校区。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "apply", "label": "APPLY", "h": "The second batch opens on 16 December and closes on 28 February", "body": [
+            ("p", "The 2027 intake runs in four batches, and the **second runs from 16 December 2026 to 28 February 2027**. The first closed on 15 December; the third runs from 1 March to 23 April 2027 and the fourth from 24 April to 30 May. Bachelor's, master's, doctoral and visiting applicants share the same calendar."),
+            ("table", {"head": ["Batch", "Window", "Status as of 17 December 2026"], "rows": [
+                ["One", "1 November to 15 December 2026", "Closed"],
+                ["**Two**", "**16 December 2026 to 28 February 2027**", "**Open**"],
+                ["Three", "1 March to 23 April 2027", "Scheduled"],
+                ["Four", "24 April to 30 May 2027", "Scheduled"],
+            ]}),
+            ("p", "Results appear in the application system about **4-8 weeks** after submission, with shortlists set batch by batch."),
+            ("note", "The **600 RMB fee** is the dividing line: without it no file is reviewed, scholarship applications included. To make the second batch, the payment must clear before 28 February."),
+        ]},
+        {"id": "programs", "label": "PROGRAMMES", "h": "268 master's and 283 doctoral majors, 20 and 19 in English", "body": [
+            ("p", "There are **268 master's majors** (2-3 years) and **283 doctoral majors** (3-4 years). English-taught entries cluster in **mechanical engineering, mathematics and statistics, management, archaeology, tourism management and history**, with **20** at master's level and **19** at doctoral."),
+            ("p", "Most teaching is in Chinese, so the language bar follows the discipline: **HSK 5 at 180** for the humanities, law, economics, management, history, philosophy, education and arts, and **HSK 4 at 180** for science, engineering, medicine and agriculture. English-taught study needs **TOEFL 80 or IELTS 6.0**."),
+            ("note", "Programme catalogues are published by school, and the same major name can carry different courses and supervisors in different schools. Confirm the **school** first, then the major."),
+        ]},
+        {"id": "cost", "label": "COST", "h": "22,000 RMB for a master's in the humanities, 50,000 for clinical medicine", "body": [
+            ("table", {"head": ["Category", "Master's (RMB a year)", "Doctoral (RMB a year)"], "rows": [
+                ["Humanities, economics, management", "**22,000**", "**26,000**"],
+                ["Science and engineering", "**25,000**", "**37,000**"],
+                ["Pharmacy, public health", "**26,000**", "**31,200**"],
+                ["Dentistry", "**40,000**", "**48,000**"],
+                ["Clinical medicine, arts, sports", "**50,000**", "**60,000**"],
+                ["Archaeology", "**26,000**", "**30,000**"],
+                ["MBA / MEM", "**39,200 / 39,000**", "—"],
+            ]}),
+            ("p", "The **application fee is 600 RMB**, and after admission the major, length of study and language of instruction cannot be changed. Housing is charged by campus and room type: Wangjiang Hongwa single **50 RMB a day** and twin **36**, Huaxi single **52**, and Jiang'an triple **6,000 RMB a bed a year**."),
+            ("note", "Inside one university the gap between a humanities master's and clinical medicine is **28,000 RMB a year**. For medicine, budget at the medical rate, not at the university average."),
+        ]},
+        {"id": "docs", "label": "DOCUMENTS", "h": "Thirteen documents, two letters and six-month validity", "body": [
+            ("table", {"head": ["Document", "Requirement"], "rows": [
+                ["1 Passport page", "Valid **six months** beyond the application date"],
+                ["2 Diplomas", "A pre-graduation certificate for final-year students, originals at enrolment"],
+                ["3 Transcripts", "Every stage, **sealed**"],
+                ["4 Recommendation letters", "**Two**, from professors or associate professors in the field, with signature, title, affiliation, phone and email"],
+                ["5 Study and research plan", "Written by the applicant"],
+                ["6 Language results", "HSK, TOEFL or IELTS"],
+                ["7 Medical examination", "Within **six months**"],
+                ["8 Proof of funding", "**5,000 USD or more** recommended (waived for full-scholarship applicants)"],
+                ["9 Police clearance", "Within **six months**"],
+                ["10 For applicants in China", "Visa page and a conduct letter from the previous school"],
+                ["11 Translations", "**Notarised** translations for documents in other languages"],
+                ["12 Scholarship documents", "Prepared for the scholarship chosen"],
+                ["13 Other", "Anything further the university asks for"],
+            ]}),
+            ("note", "Both the medical examination and the police clearance are valid for only **six months** — too early and they expire, too late and they miss 28 February. Work backwards: **mid-January** is the safe window for both."),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "Three routes, each filed twice", "body": [
+            ("p", "The **Chinese Government Scholarship** needs a file in the CSC system as well as in the Overseas Students Office system. The **International Chinese Language Teachers Scholarship** is filed both with the Center for Language Education and Cooperation and with the university. The **Study at SCU** award is the university's own, applied for on its notice."),
+            ("p", "Deadlines and documents differ between the three, so settling the scholarship first is easier than switching after applying."),
+            ("note", "Full-scholarship applicants skip the proof of funding, but the **600 RMB application fee** still applies. Use the agency number the CSC publishes for Sichuan University — a wrong number breaks the match."),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "Founded in 1896, 77th in the ARWU", "body": [
+            ("p", "Sichuan University was founded in **1896** in Chengdu and is in Project 211, Project 985 and the national Double First-Class list, covering 13 fields from the humanities to medicine. Its campuses are **Wangjiang, Huaxi, Jiang'an and Meishan**."),
+            ("p", "It placed **77th in the 2026 ARWU** world ranking. In the 2025 ESI data, eight fields — **chemistry, materials science, clinical medicine, pharmacology and toxicology, engineering, computer science, biology and biochemistry, and molecular biology and genetics** — are in the global **top 0.1%**, with 21 fields in the top 1%."),
+            ("p", "There are over 38,000 full-time undergraduates, over 33,000 master's and doctoral students and about **3,000** international and Hong Kong, Macao and Taiwan students. The Huaxi campus holds the West China medical schools, so check whether a medical programme sits there."),
+            ("note", "Campus decides school and housing price: Wangjiang is central, Huaxi is the medical block and Jiang'an mainly takes younger undergraduates. Check the campus before applying for a room."),
+        ]},
+    ],
+    "sources": [
+        {"label_zh": "四川大学留学生管理办公室 — 2027 SCU Admission Guide", "label_en": "Sichuan University Overseas Students Office — 2027 admission guide", "url": "https://global.scu.edu.cn/oso/article/details/7c5388ac-3600-4fc2-ae35-e802e6e09432"},
+        {"label_zh": "四川大学留学生管理办公室 — 硕士申请资格·学费·专业目录", "label_en": "Sichuan University Overseas Students Office — master's requirements, tuition and programme list", "url": "https://global.scu.edu.cn/oso/article/index/1072"},
+        {"label_zh": "四川大学留学生管理办公室 — 博士申请资格·学费", "label_en": "Sichuan University Overseas Students Office — doctoral requirements and tuition", "url": "https://global.scu.edu.cn/oso/article/index/1070"},
+        {"label_zh": "四川大学留学生管理办公室 — 申请时间", "label_en": "Sichuan University Overseas Students Office — application periods", "url": "https://global.scu.edu.cn/oso/article/index/1111"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 四川大学 2027 硕士·博士", "label_en": "Daum cafe — Sichuan University 2027 master's and doctoral programmes (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/849"},
+    ],
+},
+
+]
