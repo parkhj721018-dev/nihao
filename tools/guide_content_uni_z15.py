@@ -217,8 +217,8 @@ PAGES = [
         {"label_zh": "简章 PDF（9 页，含 CSCA 科目表·费用标准·审核流程）", "label_en": "Brochure PDF (nine pages with the CSCA table, fees and assessment process)", "url": "https://international.cpu.edu.cn/_upload/article/files/de/b5/4389252c461a8815d80e0544ab23/40415473-6327-42b8-8e2d-f6dfcdb73ee4.pdf"},
         {"label_zh": "2027 中文授课本科专业目录（24 个专业）", "label_en": "2027 Chinese-taught undergraduate programme catalogue (24 programmes)", "url": "https://international.cpu.edu.cn/bb/12/c396a244498/page.htm"},
         {"label_zh": "2027 英文授课本科专业目录（4 个专业）", "label_en": "2027 English-taught undergraduate programme catalogue (four programmes)", "url": "https://international.cpu.edu.cn/8b/5f/c395a232287/page.htm"},
-        {"label_zh": "영문 2027 학부 모집요강", "label_en": "English edition of the 2027 undergraduate brochure", "url": "https://en.cpu.edu.cn/cd/e9/c20188a249321/page.htm"},
-        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 中国药科大学 2027 학부", "label_en": "Cafe post — CPU 2027 undergraduate guide", "url": "https://cafe.daum.net/nihaoabroad/Oul3/978"},
+        {"label_zh": "英文版 2027 本科招生简章", "label_en": "English edition of the 2027 undergraduate brochure", "url": "https://en.cpu.edu.cn/cd/e9/c20188a249321/page.htm"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 中国药科大学 2027 本科", "label_en": "Daum cafe — China Pharmaceutical University 2027 undergraduate guide", "url": "https://cafe.daum.net/nihaoabroad/Oul3/978"},
     ],
 },
 
@@ -376,7 +376,7 @@ PAGES = [
         {"label_zh": "住宿标准（非学历生 朝晖三人间 600 元/月）", "label_en": "Accommodation rates (non-degree students, Zhaohui triple room 600 RMB a month)", "url": "https://www.gjxy.zjut.edu.cn/index.php/en/prospectivestudents/accommodation"},
         {"label_zh": "学费·报名费·保险", "label_en": "Tuition, application fee and insurance", "url": "https://www.gjxy.zjut.edu.cn/index.php/en/prospectivestudents/tuition-fees"},
         {"label_zh": "《2027 年国际学生（本科）招生简章》PDF — 学部 67 专业·学位点", "label_en": "2027 international student undergraduate guide (PDF) — 67 majors and degree programmes", "url": "https://www.gjxy.zjut.edu.cn/ueditor/upload/file/20261214/1797214307416144.pdf"},
-        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 浙江工业大学 2027 봄 중국어 연수", "label_en": "Cafe post — ZJUT March 2027 Chinese course", "url": "https://cafe.daum.net/nihaoabroad/7jVm/138"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 浙江工业大学 2027 年 3 月汉语进修", "label_en": "Daum cafe — ZJUT March 2027 Chinese course (Korean)", "url": "https://cafe.daum.net/nihaoabroad/7jVm/138"},
     ],
 },
 
@@ -540,7 +540,7 @@ PAGES = [
     "sources": [
         {"label_zh": "上海外国语大学 2027 年外国留学生预科项目招生简章（2026-12-02，含 FAQ 12 条）", "label_en": "SISU 2027 foundation programme brochure (2 December 2026, with 12 FAQs)", "url": "https://www.oisa.shisu.edu.cn/index.php/index/newscontent/cid/39/id/688.html"},
         {"label_zh": "留学上海 — 上海市政府奖学金（A 类适用于本科预科阶段·年龄不超过 23 周岁）", "label_en": "Study in Shanghai — Shanghai Government Scholarship (Type A covers the undergraduate foundation stage; applicants under 23)", "url": "https://www.study-shanghai.cn/index.asp"},
-        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 上海外国语大学 2027 예과", "label_en": "Cafe post — SISU 2027 foundation programme", "url": "https://cafe.daum.net/nihaoabroad/7jVm/137"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 上海外国语大学 2027 预科", "label_en": "Daum cafe — SISU 2027 foundation programme (Korean)", "url": "https://cafe.daum.net/nihaoabroad/7jVm/137"},
     ],
 },
 
