@@ -112,6 +112,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bucm-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/caa-language.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/7jVm/140"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/caa-language.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/caa-language.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/caa-language.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/cas-anso.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -670,6 +680,16 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku-hsc-prep.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku-hsc-prep.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/pku-hsc-prep.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/pku-med-undergrad.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/982"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku-med-undergrad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku-med-undergrad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/pku-med-undergrad.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-prep.html</loc>
@@ -1396,6 +1416,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bucm-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/caa-language.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/7jVm/140"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/caa-language.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/caa-language.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/caa-language.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/cas-anso.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1954,6 +1984,16 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku-hsc-prep.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku-hsc-prep.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/pku-hsc-prep.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/pku-med-undergrad.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/982"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/pku-med-undergrad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/pku-med-undergrad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/pku-med-undergrad.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-prep.html</loc>
