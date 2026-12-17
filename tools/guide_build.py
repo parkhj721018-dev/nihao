@@ -168,7 +168,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:image" content="{og_image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="니하오유학 — 중국 대학 입학요강">
+<meta property="og:image:alt" content="{og_image_alt}">
 <meta property="og:locale" content="{og}">
 <meta property="og:locale:alternate" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image">
@@ -399,6 +399,8 @@ def build_page(p, lang, all_pages, komap=None):
         brand_home=esc(brand_home),
         brand_mark="你好",
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
+        og_image_alt=("你好留学 — 中国大学招生简章" if lang == "zh"
+                      else "Nihao Study Abroad — Chinese university admissions"),
         home=L["home"],
         cat_anchor=cat_anchor,
         cat=esc(cat),
@@ -504,6 +506,8 @@ def build_hub(pages, lang):
         ldjson=hub_ldjson(lang, title, lead),
         brand_home=L["home"], brand_mark="你好",
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
+        og_image_alt=("你好留学 — 中国大学招生简章" if lang == "zh"
+                      else "Nihao Study Abroad — Chinese university admissions"),
         home=L["home"], cat_anchor="deadlines",
         cat="2027" if lang == "zh" else "2027", crumb=title,
         ko_url=f"{SITE}/guide/", zh_url="index.html" if lang == "zh" else "../../zh/guide/",

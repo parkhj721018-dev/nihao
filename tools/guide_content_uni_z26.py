@@ -144,7 +144,7 @@ PAGES = [
     "desc_en": "China Pharmaceutical University takes 2027 international master's and doctoral applications until June 2027, with HSK 4 for Chinese-taught routes and IELTS 6.5 or TOEFL 90 for English-taught ones. Master's applicants must be under 35 and doctoral under 40; tuition is 25,000 RMB (Chinese) or 32,000 (English) a year for master's and 36,000 for doctorates, the fee is 400 RMB, and the CSC High Level Type B round runs separately from 30 November 2026 to 28 February 2027.",
     "lead_zh": "药学·中药学·生物学·生物医学工程·化学·公共管理六个方向，**中文授课与英文授课各有一套专业目录**。申请 **即日起至 2027 年 6 月**（学校只写“6 月”，没有具体日）。**中文授课 HSK 4 级**，**英文授课 IELTS 6.5 / TOEFL 90**；硕士 **35 周岁以下**、博士 **40 周岁以下**。学费 **硕士 25,000（中文）/32,000（英文）元**、**博士 36,000 元/年**，报名费 **400 元**（收到预录取后线上支付，**CSC 奖学金生免**），押金 **2,000 元**。**CSC 高水平（B 类）** 是另一条线：**2026 年 11 月 30 日~2027 年 2 月 28 日**，机构代码 **10316**。",
     "lead_en": "Six fields (pharmacy, Chinese materia medica, biology, biomedical engineering, chemistry and public administration) with **separate Chinese-taught and English-taught catalogues**. Applications run **until June 2027**, the university naming only the month. **HSK 4** is the bar for Chinese-taught routes and **IELTS 6.5 or TOEFL 90** for English-taught ones, with **master's applicants under 35** and **doctoral under 40**. Tuition is **25,000 RMB in Chinese or 32,000 in English for master's** and **36,000 for doctorates**; the fee is **400 RMB**, paid after pre-admission and **waived for CSC scholars**, plus a **2,000 RMB deposit**. The **CSC High Level Type B** round is separate, from **30 November 2026 to 28 February 2027**, agency number **10316**.",
-    "tags_zh": ["截至 2027. 06", "硕 2.5만 / 박 3.6만 위안", "CSC B 2.28 별도"],
+    "tags_zh": ["截至 2027. 06", "硕士 2.5 万 / 博士 3.6 万元", "CSC B 类 2.28 另行"],
     "tags_en": ["Closes June 2027", "25,000 for a master's, 36,000 for a doctorate", "CSC Type B closes 28 Feb"],
     "facts_zh": [
         ("学校", "**中国药科大学（CPU）** · 南京 · **江宁校区**（江宁区龙眠大道 639 号）与**玄武门校区**（鼓楼区童家巷 24 号）· 药学优势学科，开设全英文课程"),
@@ -237,7 +237,7 @@ PAGES = [
     "title_en": "Liaoning University, 2027 international students — bachelor's by 31 July, master's and doctoral by 30 June, Chinese course by 8 February",
     "crumb_zh": "辽宁大学 国际学生（2027）",
     "crumb_en": "Liaoning University (international students, 2027)",
-    "eyebrow_zh": "학부 1.8만 · 석사 2.5만 · 박사 3만 위안 / HSK 4급 180·IELTS 5.0 / 학부는 CSCA 필수",
+    "eyebrow_zh": "本科 1.8 万 · 硕士 2.5 万 · 博士 3 万元 / HSK 4 级 180·IELTS 5.0 / 本科须 CSCA",
     "eyebrow_en": "18,000 FOR BACHELOR'S, 25,000 FOR MASTER'S, 30,000 FOR DOCTORAL / HSK 4 AT 180, IELTS 5.0 / CSCA FOR ALL UNDERGRADUATES",
     "h1_zh": "辽宁大学 2027 年国际学生招生",
     "h1_en": "Liaoning University: 2027 international admissions",
@@ -245,9 +245,9 @@ PAGES = [
     "sub_en": "Shenyang · Project 211, Double First-Class · 66 Chongshan Middle Road, Huanggu District · degree and non-degree intakes close separately",
     "desc_zh": "辽宁大学 2027 年国际学生：本科申请截至 2027 年 7 月 31 日、硕士与博士 6 月 30 日、春季长期汉语进修 2027 年 2 月 8 日。学费本科 18,000、硕士 25,000、博士 30,000、汉语进修 13,000 元一年，报名费 800 元不退，保险 800 元。中文授课 HSK 4 级 180，英文授课 IELTS 5.0 或 TOEFL 60，本科须 CSCA，硕士与博士须两封推荐信与来华学习计划。",
     "desc_en": "Liaoning University's 2027 intake closes on 31 July 2027 for bachelor's, 30 June for master's and doctoral and 8 February for the spring Chinese course. Tuition is 18,000 RMB a year for bachelor's, 25,000 for master's, 30,000 for doctoral and 13,000 for the language course, with an 800 RMB fee that is not refunded and 800 RMB insurance. Chinese-taught routes need HSK 4 at 180 and English-taught routes IELTS 5.0 or TOEFL 60; undergraduates need CSCA and graduates two references and a study plan.",
-    "lead_zh": "**한 학교에서 학부·석사·박사·어학연수를 한꺼번에** 받는데, 마감이 갈립니다: **석·박 2027 년 6 월 30 일**, **학부 7 월 31 일**, **봄 어학연수 2027 년 2 월 8 일**. 학비는 **학부 18,000·석사 25,000·박사 30,000·어학 13,000 위안/년**. **중문 HSK 4급 180**, **영문 IELTS 5.0·TOEFL 60** — 중국 명문대 가운데 영어 기준이 낮은 편입니다. **학부는 CSCA 필수**, 석·박은 **추천서 2통과 학습계획**이 필요합니다.",
+    "lead_zh": "**同一所学校同时招收本科·硕士·博士与汉语进修**，截止日期各不相同：**硕博 2027 年 6 月 30 日**、**本科 7 月 31 日**、**春季汉语进修 2027 年 2 月 8 日**。学费为 **本科 18,000·硕士 25,000·博士 30,000·汉语进修 13,000 元/年**。**中文授课 HSK 4 级 180**、**英文授课 IELTS 5.0·TOEFL 60**，在中国名校里英语门槛偏低。**本科须 CSCA**，硕博需要 **2 封推荐信与来华学习计划**。",
     "lead_en": "One university taking **bachelor's, master's, doctoral and language students**, with split deadlines: **master's and doctoral by 30 June 2027**, **bachelor's by 31 July** and the **spring language course by 8 February 2027**. Tuition runs **18,000 RMB a year for bachelor's, 25,000 for master's, 30,000 for doctoral and 13,000 for the language course**. **HSK 4 at 180** covers Chinese-taught routes and **IELTS 5.0 or TOEFL 60** the English ones, a low English bar among Chinese universities. **CSCA is required for bachelor's**, and graduates need **two references and a study plan**.",
-    "tags_zh": ["석·박 2027. 06. 30 / 학부 07. 31", "학부 1.8만 위안", "영문 IELTS 5.0"],
+    "tags_zh": ["硕博 2027. 06. 30 / 本科 07. 31", "本科 1.8 万元", "英文 IELTS 5.0"],
     "tags_en": ["Graduate 30 Jun, bachelor's 31 Jul 2027", "18,000 RMB for bachelor's", "IELTS 5.0 for English tracks"],
     "facts_zh": [
         ("学校", "**辽宁大学** · 沈阳 · **211 工程·世界一流学科建设高校** · 国际教育学院（皇姑区崇山中路 66 号）"),
@@ -276,26 +276,26 @@ PAGES = [
         ("Nationality", "Applicants born with a foreign nationality to one or two Chinese citizen parents settled abroad must hold a valid foreign passport for **four years or more** and have **lived abroad for two years** in the four years before applying, counting nine months as a year; former mainland, Hong Kong, Macao and Taiwan residents follow the same rule"),
     ],
     "secs_zh": [
-        {"id": "deadlines", "label": "DEADLINES", "h": "네 갈래 문, 네 개의 마감", "body": [
-            ("table", {"head": ["과정", "마감", "입학·시험"], "rows": [
-                ["**硕士·博士**", "**2027. 06. 30**", "입학시험 2027. 5~7월"],
-                ["**本科**", "**2027. 07. 31**", "CSCA → 면접 2027. 5~8월"],
-                ["汉语进修（봄）", "**2027. 02. 08**", "3월 입학 · 분반시험 개강 첫 주"],
-                ["汉语进修（가을）", "2027. 08. 15", "9월 입학 · 접수 2027. 4. 1~"],
+        {"id": "deadlines", "label": "DEADLINES", "h": "四道门，四个截止日", "body": [
+            ("table", {"head": ["类别", "截止", "入学·考试"], "rows": [
+                ["**硕士·博士**", "**2027. 06. 30**", "入学考试 2027. 5~7 月"],
+                ["**本科**", "**2027. 07. 31**", "CSCA → 面试 2027. 5~8 月"],
+                ["汉语进修（春季）", "**2027. 02. 08**", "3 月入学 · 开学第一周分班考试"],
+                ["汉语进修（秋季）", "2027. 08. 15", "9 月入学 · 申请 2027. 4. 1~"],
             ]}),
-            ("p", "**가장 먼저 닫히는 문은 봄 어학연수(2 월 8 일)**이고, 그다음이 석·박(6 월 30 일), 학부(7 월 31 일)입니다. 학부는 CSCA를 먼저 봐야 하므로 시험 일정(6 월 회차가 마지막)까지 계산해 역산해야 합니다."),
+            ("p", "**最先关闭的是春季汉语进修（2 月 8 日）**，其次是硕博（6 月 30 日）、本科（7 月 31 日）。本科必须先考 CSCA，需按考试日程（最后一场在 6 月）倒推准备。"),
         ]},
-        {"id": "cost", "label": "COST", "h": "학비와 생활비", "body": [
-            ("table", {"head": ["항목", "금액", "비고"], "rows": [
-                ["학부", "**18,000 위안/년**", "4년"],
-                ["석사", "**25,000 위안/년**", "—"],
-                ["박사", "**30,000 위안/년**", "—"],
-                ["어학연수", "**13,000 위안/년**", "월 2,500"],
-                ["기숙", "1인실 64 / 2인실 32 위안/일", "2인실 1년 약 11,680 위안"],
-                ["보험", "800 위안/년", "필수"],
+        {"id": "cost", "label": "COST", "h": "学费与生活费", "body": [
+            ("table", {"head": ["项目", "金额", "备注"], "rows": [
+                ["本科", "**18,000 元/年**", "4 年"],
+                ["硕士", "**25,000 元/年**", "—"],
+                ["博士", "**30,000 元/年**", "—"],
+                ["汉语进修", "**13,000 元/年**", "每月 2,500"],
+                ["住宿", "单人间 64 / 双人间 32 元/天", "双人间一年约 11,680 元"],
+                ["保险", "800 元/年", "必须"],
             ]}),
-            ("p", "석사 2년이면 학비 5만 위안에 보험 1,600, 등록비 800, 기숙(2인실) 2만 3천 위안 남짓 —— **2년 총액이 8만 위안 안팎**입니다. 싼 학비가 이 학교의 가장 큰 장점이고, 영어 기준(IELTS 5.0)이 낮아 영어 수업 지원자의 문턱도 낮습니다."),
-            ("note", "**모든 지원자가 입학시험을 봅니다** — 서류만으로 끝나지 않습니다. 학부는 CSCA, 석·박은 학교 자체 시험(5~7월)이고, 시험과 종합 심사 후 10일 안에 결과를 메일로 알립니다."),
+            ("p", "硕士两年学费 5 万元，加上保险 1,600 元、报名费 800 元、双人间住宿约 2.3 万元 —— **两年总花费在 8 万元上下**。学费低是这所学校最大的优势，英语门槛（IELTS 5.0）也低，英文授课申请者的难度较小。"),
+            ("note", "**所有申请人都要参加入学考试** —— 不是只交材料就行。本科是 CSCA，硕博是学校自设考试（5~7 月），考试与综合评审后 10 天内邮件通知结果。"),
         ]},
     ],
     "secs_en": [

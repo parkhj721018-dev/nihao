@@ -41,13 +41,13 @@ PAGES = [
     "tags_en": ["Main campus, Chinese: 25 Dec 2026", "English programmes 10 Jan to 30 Apr", "800 RMB per choice, up to two"],
     "facts_zh": [
         ("校本部中文授课", "**2026. 10. 26 ~ 12. 25**（北京时间）"),
-        ("英文授课项目", "项目별 별도（컴퓨터 **2027. 01. 10** · 재료 **02. 14** · IMPA **02. 21 / 03. 31** · 광화-켈로그 EMBA 04. 30）"),
+        ("英文授课项目", "各项目另行公布（计算机 **2027. 01. 10** · 材料 **02. 14** · IMPA **02. 21 / 03. 31** · 光华-凯洛格 EMBA 04. 30）"),
         ("申请费", "**800 元/志愿** · 最多 2 个志愿 · 不退"),
-        ("中文要求", "이공 HSK **6급 200** · 인문사회 **6급 210** · 작문 **65** 이상"),
-        ("영문 요건", "TOEFL / IELTS **6.5** / GRE **315** 중 프로젝트가 정한 것"),
-        ("서류", "학위증+학위인증, 성적증명, 개인진술(석 1,500자·박 3,000자), 이력서·신청승낙서, 추천서 2통, 어학성적, 여권"),
-        ("복시", "**2027. 01~03**（院系별 상이 · IMPA는 04~05）"),
-        ("발표·입학", "**2027. 05월 말** 발표 · 서류 원본 **05. 31** · **09월 초** 입학"),
+        ("中文要求", "理工 HSK **6 级 200** · 人文社科 **6 级 210** · 作文 **65** 以上"),
+        ("英文要求", "TOEFL / IELTS **6.5** / GRE **315**，按各项目规定"),
+        ("材料", "学位证+学位认证、成绩单、个人陈述（硕士 1,500 字·博士 3,000 字）、简历·申请承诺书、推荐信 2 封、语言成绩、护照"),
+        ("复试", "**2027. 01~03**（各院系不同 · IMPA 为 04~05）"),
+        ("公布·入学", "**2027. 05 月底** 公布 · 材料原件 **05. 31** · **09 月初** 入学"),
     ],
     "facts_en": [
         ("Main campus, Chinese", "**26 October to 25 December 2026**, Beijing time"),
@@ -74,7 +74,7 @@ PAGES = [
             ]}),
             ("note", "材料只接受扫描仪彩色扫描件，手机拍照不予受理；申请承诺书须打印后手写签名再扫描。"),
         ]},
-        {"id": "by-school", "label": "BY SCHOOL", "h": "院系별 마감일이 다른 곳", "body": [
+        {"id": "by-school", "label": "BY SCHOOL", "h": "各院系截止日不同的项目", "body": [
             ("p", "同一个北大，院系和项目自己发招生说明，截止日与总简章不同。下面四处是 2027 年明确写出不同日期的项目。"),
             ("table", {"head": ["院系·项目", "中文授课", "英文授课", "学费"], "rows": [
                 ["计算机学院（卓越留学生项目）", "2026. 12. 25", "**2027. 01. 10**", "英文 5 万元/年（硕士 3 年 15 万 · 博士 4 年 20 万）"],
@@ -188,7 +188,7 @@ PAGES = [
     "desc_en": "Shanghai University's 2027 international scholarships and undergraduate entry: master's and PhD applicants can apply for the CSC High Level Graduate Programme (university deadline 15 February 2027, CSC system 20 March, agency code 10280); bachelor's, master's and PhD applicants can apply for the Shanghai Government Scholarship (30 April 2027, partial only for bachelor's, code SGS2027); and the SILC Business School's English-taught bachelor's in business administration or finance closes on 30 June 2027. Every bachelor's applicant submits CSCA results.",
     "lead_zh": "上海大学这一年放出四份公告，韩国学生能用的是三份。CSC 高水平只对硕·博，全免；上海市政府奖学金本科只能拿部分（学费+保险），硕·博可以争全额；SILC 本科英语授课，学费 5 万元一年，另有学院自己的减免。第四份“丝绸之路”限定十个对象国，韩国不在其中。",
     "lead_en": "Shanghai University published four calls this season; three are open to Korean applicants. CSC High Level covers master's and PhD in full; the Shanghai Government Scholarship gives bachelor's applicants only the partial tier (tuition and insurance) while master's and PhD applicants can compete for the full award; SILC teaches a bachelor's entirely in English at 50,000 RMB a year with its own fee reductions. The fourth call, the Silk Road programme, is limited to ten countries and Korea is not among them.",
-    "tags_zh": ["CSC 高水平 2027. 02. 15 · CSC 시스템 03. 20", "上海市政府奖学金 04. 30 · 本科仅部分", "SILC 全英文本科 06. 30 · 学费 5 万"],
+    "tags_zh": ["CSC 高水平 2027. 02. 15 · CSC 系统 03. 20", "上海市政府奖学金 04. 30 · 本科仅部分", "SILC 全英文本科 06. 30 · 学费 5 万"],
     "tags_en": ["CSC High Level 15 Feb 2027; CSC system 20 Mar", "Shanghai Government Scholarship 30 Apr, partial only for bachelor's", "SILC English bachelor's 30 Jun, 50,000 RMB"],
     "facts_zh": [
         ("CSC 高水平研究生", "校内 **2027. 02. 15** · CSC 系统 **03. 20** · 机构代码 **10280** · 全免"),

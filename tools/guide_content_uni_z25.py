@@ -113,8 +113,8 @@ PAGES = [
         {"url": "https://iczu.zju.edu.cn/admissions/2026/1110/c94188a3225294/page.htm", "label_zh": "2027年浙江省政府来华留学生奖学金申请办法（本科生）", "label_en": "2027 Zhejiang Provincial Scholarship rules (undergraduate)"},
         {"url": "https://iczu.zju.edu.cn/admissions/2026/1110/c95608a3225191/page.psp", "label_zh": "浙江省政府来华留学生（国际研究生新生）奖学金", "label_en": "Zhejiang Provincial Scholarship for new international graduate students"},
         {"url": "https://iczu.zju.edu.cn/admissions/2026/1110/c95605a3225179/page.htm", "label_zh": "浙江大学2027年国际学生（研究生）招生简章", "label_en": "ZJU 2027 international graduate admission guide"},
-        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/21", "label_zh": "다음 카페 요강 글 (V6Iw/21 — 저장성 정부장학금 정리)", "label_en": "Cafe post (V6Iw/21, provincial round-up)", "kind": "cafe"},
-        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/17", "label_zh": "다음 카페 요강 글 (V6Iw/17 — 절강대 신청办法)", "label_en": "Cafe post (V6Iw/17, ZJU rules)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/21", "label_zh": "다음 카페 요강 글 (V6Iw/21 — 浙江省政府奖学金整理)", "label_en": "Cafe post (V6Iw/21, provincial round-up)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/17", "label_zh": "다음 카페 요강 글 (V6Iw/17 — 浙大申请办法)", "label_en": "Cafe post (V6Iw/17, ZJU rules)", "kind": "cafe"},
     ],
 },
 

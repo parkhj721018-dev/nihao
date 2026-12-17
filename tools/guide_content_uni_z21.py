@@ -529,7 +529,7 @@ PAGES = [
     "title_en": "Xi'an Jiaotong University 2027 English-taught medicine (MBBS and BDS) — 60,000 and 80,000 RMB, closing 30 June",
     "crumb_zh": "西安交通大学 医学本科 MBBS·BDS（2027 年）",
     "crumb_en": "Xi'an Jiaotong University (MBBS and BDS, 2027)",
-    "eyebrow_zh": "6 年制 · 英文授课 / MBBS 60,000 · BDS 80,000 元一年 / 2026. 11. 01 ~ 2027. 06. 30 선착순 / CSCA 数学·化学",
+    "eyebrow_zh": "6 年制 · 英文授课 / MBBS 60,000 · BDS 80,000 元一年 / 2026. 11. 01 ~ 2027. 06. 30 额满即止 / CSCA 数学·化学",
     "eyebrow_en": "SIX YEARS IN ENGLISH / MBBS 60,000 AND BDS 80,000 RMB A YEAR / FIRST COME, FIRST SERVED TO 30 JUNE 2027 / CSCA MATHS AND CHEMISTRY",
     "h1_zh": "西安交通大学 2027 年国际学生医学本科英文授课项目（MBBS·BDS）",
     "h1_en": "Xi'an Jiaotong University: 2027 English-taught medicine for international students (MBBS and BDS)",
