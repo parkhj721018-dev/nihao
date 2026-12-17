@@ -1,0 +1,481 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-17 17시 동기화분 5편 (중국어 연수)
+
+- 天津外国语大学 2027 春季 语言项目 — 카페 7jVm/144 (12-17 13:35)
+- 华南师范大学 国际文化学院 2027 汉语进修生 — 카페 7jVm/145 (12-17 13:36)
+- 暨南大学 华文学院 2027 春季 非学历中文课程班/CSCA长期课程班 — 카페 7jVm/146 (12-17 13:37)
+- 东华大学 2027 春季 综合汉语项目（全日制） — 카페 7jVm/147 (12-17 13:41)
+- 南京航空航天大学 2027 春季 汉语课程 — 카페 7jVm/148 (12-17 15:44)
+
+근거(직접 확인)
+天津外国语大学留学生招生办公室 https://isa.tjfsu.edu.cn/info/1067/1939.htm (2026-09-13)
+华南师范大学国际文化学院 http://cicgz.scnu.edu.cn/a/20261021/2286.html (2026-10-21)
+暨南大学华文学院 https://hwy.jnu.edu.cn/2026/1112/c13407a866626/page.htm (2026-11-18)
+东华大学国际教育中心 综合汉语项目 https://iec.dhu.edu.cn/fulltimeprogram/list.htm
+  영문판 https://english.dhu.edu.cn/2021/0702/c5365a380351/page.htm (2026-12-08)
+南京航空航天大学 https://ciee.nuaa.edu.cn/programs/chinese-language-program
+
+원문에 있는 값만 실었고, 원문의 유학원 배제 문구는 넣지 않았다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────────────────────── 천진외국어대
+{
+    "slug": "tjfsu-language-2027",
+    "cat": "course",
+    "order": 26,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/144",
+    "checked": "2026. 12. 17",
+    "title_zh": "天津外国语大学 2027 春季汉语课程 — 一学期 6,700 元，12 月 31 日截止",
+    "title_en": "Tianjin Foreign Studies University, spring 2027 Chinese language course — 6,700 RMB a semester, closing 31 December",
+    "crumb_zh": "天津外国语大学 汉语课程（2027 春）",
+    "crumb_en": "TFSU (Chinese language, spring 2027)",
+    "eyebrow_zh": "一学期或一学年 / 16~18 周 / 6,700 元一学期 / 12 月 31 日截止 / 2 月 24·25 日报到",
+    "eyebrow_en": "ONE SEMESTER OR A YEAR / 16-18 WEEKS / 6,700 RMB A SEMESTER / CLOSES 31 DECEMBER / REGISTER 24-25 FEBRUARY",
+    "h1_zh": "天津外国语大学 2027 春季汉语课程",
+    "h1_en": "Tianjin Foreign Studies University: spring 2027 Chinese course",
+    "sub_zh": "天津河西区马场道 117 号 · 1964 年建校的外语类大学 · 留学生招生办公室",
+    "sub_en": "117 Machang Road, Hexi, Tianjin · a foreign-studies university founded in 1964 · International Admission Office",
+    "desc_zh": "天津外国语大学 2027 年春季汉语课程：一学期或一学年，每学期 16~18 周，学费 6,700 元/学期、13,400 元/年，报名费 500 元，保险 400 元/学期。2026 年 12 月 31 日截止，2027 年 2 月 24·25 日报到注册。18~60 岁、非中国籍，入学有笔试与口试分班考试，校内双人间宿舍 50 元/天。",
+    "desc_en": "TFSU's spring 2027 Chinese course runs one semester or a full year, 16 to 18 weeks a semester, at 6,700 RMB a semester or 13,400 a year, with a 500 RMB registration fee and 400 RMB insurance a semester. Applications close on 31 December 2026 and registration falls on 24 and 25 February 2027. Applicants must be non-Chinese nationals aged 18 to 60, sit a written and oral placement test, and stay in a campus double room at 50 RMB a day.",
+    "lead_zh": "外语类大学的汉语课程，**价格是这一批里最低的一档**：学费 **6,700 元/学期（13,400 元/年）**，报名费 500 元，保险 400 元/学期。**12 月 31 日截止**，报到是 **2 月 24·25 日**两天。分**初级·中级·高级三个等级**，每级再分 2~3 个小班，入学先考**笔试 + 口试**定班。**校内双人间 50 元/天**，不需要预订，除特殊情况必须住校。",
+    "lead_en": "A Chinese course at a foreign-studies university, and **the cheapest on this list**: **6,700 RMB a semester or 13,400 a year**, with a 500 RMB registration fee and 400 RMB insurance a semester. **Applications close on 31 December** and registration runs over **two days, 24 and 25 February**. Classes split into **elementary, intermediate and advanced**, each with two or three sub-levels, and a **written plus oral placement test** decides the class. **A campus double room is 50 RMB a day**, no booking needed, and students live on campus unless there is a special reason.",
+    "tags_zh": ["截至 2026. 12. 31", "6,700 元/学期", "校内双人间 50 元/天"],
+    "tags_en": ["Closes 31 December 2026", "6,700 RMB a semester", "Campus double room 50 RMB a day"],
+    "facts_zh": [
+        ("报名截止", "**2026 年 12 月 31 日** · 报到注册 **2027 年 2 月 24 日·25 日**"),
+        ("学制", "**一学期或一学年** · 每学期 **16 ~ 18 周** · 专业名称「汉语言」"),
+        ("等级", "**初级·中级·高级** 3 个等级，每个等级再分 **2~3 个小班** · 入学时 **笔试 + 口试**分班"),
+        ("学习目标", "初级：约 **1,000 词·180 个语言点** · 中级：约 **3,000 词·280 个语言点** · 高级：约 **5,000 词·380 个语言点**"),
+        ("课程", "初级：精读·口语·听力·阅读·汉字 · 中级：精读·口语·阅读·听力·汉字 · 高级：精读·口语·阅读·听力·**视听说**·**写作**"),
+        ("文化选修", "书法 · 太极拳 · 武术 · 京剧 · 传统民俗 · 篆刻 · 初级文言文 · 现代中国历史 · 中国文化典籍翻译 · 中国现代文学 · 商务汉语"),
+        ("学费", "**6,700 元/学期 · 13,400 元/年** · 报名费 **500 元（不退）** · 保险 **400 元/学期 · 800 元/年** · **以上费用缴纳后不退**"),
+        ("住宿", "**校内双人间 50 元/天** · 不需要提前预订 · 无特殊情况**必须住校** · 房内有独立卫生间·中央空调·网络·书桌·衣柜·**24 小时热水淋浴** · 公共厨房·洗衣房·一楼休息厅（免费 Wi-Fi）"),
+        ("资格", "**18 ~ 60 周岁** · 非中国籍公民 · 身心健康 · 遵守中国法律与学校规章"),
+        ("申请材料", "护照信息页（春季入学者 **2028 年 2 月 15 日以后**有效）· **外国人体格检查表** · **无犯罪记录证明** · 银行出具的本人或担保人 **2 万元人民币以上**存款证明 · 非中英文材料须附公证译文"),
+        ("申请方式", "天津外国语大学国际学生服务平台 **tfsu.at0086.cn** 在线填写 → 材料审查 → 缴学费 → 发录取通知书与签证申请表 → 申请签证 → 入境 → 报到注册"),
+        ("地址", "天津市河西区马场道 117 号（300204）"),
+    ],
+    "facts_en": [
+        ("Deadline", "**31 December 2026**, with registration on **24 and 25 February 2027**"),
+        ("Length", "**One semester or one academic year**, each semester **16 to 18 weeks**, under the programme name Chinese language"),
+        ("Levels", "**Elementary, intermediate and advanced**, each with **two or three sub-levels**, decided by a **written and oral placement test**"),
+        ("Targets", "Elementary about **1,000 words and 180 language points**, intermediate **3,000 and 280**, advanced **5,000 and 380**"),
+        ("Courses", "Intensive reading, conversation, listening, reading and characters at the lower levels, with **audio-visual speaking** and **writing** added at the advanced level"),
+        ("Culture electives", "Calligraphy, tai chi, martial arts, Peking opera, traditional customs, seal carving, elementary classical Chinese, modern Chinese history, translation of Chinese classics, modern Chinese literature and business Chinese"),
+        ("Fees", "**6,700 RMB a semester or 13,400 a year**; registration **500, non-refundable**; insurance **400 a semester or 800 a year**; **all fees are non-refundable once paid**"),
+        ("Housing", "**A campus double room at 50 RMB a day**, no advance booking, with **on-campus residence required** unless there are special circumstances. Rooms have a private bathroom, central air-conditioning, internet, desk and wardrobe with **24-hour hot water**, and the building has a shared kitchen, laundry and a ground-floor lounge with free Wi-Fi"),
+        ("Eligibility", "**Aged 18 to 60**, a non-Chinese citizen in good physical and mental health who follows Chinese law and university rules"),
+        ("Documents", "A passport page **valid beyond 15 February 2028** for spring entrants, the **foreigner physical examination form**, a **non-criminal record**, and a bank certificate showing **20,000 RMB or more** held by the applicant or a guarantor, with notarised translations for anything not in Chinese or English"),
+        ("How to apply", "File at the TFSU international student service system, tfsu.at0086.cn, then pass the document review, pay tuition, receive the admission notice and visa form, apply for the visa, enter China and register"),
+        ("Address", "117 Machang Road, Hexi District, Tianjin 300204"),
+    ],
+    "secs_zh": [
+        {"id": "compare", "label": "COMPARE", "h": "和另外四所春季课程比", "body": [
+            ("table", {"head": ["学校", "学费", "截止", "住宿"], "rows": [
+                ["**天津外国语大学**", "**6,700 元/学期**", "2026. 12. 31", "校内双人间 50 元/天"],
+                ["华南师范大学", "8,900 元/学期（强化 16,500）", "2026. 12. 31", "**不提供校内住宿**"],
+                ["暨南大学 华文学院", "8,850 元/学期", "**2026. 12. 25**", "校内 3,000 元/学期（**必须住校**）"],
+                ["东华大学", "10,800 元/学期", "2026. 12. 31", "可申请校内，不保证"],
+                ["南京航空航天大学", "16,800 元/年", "**2026. 12. 30**", "校内 4,000 元/年起"],
+            ]}),
+            ("p", "同样是一学期，天津外国语大学比东华大学便宜 4,100 元，比华南师范大学便宜 2,200 元，而且**住宿就在校内、按天计价**。广州两所要自己解决住宿或必须住校，实际总支出要一起算。"),
+        ]},
+        {"id": "life", "label": "LIFE", "h": "住校与分班", "body": [
+            ("p", "宿舍**不需要提前预订**，报到当天安排；但除特殊情况**必须住校**，想在外面租房要先问学校。房内独立卫生间、中央空调、24 小时热水，公共厨房和洗衣房在楼里。"),
+            ("p", "分班是**笔试加口试**，不要以为零基础就不用考——零基础会被分到初级最下面的小班。同是初级，不同小班进度和词汇量也不同，第一周觉得不合适要尽快找教务调班。"),
+            ("note", "护照有效期要求写得很具体：春季入学者护照须 **2028 年 2 月 15 日以后**仍有效。护照快到期的人先换护照再报名。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "compare", "label": "COMPARE", "h": "Against the other four spring courses", "body": [
+            ("table", {"head": ["School", "Tuition", "Deadline", "Housing"], "rows": [
+                ["**TFSU**", "**6,700 RMB a semester**", "31 Dec 2026", "Campus double, 50 RMB a day"],
+                ["South China Normal", "8,900 a semester (16,500 intensive)", "31 Dec 2026", "**No campus housing**"],
+                ["Jinan University", "8,850 a semester", "**25 Dec 2026**", "3,000 a semester, **compulsory**"],
+                ["Donghua", "10,800 a semester", "31 Dec 2026", "May apply, not guaranteed"],
+                ["NUAA", "16,800 a year", "**30 Dec 2026**", "From 4,000 a year"],
+            ]}),
+            ("p", "For one semester TFSU is 4,100 RMB cheaper than Donghua and 2,200 cheaper than South China Normal, with **housing on campus charged by the day**. The two Guangzhou schools either leave housing to the student or require it, so the real total has to be added up."),
+        ]},
+        {"id": "life", "label": "LIFE", "h": "Living on campus and the placement test", "body": [
+            ("p", "Rooms need **no advance booking** and are allocated at registration, but residence **on campus is required** unless there is a special case, so ask before planning to rent outside. Rooms have private bathrooms, central air-conditioning and round-the-clock hot water, with kitchens and laundry in the building."),
+            ("p", "Placement is a **written and oral test**, and beginners sit it too, landing in the lowest elementary sub-level. Sub-levels differ in pace and vocabulary, so a misfit should be raised with the office in the first week."),
+            ("note", "The passport rule is specific: spring entrants need a passport **valid beyond 15 February 2028**, so renew before applying if it is close to expiry."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://isa.tjfsu.edu.cn/info/1067/1939.htm", "label_zh": "2027 年春季天津外国语大学国际学生语言项目招生简章", "label_en": "TFSU 2027 spring Chinese language programme guide"},
+        {"url": "https://cafe.daum.net/nihaoabroad/7jVm/144", "label_zh": "다음 카페 요강 글 (7jVm/144)", "label_en": "Cafe post (7jVm/144)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 화남사범대
+{
+    "slug": "scnu-language-2027",
+    "cat": "course",
+    "order": 27,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/145",
+    "checked": "2026. 12. 17",
+    "title_zh": "华南师范大学 2027 春季汉语进修 — 一学期 8,900 元，强化班 16,500 元，12 月 31 日截止",
+    "title_en": "South China Normal University, spring 2027 Chinese course — 8,900 RMB a semester, 16,500 intensive, closing 31 December",
+    "crumb_zh": "华南师范大学 汉语进修（2027 春）",
+    "crumb_en": "South China Normal University (Chinese course, spring 2027)",
+    "eyebrow_zh": "普通班每周 16~20 节 / 强化班每周 30 节 / 8,900 元·16,500 元 / 不提供校内住宿",
+    "eyebrow_en": "GENERAL 16-20 HOURS A WEEK / INTENSIVE 30 / 8,900 AND 16,500 RMB / NO CAMPUS HOUSING",
+    "h1_zh": "华南师范大学 2027 春季汉语进修",
+    "h1_en": "South China Normal University: spring 2027 Chinese course",
+    "sub_zh": "广州 · 211·双一流 · 国际文化学院 · 1980 年代起接收国际学生",
+    "sub_en": "Guangzhou · Project 211 and Double First-Class · School of International Culture",
+    "desc_zh": "华南师范大学国际文化学院 2027 年春季汉语进修：普通班每周 16~20 节、一学期 8,900 元、一学年 17,000 元；强化班每周 30 节、一学期 16,500 元。报名 2026 年 10 月 26 日至 12 月 31 日，额满即止。报名费 420 元，18~40 岁，在华汉语进修累计不超过 2 年，学校不提供校内住宿。",
+    "desc_en": "South China Normal University's School of International Culture takes spring 2027 Chinese students for the general track at 16 to 20 hours a week, 8,900 RMB a semester or 17,000 a year, and the intensive track at 30 hours a week for 16,500 a semester. Applications run from 26 October to 31 December 2026 and close early when full. The fee is 420 RMB, applicants are 18 to 40 with no more than two years of prior Chinese study in China, and the university offers no campus housing.",
+    "lead_zh": "两条路：**普通班每周 16~20 节（上午或下午），一学期 8,900 元、一学年 17,000 元**；**强化班每周 30 节（上午+下午），一学期 16,500 元**，一个学期顶普通班两三个学期。**普通班分 A~F 六级**，A 是零起点。**报名 2026. 10. 26 ~ 12. 31，额满即止**。最要紧的一点：**学校不提供校内住宿**，广州租房要自己解决——总费用要按这个算。",
+    "lead_en": "Two tracks: the **general course at 16 to 20 hours a week, mornings or afternoons, for 8,900 RMB a semester or 17,000 a year**, and the **intensive course at 30 hours a week, mornings and afternoons, for 16,500 a semester**, one semester matching two or three of the general track. The general course runs **levels A to F**, with A for absolute beginners, and applications run **26 October to 31 December 2026, closing when full**. The key point: **the university offers no campus housing**, so renting in Guangzhou is the student's own problem and the total must be budgeted accordingly.",
+    "tags_zh": ["截至 2026. 12. 31", "8,900 元（强化 16,500）", "**不提供校内住宿**"],
+    "tags_en": ["Closes 31 December 2026", "8,900 RMB (16,500 intensive)", "**No campus housing**"],
+    "facts_zh": [
+        ("报名期间", "春季 **2026 年 10 月 26 日 ~ 12 月 31 日** · 秋季 **2027 年 4 月 1 日 ~ 6 月 20 日** · 暑期课程 **2027 年 3 月 22 日 ~ 6 月 18 日** · **学位名额有限，额满即止**"),
+        ("学制", "长期一学年 · 短期一学期（暑期课程一个月）· **在华汉语进修最长为两年**"),
+        ("普通班", "**A 入门（零起点）· B 初级下（约 6 个月·HSK 2~3 级 180）· C 中级上（约 12 个月·HSK 3~4 级 180）· D 中级下（约 18 个月·HSK 4 级 210）· E 高级上（约 2 年·HSK 5 级 180）· F 高级下（约 3 年·HSK 5 级 195）** · 每周 **16~20 节**，周一至周五上午或下午"),
+        ("强化班", "**强化 A（初级·零起点）· 强化 B（中级·HSK 4 级 180 或强化初级结业）** · 每周 **30 节**，周一至周五上午+下午 · 一学期相当于普通班 2~3 个学期"),
+        ("选修", "**职场中文**：经贸汉语·旅游汉语，每门每周 4 节，**3,000 元/学期/门**（学费之外另计）· 免费选修：HSK 考试辅导·粤语基础·中国文化类"),
+        ("学费", "普通班 **8,900 元/学期 · 17,000 元/学年** · 暑期一个月 **3,200 元** · 强化班 **16,500 元/学期** · 职场中文 **3,000 元/门/学期**"),
+        ("其他费用", "报名费 **420 元（不退）** · 保险 **400~600 元/学期 · 800~1,200 元/年**（多档可选）"),
+        ("住宿", "**学校不提供校内住宿** · 录取后自行解决在广州的住房"),
+        ("资格", "持有效外国普通护照的非中国籍公民 · **18 ~ 40 周岁** · 在华汉语进修累计**不超过 2 年** · 身心健康达到签证/居留体检标准 · 相当于中国高中或以上学历"),
+        ("申请材料", "最终学历证书（应届交预毕业证明）· 最终学历全课程成绩单 · HSK 证书或成绩单（如有）· 护照扫描件（**6 个月以上**有效期）· 近 6 个月免冠证件照 · 曾在中国大学学习过者另交护照首页·签证页·成绩单·**出席率 80% 以上证明**·转学证明·出入境记录"),
+        ("流程", "在 **istudy.scnu.edu.cn** 注册提交 → **初审 1~2 周** → 收到缴费通知后 **10 天内**缴报名费并上传凭证（逾期申请作废）→ **终审 1 周** → 申请 JW202/JW201/DQ → **2~3 周**发录取通知书与签证表 → 自行到中国使领馆办签证 → 按时报到"),
+        ("注意", "每位申请人只生成一套申请材料，录取通知书与 JW202 信息生成后不修改 · 学费多转或少转都不受理并原路退回 · 上传文件每个须小于 1MB"),
+    ],
+    "facts_en": [
+        ("Application period", "Spring: **26 October to 31 December 2026**. Autumn: **1 April to 20 June 2027**. Summer course: **22 March to 18 June 2027**. **Places are limited and close when full**"),
+        ("Length", "A full academic year, or one semester, with the summer course running a month; **no more than two years of Chinese study in China in total**"),
+        ("General course", "**A beginner, B post-beginner (about six months, HSK 2-3 at 180), C lower intermediate (about a year, HSK 3-4 at 180), D upper intermediate (about 18 months, HSK 4 at 210), E lower advanced (about two years, HSK 5 at 180) and F upper advanced (about three years, HSK 5 at 195)**, **16 to 20 hours a week**, mornings or afternoons from Monday to Friday"),
+        ("Intensive course", "**Intensive A (beginner) and B (intermediate, HSK 4 at 180 or completion of Intensive A)**, **30 hours a week** across mornings and afternoons, one semester equal to two or three general semesters"),
+        ("Electives", "**Workplace Chinese** in business and tourism strands, four hours a week each at **3,000 RMB a course a semester** on top of tuition, plus free classes in HSK preparation, Cantonese and Chinese culture"),
+        ("Tuition", "General **8,900 a semester or 17,000 a year**, the one-month summer course **3,200**, intensive **16,500 a semester**, workplace Chinese **3,000 a course**"),
+        ("Other costs", "Application fee **420, non-refundable**; insurance **400 to 600 a semester or 800 to 1,200 a year**"),
+        ("Housing", "**The university offers no campus housing**; admitted students arrange their own accommodation in Guangzhou"),
+        ("Eligibility", "A non-Chinese citizen with an ordinary foreign passport, **aged 18 to 40**, with **no more than two years** of Chinese study in China, in health meeting the visa or residence medical standard and with high-school education or above"),
+        ("Documents", "The final diploma, or pre-graduation proof; all transcripts of that stage; an HSK certificate if held; a passport scan valid **six months or more**; a recent photo within six months; and for anyone who has studied at a Chinese university, the passport page, visa page, transcripts, **attendance proof above 80%**, transfer certificate and entry and exit record"),
+        ("Process", "Register at istudy.scnu.edu.cn, pass the **one to two week preliminary review**, pay the fee **within ten days** of the payment notice and upload the receipt or lose the application, pass the **one-week final review**, have the JW202, JW201 or DQ form requested, receive the admission letter and visa form in **two to three weeks**, apply for the visa and register on time"),
+        ("Note", "Each applicant generates one application file and the offer and JW202 details cannot be changed once issued; overpayment or underpayment of tuition is returned rather than accepted; each uploaded file must be under 1MB"),
+    ],
+    "secs_zh": [
+        {"id": "levels", "label": "LEVELS", "h": "普通班六级、强化班两级", "body": [
+            ("table", {"head": ["班", "对象", "每周课时", "学费/学期"], "rows": [
+                ["普通 A", "零起点", "16~20 节", "8,900 元"],
+                ["普通 B~F", "6 个月 ~ 3 年学习经历（HSK 2~5 级）", "16~20 节", "8,900 元"],
+                ["**强化 A**", "零起点、想快速提高", "**30 节**", "**16,500 元**"],
+                ["**强化 B**", "HSK 4 级 180 或强化 A 结业", "**30 节**", "**16,500 元**"],
+            ]}),
+            ("p", "强化班一学期相当于普通班两三个学期，一学期可到 HSK 3~4 级、两学期冲 HSK 5 级 180。想在半年内出成绩的学生，16,500 元比报两个普通学期（17,800 元）更省也更集中。"),
+        ]},
+        {"id": "housing", "label": "HOUSING", "h": "没有宿舍，总预算要重算", "body": [
+            ("p", "这是这一批春季课程里**唯一明确不提供校内住宿**的学校。广州天河一带合租月租通常要一千多元到两千元，一学期四个月就是四五千元起，和学费叠加后并不比别的学校便宜。"),
+            ("p", "报名费 **420 元不退**，缴费要在收到通知后 **10 天内**完成，逾期申请直接作废；之后还有 1 周终审和 2~3 周的签证表办理，从缴费到拿到 JW202 大约一个月，签证再算两周，**开学前两个月就要动手**。"),
+            ("note", "曾在中国大学读过的学生要另交出席率 80% 以上证明和转学证明，这一项最常被漏掉。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "levels", "label": "LEVELS", "h": "Six general levels, two intensive", "body": [
+            ("table", {"head": ["Class", "For", "Hours a week", "Tuition a semester"], "rows": [
+                ["General A", "Absolute beginners", "16-20", "8,900 RMB"],
+                ["General B to F", "Six months to three years of study (HSK 2-5)", "16-20", "8,900 RMB"],
+                ["**Intensive A**", "Beginners wanting speed", "**30**", "**16,500 RMB**"],
+                ["**Intensive B**", "HSK 4 at 180 or Intensive A completed", "**30**", "**16,500 RMB**"],
+            ]}),
+            ("p", "One intensive semester equals two or three general ones, reaching HSK 3-4 in a semester and pushing for HSK 5 at 180 in two. For a student who needs results within six months, 16,500 is cheaper and more concentrated than two general semesters at 17,800."),
+        ]},
+        {"id": "housing", "label": "HOUSING", "h": "No dormitory, so redo the budget", "body": [
+            ("p", "This is the **only spring course here that clearly provides no campus housing**. A shared flat in Guangzhou's Tianhe area typically runs 1,000 to 2,000 RMB a month, four to five thousand over a semester, so with tuition added it is not the cheaper option it first appears."),
+            ("p", "The **420 RMB fee is non-refundable** and must be paid **within ten days** of the notice or the application lapses, followed by a week of final review and two to three weeks for the visa form — about a month from payment to JW202, plus a fortnight for the visa, so the process starts **two months before term**."),
+            ("note", "Anyone who has studied at a Chinese university must also file attendance proof above 80% and a transfer certificate, the item most often missed."),
+        ]},
+    ],
+    "sources": [
+        {"url": "http://cicgz.scnu.edu.cn/a/20261021/2286.html", "label_zh": "2027 年华南师范大学国际文化学院汉语进修生招生简章", "label_en": "SCNU School of International Culture 2027 Chinese course guide"},
+        {"url": "https://cafe.daum.net/nihaoabroad/7jVm/145", "label_zh": "다음 카페 요강 글 (7jVm/145)", "label_en": "Cafe post (7jVm/145)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 지난대 화문학원
+{
+    "slug": "jinan-univ-language-2027",
+    "cat": "course",
+    "order": 28,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/146",
+    "checked": "2026. 12. 17",
+    "title_zh": "暨南大学华文学院 2027 春季中文课程 — 一学期 8,850 元，12 月 25 日截止，必须住校",
+    "title_en": "Jinan University College of Chinese Language and Culture, spring 2027 — 8,850 RMB a semester, closing 25 December, campus residence required",
+    "crumb_zh": "暨南大学 华文学院 中文课程（2027 春）",
+    "crumb_en": "Jinan University, College of Chinese Language and Culture (spring 2027)",
+    "eyebrow_zh": "3 月初 ~ 7 月中旬 / 8,850 元一学期 / 必须住校 3,000 元 / 12 月 25 日额满即止",
+    "eyebrow_en": "EARLY MARCH TO MID-JULY / 8,850 RMB A SEMESTER / CAMPUS ROOM 3,000 REQUIRED / 25 DECEMBER, CLOSING WHEN FULL",
+    "h1_zh": "暨南大学华文学院 2027 春季中文课程班",
+    "h1_en": "Jinan University College of Chinese Language and Culture: spring 2027 Chinese course",
+    "sub_zh": "广州天河瘦狗岭路 377 号 · 1906 年创校 · 211·双一流 · 华文学院",
+    "sub_en": "377 Shougouling Road, Tianhe, Guangzhou · founded 1906 · Project 211 and Double First-Class · College of Chinese Language and Culture",
+    "desc_zh": "暨南大学华文学院 2027 年春季非学历留学生线下中文课程班与 CSCA 长期课程班：2027 年 3 月初至 7 月中旬，学费 8,850 元/学期（各班统一），报名费 500 元，宿舍 3,000 元/学期且必须住校。报名 2026 年 12 月 25 日截止，额满即止。18~40 岁，非中国籍，纯中文班与专业中文·数学 CSCA 备考班分开。",
+    "desc_en": "Jinan University's College of Chinese Language and Culture runs its spring 2027 non-degree offline Chinese course and a CSCA long course from early March to mid-July 2027, at 8,850 RMB a semester for every class, with a 500 RMB application fee and a compulsory campus room at 3,000 a semester. Applications close on 25 December 2026 or earlier when full, for non-Chinese applicants aged 18 to 40, with the pure language class and the CSCA preparation class in professional Chinese and mathematics kept separate.",
+    "lead_zh": "两个班，**学费一样 8,850 元/学期**：纯中文的**初级·中级·高级·商贸班**，和含专业中文与数学的 **CSCA 长期课程班**（备考本科入学测试）。**3 月初开课、7 月中旬结束**一学期。**12 月 25 日截止，额满即止**——因为它**要求住校内宿舍**，床位就是名额，满了就关。宿舍 **3,000 元/学期（4~5 人间）**，另外报到时预备约 **1,400 元**（体检·疫苗·签证·校园卡·保险·居留证·课本）。",
+    "lead_en": "Two classes at the **same 8,850 RMB a semester**: a pure Chinese course in **elementary, intermediate, advanced and business** streams, and a **CSCA long course** that adds professional Chinese and mathematics for the undergraduate entrance test. One semester runs **from early March to mid-July**. Applications close **25 December, earlier when full**, because **campus residence is compulsory** and the beds are the places. A room is **3,000 RMB a semester** for four or five people, with about **1,400 RMB** held ready at registration for the medical check, vaccinations, visa, campus card, insurance, residence permit and books.",
+    "tags_zh": ["截至 2026. 12. 25", "8,850 元一学期", "必须住校 · 额满即止"],
+    "tags_en": ["Closes 25 December 2026", "8,850 RMB a semester", "Campus residence required"],
+    "facts_zh": [
+        ("学习期间", "**2027 年 3 月初 ~ 2027 年 7 月中旬**（一学期）"),
+        ("报名时间", "**即日起 ~ 2026 年 12 月 25 日** · **需安排校内住宿，学位有限、额满即止** · 满额后会在简章注明 · 2027 年 9 月入学请在 **2027 年 3 月 22 日**本轮新生入学后咨询"),
+        ("班级", "**非学历线下中文课程班**：初级·中级·高级·**商贸班**（纯中文语言课程）· **CSCA 长期课程班**：含专业中文与数学，备考 CSCA · **课时相同，教学重点不同**"),
+        ("学费", "**8,850 元/学期**（各班统一）· 报名费 **500 元（不退）** · 宿舍 **3,000 元/学期/人** · 预备款约 **1,400 元**（按实收取）"),
+        ("住宿", "**政策上必须入住校内学生宿舍** · 通常 **4~5 人间**，有家具·独立卫生间·空调·无线网络（网费另付）· **床上用品自备**"),
+        ("资格", "持有效外国普通护照的非中国籍公民 · **18 ~ 40 周岁** · 身体健康，达到学习签证/居留证件体检标准 · 无违规犯罪记录"),
+        ("申请方式", "在学院报名网页 **jinshuju.net/f/T8jlCi** 在线填写并提交 · 提交成功即报名完成 · 选「非学历线下中文课程班」或「CSCA 长期课程包」"),
+        ("流程", "报名 → 学院初审并申请 **JW202 表**，全部审核约 **2 个月** → 邮件发电子录取通知书 · 学生自行下载打印 JW202 → 到中国使领馆办 **X1 签证** → 按报到时间注册"),
+        ("曾在华学习者", "须另交护照·签证页·成绩单·**出席率 80% 以上证明**·**转学证明**，具体要求邮件通知"),
+        ("体检·保险", "入学后由学院安排体检，不合格取消入学资格（国外体检者须带原件并经中国卫生检验检疫部门验证）· **必须在中国大陆购买团体综合保险**，投保后才能注册"),
+        ("缴费", "收到录取确认邮件后再缴费，或开学报到时现场缴纳 · 银联卡·微信·支付宝·人民币现金 · 境外银行卡不可用 · 银行转账须在备注写护照号与护照姓名"),
+        ("地址", "广东省广州市天河区瘦狗岭路 377 号 · 地铁 11 号线广州火车东站 K 出口步行约 600m"),
+    ],
+    "facts_en": [
+        ("Study period", "**Early March to mid-July 2027**, one semester"),
+        ("Application", "**From now to 25 December 2026**, limited by campus beds and **closing when full**, which is marked on the notice; for September 2027 entry, enquire after the new intake registers on **22 March 2027**"),
+        ("Classes", "The **non-degree offline Chinese course** in elementary, intermediate, advanced and **business** streams, and the **CSCA long course** adding professional Chinese and mathematics. Class hours are identical; the focus differs"),
+        ("Fees", "**8,850 RMB a semester** for every class; application **500, non-refundable**; dormitory **3,000 a semester a person**; about **1,400 RMB** held ready and charged at cost"),
+        ("Housing", "**Campus residence is required by policy**, usually **four or five to a room** with furniture, private bathroom, air-conditioning and Wi-Fi charged separately; **bedding is not provided**"),
+        ("Eligibility", "A non-Chinese citizen with a valid ordinary foreign passport, **aged 18 to 40**, in health meeting the student visa or residence medical standard, with no criminal or disciplinary record"),
+        ("How to apply", "Complete the form at **jinshuju.net/f/T8jlCi**; a submitted form is a completed registration, choosing either the offline Chinese course or the CSCA long course"),
+        ("Process", "Apply, pass the college's first review, have the **JW202** requested with about **two months** for the whole review, receive the electronic admission letter by email, download and print the JW202, obtain an **X1 visa** and register on the given date"),
+        ("Prior study in China", "Anyone who has studied in China also submits the passport, visa page, transcripts, **attendance proof above 80%** and a **transfer certificate**, with details by email"),
+        ("Medical and insurance", "A medical check is arranged after arrival and a failure ends the place, with overseas reports accepted only as originals verified by the Chinese health authority; **group comprehensive insurance must be bought in mainland China** before registration"),
+        ("Payment", "Pay after the admission confirmation or on site at registration by UnionPay, WeChat, Alipay or RMB cash, since foreign cards are not accepted; bank transfers must note the passport number and name"),
+        ("Address", "377 Shougouling Road, Tianhe District, Guangzhou, about 600 metres from Exit K of Guangzhou East Railway Station on metro line 11"),
+    ],
+    "secs_zh": [
+        {"id": "two", "label": "TWO CLASSES", "h": "纯中文，还是 CSCA 备考", "body": [
+            ("table", {"head": ["项目", "内容", "学费"], "rows": [
+                ["非学历中文课程班", "初级阶段·中级·高级·**商贸班**", "8,850 元/学期"],
+                ["**CSCA 长期课程班**", "**专业中文 + 数学**，备考 CSCA", "8,850 元/学期"],
+            ]}),
+            ("p", "打算 2027 年 9 月读本科、但 CSCA 还没考的学生，这个班比纯语言班更对口：同一笔学费，课上练的是专业中文和数学。已经决定只学语言、或准备考 HSK 的学生，选纯中文班更合适。"),
+            ("note", "课程结业不等于通过 CSCA，也不等于本科录取——这是两条独立的程序。"),
+        ]},
+        {"id": "stay", "label": "STAY", "h": "床位决定名额", "body": [
+            ("p", "学院明文写「因需安排在校内住宿，学位有限，额满即止」。这意思是：**12 月 25 日只是上限，床位满得更早**。想读春季班，本周内就该把材料递出去。"),
+            ("p", "宿舍 4~5 人间、3,000 元/学期，独卫和空调都有，但**床上用品要自备、无线网络另付**。加上 1,400 元预备款和 500 元报名费，第一学期到校时的现金支出约 **13,750 元**。"),
+            ("note", "从递交到拿到 JW202 约两个月，加上签证两周——一月递材料、三月开学是可行的时间表，二月再动手就晚了。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "two", "label": "TWO CLASSES", "h": "Pure language or CSCA preparation", "body": [
+            ("table", {"head": ["Track", "Content", "Tuition"], "rows": [
+                ["Non-degree Chinese course", "Elementary, intermediate, advanced and **business**", "8,850 RMB a semester"],
+                ["**CSCA long course**", "**Professional Chinese and mathematics** for the CSCA", "8,850 a semester"],
+            ]}),
+            ("p", "For a student planning a 2027 bachelor's without a CSCA score yet, this class fits better than a pure language course: the same fee, but the hours go into professional Chinese and mathematics. Anyone set on language alone or on HSK should take the language class."),
+            ("note", "Completing the course is neither a CSCA pass nor a bachelor's offer; those are separate procedures."),
+        ]},
+        {"id": "stay", "label": "STAY", "h": "Beds decide the places", "body": [
+            ("p", "The college writes plainly that because **campus residence must be arranged, places are limited and close when full**. That means **25 December is a ceiling and the beds may run out earlier**. Anyone wanting the spring class should file this week."),
+            ("p", "Rooms take four or five at 3,000 a semester with a private bathroom and air-conditioning, but **bedding is the student's own and Wi-Fi is charged separately**. With the 1,400 RMB provisional payment and the 500 fee, cash needed at the start of the first semester is about **13,750 RMB**."),
+            ("note", "Two months separate filing from the JW202 and a fortnight more for the visa, so January filing for a March start works and February does not."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://hwy.jnu.edu.cn/2026/1112/c13407a866626/page.htm", "label_zh": "暨南大学华文学院 2027 年春季非学历留学生线下中文课程班/CSCA 长期课程班招生简章", "label_en": "Jinan University College of Chinese Language and Culture, spring 2027 non-degree Chinese and CSCA course guide"},
+        {"url": "https://cafe.daum.net/nihaoabroad/7jVm/146", "label_zh": "다음 카페 요강 글 (7jVm/146)", "label_en": "Cafe post (7jVm/146)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 동화대
+{
+    "slug": "dhu-language-2027",
+    "cat": "course",
+    "order": 29,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/147",
+    "checked": "2026. 12. 17",
+    "title_zh": "东华大学 2027 春季综合汉语 — 一学期 10,800 元，3 月 1 日开课，12 月 31 日截止",
+    "title_en": "Donghua University, spring 2027 general Chinese — 10,800 RMB a semester, classes from 1 March, closing 31 December",
+    "crumb_zh": "东华大学 综合汉语（2027 春）",
+    "crumb_en": "Donghua University (general Chinese, spring 2027)",
+    "eyebrow_zh": "上海延安路校区 / 2027.03.01~06.18 / 10,800 元一学期 / 最多 9 级 / 12 月 31 日截止",
+    "eyebrow_en": "WEST YAN'AN ROAD CAMPUS, SHANGHAI / 1 MARCH-18 JUNE 2027 / 10,800 RMB A SEMESTER / UP TO NINE LEVELS / CLOSES 31 DECEMBER",
+    "h1_zh": "东华大学 2027 春季综合汉语项目（全日制）",
+    "h1_en": "Donghua University: spring 2027 full-time general Chinese",
+    "sub_zh": "上海延安西路 1882 号 · 211·双一流 · 国际教育中心",
+    "sub_en": "1882 West Yan'an Road, Shanghai · Project 211 and Double First-Class · International Education Center",
+    "desc_zh": "东华大学国际教育中心 2027 年春季综合汉语项目（全日制）：2027 年 3 月 1 日至 6 月 18 日，周一至周五上午 9:00~12:15，最多 9 个层级，学费 10,800 元/学期、报名费 600 元、保险 400 元/学期。申请 2026 年 12 月 31 日截止，2027 年 2 月 24·25 日报到，16~55 岁，无需学历条件。续读学费逐学期递减至 9,400 元。",
+    "desc_en": "Donghua's International Education Center runs its spring 2027 full-time general Chinese course from 1 March to 18 June 2027, 9:00 to 12:15 from Monday to Friday, with up to nine levels, at 10,800 RMB a semester plus a 600 RMB application fee and 400 insurance. Applications close on 31 December 2026, registration falls on 24 and 25 February, ages run 16 to 55 with no education requirement, and continuing students pay down to 9,400 a semester.",
+    "lead_zh": "上海市中心的汉语课程：**延安路校区**上课，**2027. 03. 01 ~ 06. 18**，周一至周五 **上午 9:00~12:15**（读写两节 + 听说两节）。**入门到高级最多 9 个层级**，开学前**线上分班考试**定级，不考就不能注册上课。学费 **10,800 元/学期**、报名费 600 元、保险 400 元/学期。**续读减免**：第二学期 10,200、第三学期 9,800、第四学期起 9,400，报名费从第二学期起全免。",
+    "lead_en": "A Chinese course in central Shanghai, taught at the **West Yan'an Road campus** from **1 March to 18 June 2027**, **9:00 to 12:15 Monday to Friday** with two hours of reading and writing plus two of listening and speaking. **Up to nine levels** run from beginner to advanced, set by an **online placement test** before term, without which there is no registration or class. Tuition is **10,800 RMB a semester** with a 600 application fee and 400 insurance, and continuing students pay **10,200, 9,800 and 9,400** across later semesters with the application fee waived from the second.",
+    "tags_zh": ["截至 2026. 12. 31", "10,800 元（续读 9,400）", "最多 9 级 · 线上分班考"],
+    "tags_en": ["Closes 31 December 2026", "10,800 RMB (9,400 on renewal)", "Nine levels, online placement"],
+    "facts_zh": [
+        ("期间", "2027 春季 **2027 年 3 月 1 日 ~ 6 月 18 日** · 秋季 **2027 年 9 月 6 日 ~ 12 月 24 日**"),
+        ("申请截止", "春季 **2026 年 12 月 31 日** · 秋季 **2027 年 6 月 30 日**"),
+        ("报到", "春季 **2027 年 2 月 24 日·25 日** · 秋季 2027 年 9 月 1 日·2 日"),
+        ("上课", "**周一至周五 9:00 ~ 12:15**（北京时间）· 9:00~10:30 读写 · 10:45~12:15 听说"),
+        ("层级", "**入门·初级·中级·高级，最多 9 个层级** · 开课前**线上分班考试**决定层级 · **不参加考试不能注册、不能上课** · 开课第一周内可申请调级"),
+        ("学费", "**10,800 元/学期** · 续读：第二学期 **10,200** · 第三学期 **9,800** · 第四学期起 **9,400**"),
+        ("其他费用", "报名费 **600 元（不退）** · 保险 **400 元/学期**（指定留学生保险网站缴纳）· 教材实费"),
+        ("减免", "从未在本校学习过的国际学生，**经在读或曾读学生推荐可免报名费**（申请时须正确填写推荐人护照全名）· 续读从第二学期起报名费全免"),
+        ("资格", "**16 ~ 55 岁** · 非中国籍 · 身心健康 · **无学历要求**"),
+        ("申请材料", "护照信息页扫描件（PDF；已在中国境内者另交签证页与入境章页）· 电子版正面免冠证件照（JPG，用作学生卡）· **未满 18 周岁**须提交在中国大陆居住的成年监护人签署的《监护人保证书》"),
+        ("流程", "在 **admissions.dhu.edu.cn** 在线申请 → **3~4 个工作日**内按邮件通知在线缴报名费（微信·支付宝·Visa/Master）→ 学校审核，**2~4 周**出结果 → 电子录取通知书 → 按时缴学费与保险 → 学期初到校注册后上课"),
+        ("签证", "学制 ≥180 天为 **JW202**，<180 天为 **DQ** · 在 studyinchina.edu.cn 的 Visa Application 下载 · 办理学习居留许可须先缴清该学期全部学费与保险费"),
+        ("退费", "**报名费不退** · 学费：开课前退学全退 · **开学第一周内退学退 50%** · 第二周起不退"),
+        ("住宿", "可申请校内宿舍，须按学校邮件指引**自行申请**，学校统筹房型与房间；**未获分配者自行安排校外住宿** · 留学生公寓信息见 iec.dhu.edu.cn"),
+        ("地址", "上海市延安西路 1882 号（延安路校区）· 国际教育中心 121 办公室"),
+    ],
+    "facts_en": [
+        ("Dates", "Spring **1 March to 18 June 2027**; autumn **6 September to 24 December 2027**"),
+        ("Deadlines", "Spring **31 December 2026**; autumn **30 June 2027**"),
+        ("Registration", "Spring **24 and 25 February 2027**; autumn 1 and 2 September 2027"),
+        ("Class time", "**9:00 to 12:15, Monday to Friday**, Beijing time, with reading and writing from 9:00 to 10:30 and listening and speaking from 10:45 to 12:15"),
+        ("Levels", "**Beginner, elementary, intermediate and advanced, up to nine levels**, set by an **online placement test** before term; **without the test there is no registration and no class**, and a level change can be requested in the first week"),
+        ("Tuition", "**10,800 RMB a semester**, falling to **10,200** in the second semester, **9,800** in the third and **9,400** from the fourth"),
+        ("Other costs", "Application fee **600, non-refundable**, insurance **400 a semester** paid on the designated insurer's site, and textbooks at cost"),
+        ("Discounts", "A student new to Donghua **recommended by a current or former student has the application fee waived** if the referee's full passport name is entered, and continuing students pay no application fee from the second semester"),
+        ("Eligibility", "**Aged 16 to 55**, a non-Chinese citizen in good physical and mental health, with **no education requirement**"),
+        ("Documents", "A passport scan in PDF, with the visa and entry stamp pages for anyone already in China, a bareheaded ID photo in JPG for the student card, and for applicants **under 18** a guardian statement signed by an adult resident in mainland China"),
+        ("Process", "Apply at admissions.dhu.edu.cn, pay the fee within **three or four working days** by WeChat, Alipay or Visa and Mastercard, wait **two to four weeks** for the review, receive the electronic admission letter, pay tuition and insurance, and register at the start of term"),
+        ("Visa", "**JW202** for programmes of 180 days or more and **DQ** below that, downloaded from studyinchina.edu.cn; a study residence permit needs the semester's tuition and insurance paid first"),
+        ("Refunds", "**The application fee is not refunded**; tuition is refunded in full before term, at **50% within the first week**, and not at all from the second week"),
+        ("Housing", "Campus rooms may be applied for **by the student following the university's email instructions**, with room type and allocation decided by the university; **anyone not allocated arranges off-campus housing**. Details sit on the International Education Center site"),
+        ("Address", "1882 West Yan'an Road, Shanghai, International Education Center room 121"),
+    ],
+    "secs_zh": [
+        {"id": "cost", "label": "COST", "h": "一学期到第四学期的学费", "body": [
+            ("table", {"head": ["学期", "学费", "报名费"], "rows": [
+                ["第一学期", "10,800 元", "600 元"],
+                ["第二学期", "10,200 元", "**免**"],
+                ["第三学期", "9,800 元", "**免**"],
+                ["第四学期起", "9,400 元", "**免**"],
+            ]}),
+            ("p", "读满两年，学费合计 **40,200 元**（10,800+10,200+9,800+9,400），比按第一学期价位乘四（43,200 元）省 3,000 元。打算长期在上海读语言的学生，把这所学校当第一站比换来换去划算。"),
+            ("note", "在线支付只走微信、支付宝或 Visa/Master 信用卡；报名费不退，开学第二周起学费也不退。"),
+        ]},
+        {"id": "care", "label": "WATCH", "h": "三个容易踩的点", "body": [
+            ("list", [
+                "**分班考试不考就上不了课**。考试链接在录取后邮件发送，很多学生错过邮件，开学才发现不能注册。",
+                "**校内宿舍要自己申请，且不保证**。学校按房型和申请情况统筹，没拿到的人要在上海自己找房。",
+                "**年龄 16~55 岁、无学历要求**，是这一批里门槛最低的之一；但未满 18 周岁要交在华成年监护人保证书。",
+            ]),
+            ("p", "还有一个可用的小福利：**在校生推荐可免 600 元报名费**，申请时把推荐人的护照全名填对即可。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "cost", "label": "COST", "h": "Tuition across four semesters", "body": [
+            ("table", {"head": ["Semester", "Tuition", "Application fee"], "rows": [
+                ["First", "10,800 RMB", "600 RMB"],
+                ["Second", "10,200 RMB", "**Waived**"],
+                ["Third", "9,800 RMB", "**Waived**"],
+                ["Fourth and later", "9,400 RMB", "**Waived**"],
+            ]}),
+            ("p", "Two full years come to **40,200 RMB** (10,800, 10,200, 9,800 and 9,400), 3,000 less than four semesters at the first-semester rate. For a student planning a long language stay in Shanghai, starting here beats hopping between schools."),
+            ("note", "Online payment runs through WeChat, Alipay or Visa and Mastercard only, and neither the application fee nor, from the second week, the tuition is refundable."),
+        ]},
+        {"id": "care", "label": "WATCH", "h": "Three traps", "body": [
+            ("list", [
+                "**No placement test, no class.** The link arrives by email after admission and many students miss it, discovering at term start that they cannot register.",
+                "**Campus housing must be applied for and is not guaranteed.** The university allocates by room type and demand, and those left out find their own flat in Shanghai.",
+                "**Ages 16 to 55 with no education requirement** make this one of the easiest doors on the list, though applicants under 18 need a guardian statement from an adult in China.",
+            ]),
+            ("p", "One small benefit worth using: **a recommendation from a current student waives the 600 RMB fee**, provided the referee's full passport name is entered accurately."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://iec.dhu.edu.cn/fulltimeprogram/list.htm", "label_zh": "东华大学国际教育中心 综合汉语项目（全日制）", "label_en": "Donghua International Education Center, full-time general Chinese"},
+        {"url": "https://english.dhu.edu.cn/2021/0702/c5365a380351/page.htm", "label_zh": "2027 General Chinese Program & Application Information", "label_en": "2027 General Chinese Program (English)"},
+        {"url": "https://cafe.daum.net/nihaoabroad/7jVm/147", "label_zh": "다음 카페 요강 글 (7jVm/147)", "label_en": "Cafe post (7jVm/147)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 남경항공항천대
+{
+    "slug": "nuaa-language-2027",
+    "cat": "course",
+    "order": 30,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/148",
+    "checked": "2026. 12. 17",
+    "title_zh": "南京航空航天大学 2027 春季汉语课程 — 一年 16,800 元，3 月 9 日开课，12 月 30 日截止",
+    "title_en": "Nanjing University of Aeronautics and Astronautics, spring 2027 Chinese course — 16,800 RMB a year, classes from 9 March, closing 30 December",
+    "crumb_zh": "南京航空航天大学 汉语课程（2027 春）",
+    "crumb_en": "NUAA (Chinese language, spring 2027)",
+    "eyebrow_zh": "无 HSK·CSCA·英语要求 / 16,800 元一年 / 3 月 9 日开课 / 12 月 30 日截止 / 35 岁以下",
+    "eyebrow_en": "NO HSK, CSCA OR ENGLISH TEST / 16,800 RMB A YEAR / CLASSES FROM 9 MARCH / CLOSES 30 DECEMBER / UNDER 35",
+    "h1_zh": "南京航空航天大学 2027 春季汉语课程",
+    "h1_en": "Nanjing University of Aeronautics and Astronautics: spring 2027 Chinese course",
+    "sub_zh": "南京江宁区将军大道 29 号 · 1952 年建校 · 航空航天工程世界第 3（上海排名）· 国际教育学院",
+    "sub_en": "29 Jiangjun Avenue, Jiangning, Nanjing · founded 1952 · aerospace engineering third in the world (ShanghaiRanking) · College of International Education",
+    "desc_zh": "南京航空航天大学 2027 年春季汉语课程：一年 16,800 元，申请费 400 元，2027 年 3 月 9 日开课，2026 年 12 月 30 日截止，可读一学期或一年。分初级·初级·中级·高级四个层级，零基础可申请，不要求 HSK、CSCA 或英语成绩。35 岁以下、高中毕业，校内宿舍 4,000 元/年起。",
+    "desc_en": "NUAA's spring 2027 Chinese course costs 16,800 RMB a year with a 400 RMB application fee, starts on 9 March 2027 and closes on 30 December 2026, running one semester or a full year. Four levels run from beginner to advanced, absolute beginners are welcome, and no HSK, CSCA or English score is needed. Applicants are under 35 with a high-school diploma, and campus rooms start at 4,000 RMB a year.",
+    "lead_zh": "最省事的一门：**不要求 HSK、CSCA、英语成绩**，零基础直接申请，高中毕业、**35 岁以下**即可。**3 月 9 日开课**，**2026 年 12 月 30 日截止**，学费 **16,800 元/年**、申请费 400 元。四个层级（初级·初级·中级·高级），初级从拼音声调、日常会话起步。**校内宿舍标准双人间 4,000 元/年**，是这一批里住宿最便宜的。读完春季课程可以接 **2027 年 9 月本科**。",
+    "lead_en": "The simplest door here: **no HSK, CSCA or English score**, absolute beginners welcome with a high-school diploma and **under 35**. Classes start **9 March**, applications close **30 December 2026**, tuition is **16,800 RMB a year** with a 400 fee, and four levels run from pinyin and daily conversation upward. A **standard campus double room is 4,000 RMB a year**, the cheapest housing on this list, and the spring course can feed into a **September 2027 bachelor's**.",
+    "tags_zh": ["截至 2026. 12. 30", "16,800 元一年 · 无语言门槛", "宿舍 4,000 元/年起"],
+    "tags_en": ["Closes 30 December 2026", "16,800 RMB a year, no language test", "Rooms from 4,000 a year"],
+    "facts_zh": [
+        ("开课与截止", "**2027 年 3 月 9 日开课** · 报名 **2026 年 12 月 30 日**截止（中国时间）· 也可 2027 年 9 月入学"),
+        ("学制", "**一学期或一年** · 春季结束后可衔接 **2027 年 9 月本科**"),
+        ("层级", "**初级（Level 1）· 初级（Level 2）· 中级（Level 3）· 高级（Level 4）** · 初级：拼音·声调·日常会话·听力·基础汉字·短文阅读·中国文化"),
+        ("学费", "**16,800 元/年** · 申请费 **400 元（不退）** · 一年合计 17,200 元"),
+        ("住宿", "校内宿舍（按年）：标准双人间 **4,000 元** · 标准单人间 **8,000 元** · 大间双人间 **7,000 元** · 大间单人间 **16,000 元**"),
+        ("资格", "非中国籍 · 有效护照 · 身体健康 · **35 岁以下**（超过者个案审核）· **高中毕业或同等学历**"),
+        ("语言", "**不要求 HSK、CSCA、英语考试成绩** · **零基础可申请**"),
+        ("申请材料", "**7 项**：护照 · 高中成绩单 · 高中毕业证 · 照片 · **外国人体格检查表** · **存款证明** · **无犯罪记录证明**"),
+        ("流程", "① 在线申请并缴 **400 元**申请费（材料可后补）→ ② 学院审核，**材料齐全后 7 天内**发**预录取通知** → ③ 缴学费 → ④ 学校发录取通知书与 **JW202** → ⑤ 到中国使领馆办签证 · **签证被拒可申请退学费**"),
+        ("地址", "南京市江宁区将军大道 29 号 国际教育学院"),
+    ],
+    "facts_en": [
+        ("Start and deadline", "Classes begin **9 March 2027**, applications close **30 December 2026** China time, with a September 2027 intake as well"),
+        ("Length", "**One semester or one year**, with the spring course able to lead into a **September 2027 bachelor's**"),
+        ("Levels", "**Beginner levels 1 and 2, intermediate level 3 and advanced level 4**, starting from pinyin, tones, daily conversation, listening, basic characters, short reading and Chinese culture"),
+        ("Tuition", "**16,800 RMB a year** with a **400 RMB non-refundable** application fee, 17,200 in total"),
+        ("Housing", "Campus rooms by the year: standard double **4,000**, standard single **8,000**, large double **7,000**, large single **16,000**"),
+        ("Eligibility", "A non-Chinese national with a valid passport in good health, **under 35** with older applicants reviewed case by case, holding a **high-school diploma or equivalent**"),
+        ("Language", "**No HSK, CSCA or English test**, and **complete beginners may apply**"),
+        ("Documents", "**Seven items**: passport, high-school transcripts, high-school certificate, photo, **physical examination form**, **proof of bank balance** and a **police clearance certificate**"),
+        ("Process", "Apply and pay the **400 RMB** fee with documents allowed to follow, pass the college review for a **pre-admission letter within seven days** of a complete file, pay tuition, receive the admission letter and **JW202**, then obtain the visa; **a refused visa allows a tuition refund**"),
+        ("Address", "College of International Education, 29 Jiangjun Avenue, Jiangning District, Nanjing"),
+    ],
+    "secs_zh": [
+        {"id": "compare", "label": "COMPARE", "h": "16,800 元一年贵不贵", "body": [
+            ("table", {"head": ["学校", "一学期", "一年", "住宿（年）"], "rows": [
+                ["天津外国语大学", "6,700 元", "13,400 元", "约 18,000 元（50 元/天）"],
+                ["华南师范大学", "8,900 元", "17,000 元", "**无校内住宿**"],
+                ["暨南大学 华文学院", "8,850 元", "—", "6,000 元（必须住校）"],
+                ["东华大学", "10,800 元", "—（续读 9,400）", "按房型"],
+                ["**南京航空航天大学**", "—", "**16,800 元**", "**4,000 元起**"],
+            ]}),
+            ("p", "按一年算，南京航空航天大学的学费排在中上，但**住宿只要 4,000 元**，一年总成本（学费+住宿）约 **20,800 元**，比天津外国语大学（约 31,400 元）低一截。预算紧的学生，这一项差别比学费本身更大。"),
+        ]},
+        {"id": "path", "label": "PATH", "h": "语言课接本科", "body": [
+            ("p", "春季读语言、9 月接本科是这所学校的常规路线：2027 年 3 月入境、学到 9 月，同期准备本科申请。**没有 HSK 也能先入学**，这一点对零基础学生最实用。"),
+            ("p", "流程上先交 400 元申请费就算进入审核，材料可以后补，**材料齐全后 7 天内出预录取**；缴费后学校发 JW202。**签证被拒可以申请退学费**，这是少见的保障条款。"),
+            ("note", "35 岁是硬线，超过要个案审核；高中成绩单与毕业证是必交项，缺一样都会拖住预录取。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "compare", "label": "COMPARE", "h": "Is 16,800 a year expensive?", "body": [
+            ("table", {"head": ["School", "A semester", "A year", "Housing a year"], "rows": [
+                ["TFSU", "6,700 RMB", "13,400", "About 18,000 (50 a day)"],
+                ["South China Normal", "8,900", "17,000", "**None on campus**"],
+                ["Jinan University", "8,850", "—", "6,000, compulsory"],
+                ["Donghua", "10,800", "— (9,400 renewal)", "By room type"],
+                ["**NUAA**", "—", "**16,800**", "**From 4,000**"],
+            ]}),
+            ("p", "Over a year NUAA's tuition sits mid-to-high, but **housing at 4,000** brings the yearly total to about **20,800 RMB**, well under TFSU's roughly 31,400. For a tight budget that gap matters more than the tuition line itself."),
+        ]},
+        {"id": "path", "label": "PATH", "h": "From language course to a degree", "body": [
+            ("p", "Studying Chinese in spring and starting a bachelor's in September is the standard route here: arrive in March, study to September and prepare the degree application alongside. **Entry is possible without HSK**, which is what makes it work for beginners."),
+            ("p", "Paying the 400 RMB fee starts the review with documents allowed to follow, and a **pre-admission letter comes within seven days** of a complete file; the JW202 follows tuition. **A refused visa allows a tuition refund**, a safeguard few schools offer."),
+            ("note", "35 is a hard line with older applicants reviewed individually, and the high-school transcript and certificate are compulsory; either missing holds up pre-admission."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://ciee.nuaa.edu.cn/programs/chinese-language-program", "label_zh": "NUAA Chinese Language Program（2027 春季）", "label_en": "NUAA Chinese Language Program (spring 2027)"},
+        {"url": "https://cafe.daum.net/nihaoabroad/7jVm/148", "label_zh": "다음 카페 요강 글 (7jVm/148)", "label_en": "Cafe post (7jVm/148)", "kind": "cafe"},
+    ],
+},
+
+]
