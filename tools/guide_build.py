@@ -569,7 +569,11 @@ def main():
             print("  missing", m)
         return
 
-    komap = ko_map()
+    try:
+        komap = ko_map()
+    except Exception as exc:  # 한국어 콘텐츠 오류로 중국어·영어 페이지 생성이 막히지 않게
+        print("ko_map skipped:", exc)
+        komap = {}
     print(f"Korean counterparts: {len(set(komap.values()))} pages")
 
     for p in pages:
