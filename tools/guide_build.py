@@ -156,7 +156,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{canonical}">
-<link rel="alternate" hreflang="ko" href="{alt_ko}">
+{alt_ko_line}
 <link rel="alternate" hreflang="zh-Hans" href="{alt_zh}">
 <link rel="alternate" hreflang="en" href="{alt_en}">
 <link rel="alternate" hreflang="x-default" href="{alt_zh}">
@@ -301,7 +301,35 @@ def guide_ldjson(p, lang, title, desc_text, cat):
     }
     return ld_block({"@context": "https://schema.org", "@graph": [article, crumbs]})
 
-def build_page(p, lang, all_pages):
+def ko_map():
+    """한국어판(/guide/*.html)이 있는 zh·en slug 를 찾아 사이트 한국어 URL 로 잇는다.
+
+    zh/en 페이지의 hreflang="ko" 는 예전에 다음 카페 글을 가리켰다(구글에 "한국어판은
+    다른 사이트에 있다"고 선언한 셈). 이제 한국어판이 홈페이지에 있으면 그 URL 을,
+    없으면 hreflang="ko" 줄 자체를 넣지 않는다.
+    """
+    here = os.path.dirname(os.path.abspath(__file__))
+    if here not in sys.path:
+        sys.path.insert(0, here)
+    mapping = {}  # zh/en slug → /guide/{ko_slug}.html
+    for f in sorted(os.listdir(here)):
+        if not (f.startswith("ko_content_") and f.endswith(".py")):
+            continue
+        m = importlib.import_module(f[:-3])
+        for p in getattr(m, "PAGES", []):
+            ko_url = f"{SITE}/guide/{p['slug']}.html"
+            # slug 이름이 같은 zh/en 페이지(예: early-study)도 같은 요강으로 본다
+            mapping.setdefault(p["slug"], ko_url)
+            for key in ("alt_zh", "alt_en"):
+                u = p.get(key)
+                if not u:
+                    continue
+                slug = u.rsplit("/", 1)[-1].replace(".html", "")
+                mapping.setdefault(slug, ko_url)
+    return mapping
+
+
+def build_page(p, lang, all_pages, komap=None):
     L = L10N[lang]
     other = "en" if lang == "zh" else "zh"
     slug = p["slug"]
@@ -352,12 +380,16 @@ def build_page(p, lang, all_pages):
     if more:
         more_html = f'<nav class="g-more"><h2>{L["more_head"]}</h2><ul>' + "".join(more) + "</ul></nav>"
 
+    ko_site = (komap or {}).get(slug)
+    alt_ko_line = f'<link rel="alternate" hreflang="ko" href="{ko_site}">' if ko_site else ""
+    ko_link = ko_site or p["ko_url"]
+
     head = HEAD.format(
         lang=L["lang"],
         title=esc(title),
         desc=esc(desc_text),
         canonical=f"{SITE}/{lang}/guide/{slug}.html",
-        alt_ko=p["ko_url"],
+        alt_ko_line=alt_ko_line,
         alt_zh=f"{SITE}/zh/guide/{slug}.html",
         alt_en=f"{SITE}/en/guide/{slug}.html",
         og="zh_CN" if lang == "zh" else "en_US",
@@ -371,7 +403,7 @@ def build_page(p, lang, all_pages):
         cat_anchor=cat_anchor,
         cat=esc(cat),
         crumb=esc(crumb),
-        ko_url=p["ko_url"],
+        ko_url=ko_link,
         zh_url=zh_url,
         en_url=en_url,
         zh_on=" is-active" if lang == "zh" else "",
@@ -465,7 +497,7 @@ def build_hub(pages, lang):
     head = HEAD.format(
         lang=L["lang"], title=title + L["suffix"], desc=lead,
         canonical=f"{SITE}/{lang}/guide/",
-        alt_ko=f"{SITE}/" if lang == "zh" else f"{SITE}/",
+        alt_ko_line=f'<link rel="alternate" hreflang="ko" href="{SITE}/guide/">',
         alt_zh=f"{SITE}/zh/guide/", alt_en=f"{SITE}/en/guide/", og="zh_CN" if lang == "zh" else "en_US",
         og_alt="en_US" if lang == "zh" else "zh_CN",
         og_image=OG_IMAGE,
@@ -474,7 +506,7 @@ def build_hub(pages, lang):
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
         home=L["home"], cat_anchor="deadlines",
         cat="2027" if lang == "zh" else "2027", crumb=title,
-        ko_url=f"{SITE}/", zh_url="index.html" if lang == "zh" else "../../zh/guide/",
+        ko_url=f"{SITE}/guide/", zh_url="index.html" if lang == "zh" else "../../zh/guide/",
         en_url="index.html" if lang == "en" else "../../en/guide/",
         zh_on=" is-active" if lang == "zh" else "", en_on=" is-active" if lang == "en" else "",
         zh_cur=' aria-current="true"' if lang == "zh" else "",
@@ -537,12 +569,15 @@ def main():
             print("  missing", m)
         return
 
+    komap = ko_map()
+    print(f"Korean counterparts: {len(set(komap.values()))} pages")
+
     for p in pages:
         for lang in ("zh", "en"):
             out = os.path.join(ROOT, lang, "guide", p["slug"] + ".html")
             os.makedirs(os.path.dirname(out), exist_ok=True)
             with open(out, "w", encoding="utf-8") as fh:
-                fh.write(build_page(p, lang, pages))
+                fh.write(build_page(p, lang, pages, komap))
     for lang in ("zh", "en"):
         build_hub(pages, lang)
     print(f"built {len(pages)} pages x 2 languages = {len(pages)*2} files + 2 hub pages")

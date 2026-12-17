@@ -1141,12 +1141,19 @@ html[lang="en"] .hero h1 { letter-spacing: -0.03em; }
 .g-facts dt { color: var(--muted); font-weight: 600; background: #FCFAF6; }
 .g-facts dd { color: #2A3444; }
 .g-facts dd b { color: var(--navy); }
+/* /guide/ 총정리 허브 — FAQ는 질문이 길어 한 줄로 쌓는다 */
+.g-faq dl { grid-template-columns: 1fr; }
+.g-faq dt { padding: 16px 24px 0; background: none; color: var(--navy); font-size: 15px; }
+.g-faq dd { padding: 6px 24px 16px; }
 
 .g-sec { margin-bottom: 40px; }
 .g-sec h2 { display: flex; align-items: baseline; gap: 10px; font-size: 22px; color: var(--navy);
   padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--navy); }
 .g-sec h2 em { font-style: normal; font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em; color: var(--gold-2); }
 .g-sec p { color: #3A4557; margin-bottom: 10px; }
+/* /guide/ 총정리 허브 — 대학별 표 위의 소제목 */
+.g-sub-h { margin: 26px 0 10px; font-size: 15px; color: var(--navy); letter-spacing: -0.01em; }
+.g-sub-h:first-of-type { margin-top: 4px; }
 .g-list li, ol.g-olist li { color: #3A4557; margin-bottom: 9px; }
 .g-list li { position: relative; padding-left: 16px; }
 .g-list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px;
