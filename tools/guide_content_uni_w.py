@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-12 13시 동기화분
 
 - 江苏大学 2027 春季 国际学生本科 (카페 Oul3/947)
-- 江南大学 2027 国际学生本科 (카페 Oul3/946)
+- 江南大学 2027 国际学生本科 (카페 Oul3/1000)
 
 카페 글의 수치를 학교 공식 원문과 대조했다.
 JSU: oec.ujs.edu.cn 2027 Admissions Brochure(영문 PDF) · 留学费用(중문) · 申请要求(CSCA 과목표 PDF)
@@ -343,8 +343,8 @@ PAGES = [
     "slug": "jiangnan-undergrad",
     "cat": "undergrad",
     "order": 31,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/946",
-    "checked": "2026. 12. 12",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1000",
+    "checked": "2026. 12. 17",
     "title_zh": "江南大学 2027 国际学生本科（38 个专业 · 学费 1.48 万 · 6 月 30 日截止 · 奖学金 4 月 30 日）",
     "title_en": "Jiangnan University 2027 bachelor's for international students (38 majors, ¥14,800 tuition, 30 June deadline, scholarship 30 April)",
     "crumb_zh": "江南大学 本科",
@@ -648,7 +648,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/946", "kind": "cafe",
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1000", "kind": "cafe",
          "label_zh": "韩语原版简章 — 江南大学 2027 本科", "label_en": "Korean original — Jiangnan University 2027 bachelor's"},
         {"url": "https://studyabroad.jiangnan.edu.cn/zs/bkxm.htm",
          "label_zh": "江南大学留学江南 — 本科项目招生（资格·材料·流程·费用·专业目录）", "label_en": "Jiangnan University Study in JNU — bachelor's admission (eligibility, documents, fees, catalogue)"},

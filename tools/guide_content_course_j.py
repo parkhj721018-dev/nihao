@@ -4,7 +4,7 @@
 - 中国海洋大学 2027 长期汉语进修（봄학기 2026-12-20 마감）
   근거: 中国海洋大学 국제교육학원 「长期汉语进修」 안내(sie.ouc.edu.cn / clajc.ouc.edu.cn/31547/list.htm),
         2027 长期汉语进修项目招生简章 및 费用说明(2027 모집 브로슈어),
-        다음 카페 공개 글 7jVm/126 (2026-12-11 15:42 발행)
+        다음 카페 공개 글 7jVm/150 (2026-12-11 15:42 발행)
 """
 
 PAGES = [
@@ -14,8 +14,8 @@ PAGES = [
     "slug": "ouc-language",
     "cat": "course",
     "order": 8,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/126",
-    "checked": "2026. 12. 11",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/7jVm/150",
+    "checked": "2026. 12. 17",
     "title_zh": "中国海洋大学 2027 长期汉语进修（春季 12 月 20 日截止 · 一学期 7,000 元）",
     "title_en": "Ocean University of China 2027 long-term Chinese course (spring intake closes 20 December · 7,000 RMB a semester)",
     "crumb_zh": "中国海洋大学 汉语进修",
@@ -135,7 +135,7 @@ PAGES = [
     "sources": [
         {"kind": "official", "url": "https://clajc.ouc.edu.cn/31547/list.htm", "label_zh": "中国海洋大学 国际教育（长期汉语进修课程构成）", "label_en": "OUC international education: long-term Chinese programme structure"},
         {"kind": "official", "url": "https://sie.ouc.edu.cn/", "label_zh": "中国海洋大学 国际教育学院（2027 招生简章·费用说明）", "label_en": "OUC Institute of International Education (2027 brochure and fees)"},
-        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/7jVm/126", "label_zh": "韩语原版：中国海洋大学 2027 春季长期汉语进修", "label_en": "Korean original: OUC 2027 spring Chinese language programme"},
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/7jVm/150", "label_zh": "韩语原版：中国海洋大学 2027 春季长期汉语进修", "label_en": "Korean original: OUC 2027 spring Chinese language programme"},
     ],
 },
 
