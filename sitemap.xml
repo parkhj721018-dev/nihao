@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nihaouhak.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ahu-csc-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/841"/>
@@ -42,8 +42,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ahu-csc-grad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/bfa-acting-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/988"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/bfa-acting-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/bfa-acting-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bfa-acting-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/bit.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/829"/>
@@ -73,7 +83,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/bnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/916"/>
@@ -83,7 +93,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/bnu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/825"/>
@@ -93,7 +103,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/buaa.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/827"/>
@@ -103,7 +113,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/bucm-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/921"/>
@@ -143,7 +153,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ccmu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/838"/>
@@ -153,7 +163,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cityudg-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/949"/>
@@ -163,7 +173,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cjlu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/943"/>
@@ -173,7 +183,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cmu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/935"/>
@@ -182,8 +192,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/cnu-spring-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/986"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cnu-spring-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cnu-spring-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cnu-spring-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/cpu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/978"/>
@@ -223,7 +243,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/962"/>
@@ -233,7 +253,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ctbu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/960"/>
@@ -263,7 +283,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cufe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/922"/>
@@ -273,7 +293,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cufe.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/831"/>
@@ -283,7 +303,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cug-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/972"/>
@@ -293,7 +313,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cugb-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/844"/>
@@ -303,7 +323,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cup-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/971"/>
@@ -313,7 +333,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/dhu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/955"/>
@@ -323,7 +343,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/dut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/948"/>
@@ -353,7 +373,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ecnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/966"/>
@@ -363,7 +383,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ecupl-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/953"/>
@@ -373,7 +393,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/fjmu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/V6Iw/8"/>
@@ -383,7 +403,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/fudan.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/816"/>
@@ -393,7 +413,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/fzu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/939"/>
@@ -403,7 +423,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/gzu-2027.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/941"/>
@@ -413,7 +433,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hainanu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/975"/>
@@ -423,7 +443,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hebut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/961"/>
@@ -443,7 +463,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hit-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/932"/>
@@ -453,7 +473,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hohai-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/945"/>
@@ -463,7 +483,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hqu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/952"/>
@@ -493,7 +513,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/issas-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/840"/>
@@ -503,7 +523,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jiangnan-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/946"/>
@@ -513,7 +533,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jnu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/914"/>
@@ -533,7 +553,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/muc.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/828"/>
@@ -543,7 +563,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nankai-phd.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/836"/>
@@ -553,7 +573,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nenu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/965"/>
@@ -563,7 +583,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/neu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/959"/>
@@ -573,7 +593,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njmu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/937"/>
@@ -583,7 +603,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/956"/>
@@ -603,7 +623,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nju-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/920"/>
@@ -613,7 +633,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njucm-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/958"/>
@@ -623,7 +643,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njust-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/963"/>
@@ -633,7 +653,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/npu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/970"/>
@@ -643,7 +663,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nwafu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/976"/>
@@ -663,7 +683,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-boya.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/917"/>
@@ -673,7 +693,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-future-leaders.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/925"/>
@@ -693,7 +713,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-med-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/982"/>
@@ -703,7 +723,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-prep.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/7tJc/158"/>
@@ -713,7 +733,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-programs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/839"/>
@@ -723,7 +743,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-routes.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/924"/>
@@ -733,7 +753,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku-tests-exempt.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/923"/>
@@ -743,7 +763,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/pku.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/814"/>
@@ -763,7 +783,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ruc-phd.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/847"/>
@@ -773,7 +793,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ruc.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/824"/>
@@ -803,7 +823,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/scnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/944"/>
@@ -823,7 +843,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/scu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/951"/>
@@ -833,7 +853,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/scu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/938"/>
@@ -843,7 +863,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/scut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/968"/>
@@ -863,7 +883,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sdu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/950"/>
@@ -873,7 +893,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sdu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/957"/>
@@ -882,8 +902,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sdu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/seu-undergrad-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/987"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/seu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/seu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/seu-undergrad-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/shmtu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/834"/>
@@ -893,7 +923,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shou-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/967"/>
@@ -933,7 +963,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/918"/>
@@ -953,7 +983,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sjtu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/835"/>
@@ -973,7 +1003,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sufe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/919"/>
@@ -983,7 +1013,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swjtu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/973"/>
@@ -993,7 +1023,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swpu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/977"/>
@@ -1023,7 +1053,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tjfsu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/842"/>
@@ -1033,7 +1063,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tju-grad-2027.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/848"/>
@@ -1043,7 +1073,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tju-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/936"/>
@@ -1053,7 +1083,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tongji-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/927"/>
@@ -1063,7 +1093,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tsinghua-cuhk-ddp.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/933"/>
@@ -1073,7 +1103,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tsinghua-leaders.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/954"/>
@@ -1083,7 +1113,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tsinghua.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/V6Iw/3"/>
@@ -1093,7 +1123,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/uibe-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/846"/>
@@ -1103,7 +1133,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/uibe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/942"/>
@@ -1113,7 +1143,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ujs-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/947"/>
@@ -1133,7 +1163,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ustb.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/830"/>
@@ -1143,7 +1173,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/whu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/837"/>
@@ -1153,7 +1183,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xjtlu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/974"/>
@@ -1162,8 +1192,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/xjtlu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/xjtu-med-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/989"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xjtu-med-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/xjtu-med-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/xjtu-med-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/xjtu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/928"/>
@@ -1173,7 +1213,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xmu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/843"/>
@@ -1193,7 +1233,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xmu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/940"/>
@@ -1203,7 +1243,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zjnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/964"/>
@@ -1213,7 +1253,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zju.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/845"/>
@@ -1357,7 +1397,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -1367,7 +1407,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -1377,7 +1417,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ahu-csc-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/841"/>
@@ -1386,8 +1426,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ahu-csc-grad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/bfa-acting-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/988"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/bfa-acting-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/bfa-acting-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bfa-acting-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/bit.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/829"/>
@@ -1417,7 +1467,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/bnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/916"/>
@@ -1427,7 +1477,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/bnu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/825"/>
@@ -1437,7 +1487,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/buaa.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/827"/>
@@ -1447,7 +1497,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/bucm-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/921"/>
@@ -1487,7 +1537,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ccmu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/838"/>
@@ -1497,7 +1547,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cityudg-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/949"/>
@@ -1507,7 +1557,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cjlu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/943"/>
@@ -1517,7 +1567,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cmu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/935"/>
@@ -1526,8 +1576,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/cnu-spring-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/986"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cnu-spring-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cnu-spring-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cnu-spring-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/cpu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/978"/>
@@ -1567,7 +1627,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/962"/>
@@ -1577,7 +1637,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ctbu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/960"/>
@@ -1607,7 +1667,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cufe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/922"/>
@@ -1617,7 +1677,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cufe.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/831"/>
@@ -1627,7 +1687,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cug-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/972"/>
@@ -1637,7 +1697,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cugb-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/844"/>
@@ -1647,7 +1707,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cup-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/971"/>
@@ -1657,7 +1717,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/dhu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/955"/>
@@ -1667,7 +1727,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/dut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/948"/>
@@ -1697,7 +1757,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ecnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/966"/>
@@ -1707,7 +1767,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ecupl-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/953"/>
@@ -1717,7 +1777,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/fjmu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/V6Iw/8"/>
@@ -1727,7 +1787,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/fudan.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/816"/>
@@ -1737,7 +1797,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/fzu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/939"/>
@@ -1747,7 +1807,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/gzu-2027.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/941"/>
@@ -1757,7 +1817,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hainanu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/975"/>
@@ -1767,7 +1827,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hebut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/961"/>
@@ -1787,7 +1847,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hit-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/932"/>
@@ -1797,7 +1857,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hohai-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/945"/>
@@ -1807,7 +1867,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hqu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/952"/>
@@ -1837,7 +1897,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/issas-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/840"/>
@@ -1847,7 +1907,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jiangnan-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/946"/>
@@ -1857,7 +1917,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jnu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/914"/>
@@ -1877,7 +1937,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/muc.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/828"/>
@@ -1887,7 +1947,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nankai-phd.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/836"/>
@@ -1897,7 +1957,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nenu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/965"/>
@@ -1907,7 +1967,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/neu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/959"/>
@@ -1917,7 +1977,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njmu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/937"/>
@@ -1927,7 +1987,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/956"/>
@@ -1947,7 +2007,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nju-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/920"/>
@@ -1957,7 +2017,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njucm-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/958"/>
@@ -1967,7 +2027,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njust-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/963"/>
@@ -1977,7 +2037,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/npu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/970"/>
@@ -1987,7 +2047,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nwafu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/976"/>
@@ -2007,7 +2067,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-boya.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/917"/>
@@ -2017,7 +2077,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-future-leaders.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/925"/>
@@ -2037,7 +2097,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-med-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/982"/>
@@ -2047,7 +2107,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-prep.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/7tJc/158"/>
@@ -2057,7 +2117,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-programs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/839"/>
@@ -2067,7 +2127,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-routes.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/924"/>
@@ -2077,7 +2137,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku-tests-exempt.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/923"/>
@@ -2087,7 +2147,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/pku.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/814"/>
@@ -2107,7 +2167,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ruc-phd.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/847"/>
@@ -2117,7 +2177,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ruc.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/824"/>
@@ -2147,7 +2207,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/scnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/944"/>
@@ -2167,7 +2227,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/scu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/951"/>
@@ -2177,7 +2237,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/scu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/938"/>
@@ -2187,7 +2247,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/scut-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/968"/>
@@ -2207,7 +2267,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sdu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/950"/>
@@ -2217,7 +2277,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sdu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/957"/>
@@ -2226,8 +2286,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sdu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/seu-undergrad-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/987"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/seu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/seu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/seu-undergrad-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/shmtu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/834"/>
@@ -2237,7 +2307,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shou-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/967"/>
@@ -2277,7 +2347,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/918"/>
@@ -2297,7 +2367,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sjtu.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/835"/>
@@ -2317,7 +2387,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sufe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/919"/>
@@ -2327,7 +2397,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swjtu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/973"/>
@@ -2337,7 +2407,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swpu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/977"/>
@@ -2367,7 +2437,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tjfsu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/842"/>
@@ -2377,7 +2447,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tju-grad-2027.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/848"/>
@@ -2387,7 +2457,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tju-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/936"/>
@@ -2397,7 +2467,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tongji-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/927"/>
@@ -2407,7 +2477,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tsinghua-cuhk-ddp.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/933"/>
@@ -2417,7 +2487,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tsinghua-leaders.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/954"/>
@@ -2427,7 +2497,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tsinghua.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/V6Iw/3"/>
@@ -2437,7 +2507,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/uibe-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/846"/>
@@ -2447,7 +2517,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/uibe-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/942"/>
@@ -2457,7 +2527,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ujs-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/947"/>
@@ -2477,7 +2547,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ustb.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/830"/>
@@ -2487,7 +2557,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/whu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/837"/>
@@ -2497,7 +2567,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xjtlu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/974"/>
@@ -2506,8 +2576,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/xjtlu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/xjtu-med-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/989"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xjtu-med-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/xjtu-med-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/xjtu-med-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/xjtu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/928"/>
@@ -2517,7 +2597,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xmu-grad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/843"/>
@@ -2537,7 +2617,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xmu-mbbs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/940"/>
@@ -2547,7 +2627,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zjnu-undergrad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul3/964"/>
@@ -2557,7 +2637,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zju.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://cafe.daum.net/nihaoabroad/Oul2/845"/>
