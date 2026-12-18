@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-15 17시 동기화분 (석·박사 2편)
 
 - 厦门大学 2027 硕士 — 카페 Oul2/843 (2026. 12. 15 15:59 공개)
-- 天津外国语大学 2027 硕士 — 카페 Oul2/842 (2026. 12. 15 13:05 공개)
+- 天津外国语大学 2027 硕士 — 카페 Oul2/842 (2026. 12. 15 13:05 공개) → 12-18 11:47 재발행 Oul2/859로 링크 교체(값 변화 없음)
 
 근거
 厦门大学 「厦门大学2027年国际学生（硕士）招生简章」 2026-10-10
@@ -385,8 +385,8 @@ PAGES = [
     "slug": "tjfsu-grad",
     "cat": "grad",
     "order": 45,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/842",
-    "checked": "2026. 12. 15",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/859",
+    "checked": "2026. 12. 18",
     "title_zh": "天津外国语大学 2027 硕士（28 个专业·中文 25·英文 3·朝鲜语笔译与口译 2 年·6 月 30 日截止）",
     "title_en": "Tianjin Foreign Studies University 2027 master's (28 programmes, 25 in Chinese and 3 in English, Korean translation and interpreting in two years, closes 30 June)",
     "crumb_zh": "天津外国语大学 硕士",
@@ -728,7 +728,7 @@ PAGES = [
         },
     ],
     "sources": [
-        {"kind": "cafe", "label_zh": "2027 天津外国语大学硕士简章（韩语版）", "label_en": "2027 TFSU master's guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/842"},
+        {"kind": "cafe", "label_zh": "2027 天津外国语大学硕士简章（韩语版）", "label_en": "2027 TFSU master's guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/859"},
         {"kind": "official", "label_zh": "2027年天津外国语大学国际学生硕士生招生简章", "label_en": "TFSU 2027 international master's admissions guide", "url": "https://isa.tjfsu.edu.cn/info/1040/1935.htm"},
         {"kind": "official", "label_zh": "2027—2028 学年中国政府奖学金「高水平研究生」项目招生简章（Type B）", "label_en": "CSC high-level graduate programme brochure, Type B, 2027-28", "url": "https://isa.tjfsu.edu.cn/info/1040/1931.htm"},
         {"kind": "official", "label_zh": "天津外国语大学留学生招生办公室", "label_en": "TFSU International Students Admissions Office", "url": "https://isa.tjfsu.edu.cn/"},

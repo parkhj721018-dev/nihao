@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-12 09시 동기화분 (1)
 
 - 对外经济贸易大学 2027 国际学生本科 (카페 Oul3/942)
-- 河海大学 2027-2028 本科（中文授课） (카페 Oul3/945)
+- 河海大学 2027-2028 本科（中文授课） (카페 Oul3/945) → 12-18 11:55 재발행 Oul3/1006으로 링크 교체(값 변화 없음)
 
 카페 글의 수치를 학교 공식 원문과 대조했다.
 UIBE: sie.uibe.edu.cn 중文本科·英文本科 페이지의 전공·학비·서류·일정,
@@ -349,8 +349,8 @@ PAGES = [
     "slug": "hohai-undergrad",
     "cat": "undergrad",
     "order": 28,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/945",
-    "checked": "2026. 12. 12",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1006",
+    "checked": "2026. 12. 18",
     "title_zh": "河海大学 2027-2028 本科（中文授课 24 个学院 53 个专业 · 学费 2 万元 · 6 月 10 日截止）",
     "title_en": "Hohai University 2027-28 undergraduate admissions (53 Chinese-taught majors in 24 colleges, ¥20,000 a year, closes 10 June)",
     "crumb_zh": "河海大学 本科",
@@ -608,7 +608,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/945", "kind": "cafe",
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1006", "kind": "cafe",
          "label_zh": "韩语原版简章 — 河海大学 2027-2028 本科", "label_en": "Korean original — Hohai 2027-28 bachelor's"},
         {"url": "https://ie.hhu.edu.cn/_t291/2026/1201/c14686a338433/page.htm",
          "label_zh": "河海大学国际教育学院 — 2027-2028 本科招生简章（PDF·2026-12-01）", "label_en": "Hohai International School — 2027-28 undergraduate guide (PDF, 1 December 2026)"},

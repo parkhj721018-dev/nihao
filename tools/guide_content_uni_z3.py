@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 2026-12-13 13시 동기화분 (본과 1편)
 
-- 华东政法大学 2027 本科（外国留学生） — 카페 Oul3/953 (2026. 12. 13 10:50 공개)
+- 华东政法大学 2027 本科（外国留学生） — 카페 Oul3/953 (2026. 12. 13 10:50 공개) → 12-18 11:39 재발행 Oul3/1004로 링크 교체(값 변화 없음 — 재발행 글도 본문 「15 个专业」 표기, 页面 sect에 이미 差异 설명)
 
 근거
   화동정법대학 「华东政法大学 2027年外国留学生本科生招生简章」
@@ -24,8 +24,8 @@ PAGES = [
     "slug": "ecupl-undergrad",
     "cat": "undergrad",
     "order": 37,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/953",
-    "checked": "2026. 12. 13",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1004",
+    "checked": "2026. 12. 18",
     "title_zh": "华东政法大学 2027 本科外国留学生（法学 A 级 · 17 个专业 · 4 月 30 日截止 · 学费 2.4 万元起）",
     "title_en": "East China University of Political Science and Law 2027 bachelor's for international students (17 majors, closes 30 April, tuition from 24,000 RMB)",
     "crumb_zh": "华东政法大学 本科",
@@ -271,7 +271,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/953",
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1004",
          "label_zh": "韩语原版简章 — 华东政法大学 2027 本科", "label_en": "Korean original — ECUPL 2027 bachelor's"},
         {"kind": "official", "url": "https://study.ecupl.edu.cn/2025/1202/c10735a223431/page.htm",
          "label_zh": "华东政法大学 2027 年外国留学生本科生招生简章（资格·时间·学费·材料·录取·奖学金）", "label_en": "ECUPL 2027 prospectus for international undergraduate students (eligibility, dates, fees, documents, admission, scholarships)"},

@@ -3,7 +3,7 @@
 
 - 山东大学 2027 本科 — 카페 Oul3/957 (2026. 12. 13 15:46 공개)
 - 南京师范大学 2027 本科 — 카페 Oul3/956 (15:44)
-- 东华大学 2027 本科 — 카페 Oul3/955 (13:23)
+- 东华大学 2027 本科 — 카페 Oul3/955 (13:23) → 12-18 11:51 재발행 Oul3/1005로 링크 교체(값 변화 없음; 재발행 글의 전공 합계 51은 페이지 PDF 집계 52와 차이)
 
 근거
 SDU: 山东大学2027年国际学生（本科）招生简章 https://istudy.sdu.edu.cn/info/1282/4053.htm (2026-11-16)
@@ -573,8 +573,8 @@ PAGES = [
     "slug": "dhu-undergrad",
     "cat": "undergrad",
     "order": 44,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/955",
-    "checked": "2026. 12. 13",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1005",
+    "checked": "2026. 12. 18",
     "title_zh": "东华大学 2027 本科（52 个专业 · 奖学金 4 月 15 日 · 自费 5 月 31 日 · 学费 2.2 万元起）",
     "title_en": "Donghua University 2027 bachelor's (52 majors, scholarships on 15 April, self-funded to 31 May, tuition from 22,000 RMB)",
     "crumb_zh": "东华大学 本科",
@@ -822,7 +822,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/955",
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1005",
          "label_zh": "韩语原版简章 — 东华大学 2027 本科", "label_en": "Korean original — Donghua University 2027 bachelor's"},
         {"kind": "official", "url": "https://english.dhu.edu.cn/_t1264/2025/1121/c5365a369002/page.psp",
          "label_zh": "2027 Application Guide for Bachelor's Degree Program（英文版）", "label_en": "2027 application guide for the bachelor's degree programme (English)"},

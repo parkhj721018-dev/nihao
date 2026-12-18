@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-14 17시 동기화분 (본과 2편)
 
 - 南京理工大学 2027 本科（中文 36·英文 4） — 카페 Oul3/963 (2026. 12. 14 13:42 공개)
-- 浙江师范大学 2027 本科（中文 30·英文 7） — 카페 Oul3/964 (2026. 12. 14 15:29 공개)
+- 浙江师范大学 2027 本科（中文 30·英文 7） — 카페 Oul3/964 (2026. 12. 14 15:29 공개) → 12-18 09:12 재발행 Oul3/1002로 링크 교체(값 변화 없음)
 
 근거
 南京理工大学国际教育学院 2027年南京理工大学来华留学本科生招生简章 (2026-11-10)
@@ -344,8 +344,8 @@ PAGES = [
     "slug": "zjnu-undergrad",
     "cat": "undergrad",
     "order": 47,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/964",
-    "checked": "2026. 12. 14",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1002",
+    "checked": "2026. 12. 18",
     "title_zh": "浙江师范大学 2027 本科（37 个专业·中文 30·英文 7·HSK 4 级 210·学费 1.8 万元）",
     "title_en": "Zhejiang Normal University 2027 bachelor's (37 majors, 30 Chinese-taught, HSK 4 at 210, tuition 18,000 RMB)",
     "crumb_zh": "浙江师范大学 本科",
@@ -667,7 +667,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/964",
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1002",
          "label_zh": "韩语原版简章 — 浙江师范大学 2027 本科", "label_en": "Korean original — ZJNU 2027 bachelor's"},
         {"kind": "official", "url": "https://iso.zjnu.edu.cn/2020/0102/c19271a517255/page.htm",
          "label_zh": "2027 年国际学生（本科）招生简章（资格·时间·材料 15 种·费用·奖学金 4 类）", "label_en": "ZJNU 2027 international undergraduate guide (eligibility, dates, fifteen documents, fees, four scholarships)"},
