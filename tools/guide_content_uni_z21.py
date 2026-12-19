@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-17 09시 동기화분 (4편)
 
 - 北京电影学院 2027 국제학생 학부 表演(表导) — 카페 Oul3/988 (2026. 12. 17 08:29 공개 발행)
-- 首都师范大学 2027 봄학기 학부·연수 — 카페 Oul3/986 (2026. 12. 17 00:00 공개 발행)
+- 首都师范大学 2027 봄학기 학부·연수 — 카페 Oul3/986 (12-17 공개 발행) → 재작성본 Oul3/1021 (12-19 20:39) 링크 교체
 - 东南大学 2027 국제학생 학부 — 카페 Oul3/987 (2026. 12. 17 00:02 공개 발행)
 - 西安交通大学 2027 의학 학부 영어 수업(MBBS·BDS) — 카페 Oul3/989 (2026. 12. 17 09:04 공개 발행)
 
@@ -187,8 +187,8 @@ PAGES = [
     "slug": "cnu-spring-2027",
     "cat": "undergrad",
     "order": 62,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/986",
-    "checked": "2026. 12. 17",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1021",
+    "checked": "2026. 12. 19",
     "title_zh": "首都师范大学 2027 春季学期 — 汉语言·汉语国际教育本科与汉语进修，2026 年 12 月 31 日截止",
     "title_en": "Capital Normal University spring 2027 — Chinese language and TCSOL bachelor's plus a Chinese course, closing 31 December 2026",
     "crumb_zh": "首都师范大学 春季本科·进修（2027 年）",
@@ -346,7 +346,7 @@ PAGES = [
     "sources": [
         {"label_zh": "首都师范大学国际文化学院 — 2027 年春季学期首都师范大学国际学生招生简章（2026-09-30）", "label_en": "Capital Normal University, College of International Education — spring 2027 prospectus for international students (30 September 2026)", "url": "https://cie.cnu.edu.cn/lhlx/tzgg1/980020098285407bbc8fd5797e1fa885.htm"},
         {"label_zh": "首都师范大学 — 2027-2028 学年中国政府奖学金高水平研究生项目申请指南（2026-10-28）", "label_en": "Capital Normal University — 2027-2028 Chinese Government Scholarship high-level postgraduate guide (28 October 2026)", "url": "https://studyinbeijing.cnu.edu.cn/Admissions/Program/035b1d51733b4a778e9d55df3b43ba01.htm"},
-        {"kind": "cafe", "label_zh": "韩语原版简章 — 首都师范大学 2027 春季本科·进修", "label_en": "Daum cafe — Capital Normal University spring 2027 (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/986"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 首都师范大学 2027 春季本科·进修", "label_en": "Daum cafe — Capital Normal University spring 2027 (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1021"},
     ],
 },
 

@@ -6,8 +6,8 @@
 - 福建医科大学 2027 国际学生本科 — 카페 Oul3/1013 (12-19 04:29 공개 발행)
 - 天津市 2027 外国留学生政府奖学金 — 카페 V6Iw/25 (12-19 04:30 공개 발행)
 - 上海财经大学 2027 国际学生硕士 — 카페 Oul2/867 (12-19 05:12 공개 발행)
-- 浙江工业大学 2027 国际学生本科 — 카페 Oul3/1014 (12-19 05:16 공개 발행) → 같은 내용 재발행 Oul3/1016 (12-19 08:32) 링크 교체
-- 华南师范大学 2027 国际学生本科 — 카페 Oul3/1015 (12-19 05:24 공개 발행)
+- 浙江工业大学 2027 国际学生本科 — 카페 Oul3/1014 (12-19 05:16 공개 발행) → 같은 내용 재발행 Oul3/1016 (12-19 08:32)·Oul3/1019 (12-19 17:58) 링크 교체
+- 华南师范大学 2027 国际学生本科 — 카페 Oul3/1015 (12-19 05:24 공개 발행) → 같은 내용 재발행 Oul3/1020 (12-19 19:30) 링크 교체
 
 근거(직접 확인)
 上海交通大学医学院: https://www.shsmu.edu.cn/iso/info/1031/1676.htm (「2027年上海交通大学医学院国际研究生中文授课项目招生简章」, 2026-12-18)
@@ -709,7 +709,7 @@ PAGES = [
     "slug": "zjut-undergrad-2027",
     "cat": "undergrad",
     "order": 82,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1016",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1019",
     "checked": "2026. 12. 19",
     "title_zh": "浙江工业大学 2027 国际学生本科 — 6 月 15 日截止，学费 16,200 元/年",
     "title_en": "Zhejiang University of Technology 2027 international bachelor's — closes 15 June, tuition 16,200 RMB a year",
@@ -863,7 +863,7 @@ PAGES = [
     ],
     "sources": [
         {"url": "https://gjxy.zjut.edu.cn/ueditor/upload/file/20261130/1796023546700740.pdf", "label_zh": "浙江工业大学国际学院 — 2027 年国际学生（本科生）招生简章 PDF（2026-11-30）", "label_en": "Zhejiang University of Technology International College — 2027 international bachelor's guide PDF (30 November 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1016", "label_zh": "다음 카페 요강 글 (Oul3/1016)", "label_en": "Cafe post (Oul3/1016)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1019", "label_zh": "다음 카페 요강 글 (Oul3/1019)", "label_en": "Cafe post (Oul3/1019)", "kind": "cafe"},
     ],
 },
 
@@ -872,7 +872,7 @@ PAGES = [
     "slug": "scnu-undergrad-2027",
     "cat": "undergrad",
     "order": 81,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1015",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1020",
     "checked": "2026. 12. 19",
     "title_zh": "华南师范大学 2027 国际学生本科 — 1+3 模式，6 月 10 日截止，HSK 4 级 180",
     "title_en": "South China Normal University 2027 international bachelor's — 1+3 model, closes 10 June, HSK 4 at 180",
@@ -1006,7 +1006,7 @@ PAGES = [
     ],
     "sources": [
         {"url": "https://io.scnu.edu.cn/a/20261216/2184.html", "label_zh": "华南师范大学 — 华南师范大学国际学生（本科生）招生简章（2026-12-16）", "label_en": "South China Normal University — 2027 international bachelor's admissions guide (16 December 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1015", "label_zh": "다음 카페 요강 글 (Oul3/1015)", "label_en": "Cafe post (Oul3/1015)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1020", "label_zh": "다음 카페 요강 글 (Oul3/1020)", "label_en": "Cafe post (Oul3/1020)", "kind": "cafe"},
     ],
 },
 
