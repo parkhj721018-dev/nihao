@@ -460,7 +460,7 @@ PAGES = [
                 ["宿舍押金", "1,000 元/人", "现金"],
                 ["入学体检", "150 元/人", "具体按体检明细确认"],
             ]}),
-            ("p", "按一学期算：学费 8,000 元＋保险 500 元＋书本 200 元＋宿舍（10 个月按最低 860 元）约 8,600 元，**合计约 17,300 元**，另加报名费 600 元和押金 1,000 元。押金不住宿时按学校规定退。"),
+            ("p", "一学期的固定费用是学费 8,000 元＋保险 500 元＋书本 200~500 元，**合计 8,700~9,000 元**；光华校区宿舍 860~1,300 元/月另算（3~7 月约 5 个月，按最低 860 元算约 4,300 元）。第一次申请另交报名费 600 元和宿舍押金 1,000 元（现金）。"),
             ("note", "申请费、学费、保险费可以在线支付或银行转账；书本费走微信支付。汇款凭证备注护照姓名，发到学校邮箱。"),
         ]},
         {"id": "apply", "label": "APPLICATION", "h": "网申 swufe.17gz.org，6 项材料", "body": [
@@ -507,7 +507,7 @@ PAGES = [
                 ["Dormitory deposit", "1,000 RMB a person", "cash"],
                 ["Arrival medical check", "150 RMB a person", "by the check items"],
             ]}),
-            ("p", "One semester at the lowest dormitory rate comes to about 8,000 tuition plus 500 insurance, 200 textbooks and 8,600 for ten months of dormitory — **roughly 17,300 RMB**, plus the 600 RMB fee and the 1,000 RMB deposit. The deposit is refunded under school rules if the student does not stay."),
+            ("p", "Fixed costs for a semester are tuition 8,000 plus insurance 500 and textbooks 200 to 500 — **8,700 to 9,000 RMB in total**; the Guanghua campus dormitory is 860 to 1,300 RMB a month extra (about 4,300 to 6,500 RMB for the roughly five months from March to July). The 600 RMB application fee and a 1,000 RMB cash dormitory deposit come on top at first application."),
             ("note", "The application fee, tuition and insurance can be paid online or by bank transfer; textbooks by WeChat Pay. Put the passport name on the payment proof and send it to the school email address."),
         ]},
         {"id": "apply", "label": "APPLICATION", "h": "Apply at swufe.17gz.org with six items", "body": [
