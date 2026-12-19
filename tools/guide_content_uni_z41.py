@@ -1,0 +1,432 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-19 23시 30분 동기화분 (학부 2편)
+
+- 南京农业大学 2027 国际学生本科 — 카페 Oul3/1023 (12-19 22:43 공개 발행)
+- 南京林业大学 2027 来华留学本科生（汉语国际教育）— 카페 Oul3/1022 (12-19 22:12 공개 발행)
+
+근거(직접 확인)
+南京农业大学:
+  https://coie.njau.edu.cn/info/1178/7260.htm (「2027年国际本科生招生简章」, 2026-10-20, PDF 8 页)
+  https://coie.njau.edu.cn/lhlx/zsxx/fybz.htm (「费用标准」)
+南京林业大学:
+  https://iec.njfu.edu.cn/lxnl/zszl/20261210/i369006.html (「2027年南京林业大学来华留学本科生（汉语国际教育专业）招生简章」, 2026-12-10)
+
+원문에 있는 값만 실었고, 원문의 유학원 배제 문구와 학교 직통 연락처는 넣지 않았다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────────────────────── 南京农业大学 2027 학부
+{
+    "slug": "njau-undergrad-2027",
+    "cat": "undergrad",
+    "order": 86,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1023",
+    "checked": "2026. 12. 19",
+    "title_zh": "南京农业大学 2027 国际学生本科 — 19 个学院 71 个专业，5 月 31 日截止，HSK 5 级",
+    "title_en": "Nanjing Agricultural University 2027 international bachelor's — 71 majors in 19 colleges, closes 31 May, HSK 5",
+    "crumb_zh": "南京农业大学 本科（2027）",
+    "crumb_en": "Nanjing Agricultural University (bachelor's, 2027)",
+    "eyebrow_zh": "南京 · 1902 年三江师范学堂农学博物科起源 · 教育部直属 · 211·985 优势学科创新平台·双一流 / 本科 4 年 · 全部中文授课 / 申请 2026-10-20 起 ~ 2027-05-31（CSCA 最晚 2027-06）/ 19 个学院 · 71 个专业 / HSK 5 级 · CSCA 全员 / 报名费 500 元或 80 美元（不退）· 学费 20,000 / 22,000 / 33,000 元/年 · 宿舍 1,000~1,200 元/月 · 保险按学校指引",
+    "eyebrow_en": "NANJING · TRACED TO THE AGRICULTURAL AND NATURAL HISTORY DEPARTMENT OF SANJIANG NORMAL COLLEGE, 1902 · DIRECTLY UNDER THE MOE · 211 · 985 ADVANTAGED DISCIPLINE INNOVATION PLATFORM · DOUBLE FIRST-CLASS / BACHELOR'S 4 YEARS · ALL CHINESE-TAUGHT / APPLY FROM 20 OCTOBER 2026 TO 31 MAY 2027 (CSCA BY JUNE 2027) / 19 COLLEGES · 71 MAJORS / HSK 5 · CSCA FOR ALL / FEE 500 RMB OR 80 USD (NON-REFUNDABLE) · TUITION 20,000 / 22,000 / 33,000 RMB A YEAR · DORM 1,000-1,200 RMB A MONTH · INSURANCE PER UNIVERSITY NOTICE",
+    "h1_zh": "南京农业大学 2027 年国际学生本科",
+    "h1_en": "Nanjing Agricultural University: 2027 international bachelor's admissions",
+    "sub_zh": "南京 · 教育部直属 · 211·双一流 · 19 个学院 71 个专业全部中文授课 · 5 月 31 日截止 · HSK 5 级 · CSCA 全员 · 学费 20,000 / 22,000 / 33,000 元/年",
+    "sub_en": "Nanjing · directly under the MOE · 211 and Double First-Class · 71 Chinese-taught majors in 19 colleges · closes 31 May · HSK 5 · CSCA for all · tuition 20,000, 22,000 or 33,000 RMB a year",
+    "desc_zh": "南京农业大学 2027 年 9 月入学国际学生本科：19 个学院 71 个专业，全部中文授课。申请从 2026 年 10 月 20 日起至 2027 年 5 月 31 日，在南京农业大学国际学生在线申请系统提交，CSCA 成绩最晚 2027 年 6 月补交。年龄不超过 25 周岁、高中毕业以上、HSK 5 级，2026/2027 学年起全体申请人须提交 CSCA。报名费 500 元或 80 美元，不退；学费文科类 20,000 元、理工农类 22,000 元、医学艺术体育类 33,000 元一年；宿舍双人间 1,000~1,200 元/月。",
+    "desc_en": "Nanjing Agricultural University admits international bachelor's students for September 2027 in 71 majors across 19 colleges, all taught in Chinese. Applications run from 20 October 2026 to 31 May 2027 through NJAU's online system for international students, with CSCA results accepted until June 2027. Applicants must be 25 or under with a high school diploma and HSK 5; from 2026/27 every applicant must sit the CSCA. The fee is 500 RMB or 80 USD, non-refundable; tuition is 20,000 RMB (humanities), 22,000 (science, engineering, agriculture) or 33,000 (medicine, arts, sport) a year; a double room costs 1,000-1,200 RMB a month.",
+    "lead_zh": "**2026 年 10 月 20 日起 ~ 2027 年 5 月 31 日**：在南京农业大学国际学生在线申请系统提交。**19 个学院 71 个专业，全部中文授课**，门槛是 **HSK 5 级**；**2026/2027 学年起全体本科申请人须提交 CSCA**（成绩最晚 2027 年 6 月）。报名费 **500 元或 80 美元**不退，学费 **20,000 / 22,000 / 33,000 元一年**，双人间宿舍 **1,000~1,200 元/月**，保险按学校指引。",
+    "lead_en": "**From 20 October 2026 to 31 May 2027**: submit through NJAU's online application system for international students. **71 majors in 19 colleges, all taught in Chinese**, with **HSK 5** as the bar and **the CSCA required from every bachelor's applicant from 2026/27** (results by June 2027). The fee is **500 RMB or 80 USD**, non-refundable; tuition is **20,000, 22,000 or 33,000 RMB a year**, a double room **1,000-1,200 RMB a month**, and insurance per university notice.",
+    "tags_zh": ["5 月 31 日截止 · 19 个学院 71 个专业 · 全部中文授课", "HSK 5 级 · CSCA 全员 · 报名费 500 元", "学费 20,000 / 22,000 / 33,000 元/年 · 双人间 1,000~1,200 元/月"],
+    "tags_en": ["Closes 31 May · 71 majors in 19 colleges · all Chinese-taught", "HSK 5 · CSCA for all · fee 500 RMB", "Tuition 20,000 / 22,000 / 33,000 RMB a year · double room 1,000-1,200 RMB a month"],
+    "facts_zh": [
+        ("学校", "**南京农业大学（NJAU）** · 南京 · 前身为 **1902 年三江师范学堂农学博物科** 与 1914 年金陵大学农科；1952 年由金陵大学农学院和南京大学农学院等合并成立南京农学院，1984 年改为现名 · **教育部直属** · **211 工程** · **985 优势学科创新平台** · **双一流** 建设高校 · 以农业和生命科学为特色，农、理、经、管、工、文、法协调发展"),
+        ("校区", "**卫岗校区** · **滨江校区** · **浦口校区**（三校区办学）"),
+        ("招生", "**2027 年 9 月入学** · 本科 **4 年** · **全部中文授课** · **19 个学院 71 个专业**"),
+        ("申请资格", "高中毕业或同等学力、成绩良好 · 身体健康 · **年龄不超过 25 周岁** · 非中国籍、持有效普通护照 · 曾是中国公民后移民外国者：须持有效外国护照或国籍证明 **4 年（含）以上**，且最近 4 年内有在外国实际居住 **2 年以上**的记录"),
+        ("语言", "**HSK 5 级及以上**（证书须在有效期内）· 高中阶段以中文授课者可按规定提交授课证明"),
+        ("CSCA", "**2026/2027 学年起全体本科申请人须提交 CSCA（来华留学本科入学学业水平测试）成绩** · 成绩作为录取参考 · 考试科目按所报专业在申请系统公告中查看 · 最晚 **2027 年 6 月** 补交（申请时可先交考试报名确认）"),
+        ("申请时间", "**2026-10-20 起 ~ 2027-05-31** 材料提交截止 · CSCA 成绩最晚 **2027-06** · 全部在线申请"),
+        ("申请材料（12 项）", "① 本人签字的奖学金申请表 ② 南京农业大学学习申请表 ③ 签证申请表 ④ CSCA 成绩 ⑤ 最高学历证明公证件 ⑥ 最高学历成绩单公证件 ⑦ 学习/研究计划（**800 字以上**） ⑧ **推荐信 2 封**（校长、班主任等） ⑨ 外国人体格检查表（**6 个月有效**） ⑩ 语言能力证明 ⑪ **无犯罪记录证明** ⑫ 护照复印件及居留许可材料 · 奖学金申请者交 ①~⑫，自费申请者交 ②~⑫ · ①②③⑨⑩ 表样在申请系统下载"),
+        ("费用", "**报名费 500 元或 80 美元（不退）** · **学费（本科中文授课）：文科类 20,000 元/年 · 理工农类 22,000 元/年 · 医学艺术体育类 33,000 元/年** · **宿舍：滨江校区 2 人间 1,200 元/月 · 卫岗校区 2 人间 1,000 元/月**（一个月以内短期：滨江 60 元/天、卫岗 50 元/天）· 教材按实价 · 保险按学校指引"),
+        ("奖学金", "国际学生奖学金（须另签并提交奖学金申请表）· 种类和条件以学校国际教育学院当年公告为准"),
+        ("申请流程", "选专业 → 参加 CSCA → 准备 12 项材料 → 在线申请系统注册提交 → 缴报名费 500 元或 80 美元并在备注写姓名与护照号，当日或次日将汇款凭证发至学校招生邮箱 → 等待审核"),
+    ],
+    "facts_en": [
+        ("University", "**Nanjing Agricultural University (NJAU)** · Nanjing · traces to the **agricultural and natural history department of Sanjiang Normal College, 1902**, and the agricultural college of the University of Nanking (1914); Nanjing Agricultural College was formed in 1952 and took its present name in 1984 · **directly under the Ministry of Education** · **211** · **985 advantaged discipline innovation platform** · **Double First-Class** university · strong in agriculture and life sciences across agriculture, science, economics, management, engineering, humanities and law"),
+        ("Campuses", "**Weigang** · **Binjiang** · **Pukou** (three campuses)"),
+        ("Admission", "**September 2027 entry** · bachelor's **4 years** · **all Chinese-taught** · **71 majors in 19 colleges**"),
+        ("Eligibility", "High school diploma or equivalent with good grades · sound health · **25 or under** · non-Chinese with a valid ordinary passport · former Chinese citizens who later took foreign nationality need a valid foreign passport or nationality certificate for **4+ years** and **2+ years** of actual residence abroad in the last four years"),
+        ("Language", "**HSK 5 or above** (certificate within validity) · Chinese-medium high school study may be accepted with a teaching-language certificate"),
+        ("CSCA", "**From 2026/27 every bachelor's applicant must submit CSCA results** · used as a reference for admission · subjects depend on the major and are shown in the application system · latest **June 2027** (an exam booking confirmation may be submitted first)"),
+        ("Application period", "Documents from **20 October 2026 to 31 May 2027** · CSCA results by **June 2027** · online only"),
+        ("Documents (12)", "1) signed scholarship application form 2) NJAU study application form 3) visa application form 4) CSCA result 5) notarised highest diploma 6) notarised transcript 7) study/research plan (**800+ characters**) 8) **two recommendation letters** (principal, head teacher etc.) 9) Foreigner Physical Examination Form (**valid six months**) 10) language proof 11) **non-criminal record** 12) passport copy and residence permit papers · scholarship applicants submit 1-12, self-funded applicants 2-12 · forms 1, 2, 3, 9 and 10 are downloaded from the application system"),
+        ("Costs", "**Fee 500 RMB or 80 USD (non-refundable)** · **tuition (Chinese-taught bachelor's): humanities 20,000 RMB a year · science, engineering and agriculture 22,000 · medicine, arts and sport 33,000** · **dormitory: Binjiang double room 1,200 RMB a month · Weigang double room 1,000 RMB a month** (short stays under a month: 60 RMB a day Binjiang, 50 RMB Weigang) · textbooks at cost · insurance per university notice"),
+        ("Scholarships", "International student scholarships (a separate signed scholarship application form is required) · types and conditions per the International Education College's annual notice"),
+        ("Process", "Choose a major → sit the CSCA → prepare the 12 documents → register and submit online → pay 500 RMB or 80 USD with name and passport number in the remark, and email the remittance receipt to the admissions mailbox the same or next day → review"),
+    ],
+    "secs_zh": [
+        {"id": "programmes", "label": "PROGRAMMES", "h": "19 个学院 71 个专业，全部中文授课", "body": [
+            ("p", "2027 年 9 月入学的国际学生本科在 **19 个学院** 招收 **71 个专业**，**全部中文授课**。农学、种子科学与工程、生物育种科学、草业科学、草坪科学与工程、动物科学、智慧农业、电子信息科学与技术、自动化、人工智能、计算机科学与技术、数据科学与大数据技术、农林经济管理、国际经济与贸易、市场营销、电子商务、工商管理、数字经济、农业机械化及其自动化、农业电气化、工业设计、车辆工程、农业智能装备工程、新能源科学与工程、机械工程、金融学、会计学、投资学、金融科技等专业都在招生目录中。"),
+            ("p", "水产养殖学、食品科学与工程、食品质量与安全、生物工程、食品营养与健康、英语、日语、园艺、园林、中药学、设施农业科学与工程、风景园林、茶学、旅游管理、社会学、农村区域发展、法学、表演、文化遗产、工程管理、工业工程、物流工程，以及信息管理与信息系统、信息资源管理、生物技术、生物科学、植物保护、土地资源管理、人文地理与城乡规划、行政管理、人力资源管理、劳动与社会保障、生态学、农业资源与环境、环境工程、环境科学、信息与计算科学、统计学、应用化学、动物医学、动物药学、兽医公共卫生等，共 71 个专业。"),
+            ("table", {"head": ["项目", "内容"], "rows": [
+                ["层 次", "**本科（学士）**"],
+                ["学 制", "**4 年**"],
+                ["授课语言", "**全部中文授课**"],
+                ["招生规模", "**19 个学院 · 71 个专业**"],
+                ["入学时间", "**2027 年 9 月**"],
+            ]}),
+            ("note", "具体专业目录及 CSCA 科目以申请系统公告和学校发布的招生专业信息为准。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "年龄 25 周岁以下 · 高中毕业 · HSK 5 级", "body": [
+            ("list", [
+                "**学历**：高中毕业或同等学力，成绩良好",
+                "**年龄**：**不超过 25 周岁**",
+                "**健康**：身体健康，符合来华留学体检要求",
+                "**国籍**：非中国籍，持有效普通护照 · 曾是中国公民、后移民外国者，须持有效外国护照或国籍证明 **4 年（含）以上**，且最近 4 年内有在外国实际居住 **2 年以上**的记录（一年居住满 9 个月按一年计）",
+                "**语言**：**HSK 5 级及以上**（证书在有效期内）",
+                "**CSCA**：**2026/2027 学年起全体本科申请人须提交 CSCA 成绩**，科目按专业查看系统公告",
+            ]),
+            ("note", "原件的语言不是中文或英文时，须提交经公证的翻译件；体格检查使用《外国人体格检查表》表样，有效期 6 个月。"),
+        ]},
+        {"id": "deadlines", "label": "DEADLINES", "h": "5 月 31 日材料截止，CSCA 最晚 6 月", "body": [
+            ("table", {"head": ["环节", "时间", "备注"], "rows": [
+                ["**在线申请**", "**2026-10-20 起 ~ 2027-05-31**", "南京农业大学国际学生在线申请系统"],
+                ["**CSCA 成绩**", "最晚 **2027 年 6 月**", "申请时可先交考试报名确认，出分后补交"],
+                ["**报名费**", "提交申请时", "**500 元或 80 美元**（不退）· 汇款备注姓名与护照号 · 当日或次日把汇款凭证发至招生邮箱"],
+                ["**入学**", "**2027 年 9 月**", "以录取通知书为准"],
+            ]}),
+            ("p", "申请全部在网上完成。在南京农业大学国际学生在线申请系统中选择专业、填写信息并上传 12 项材料，缴纳报名费后等待审核。"),
+            ("note", "申请材料不完整或不符合要求时，学校会通知补交；务必留意申请系统状态和邮箱。"),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "12 项材料：学习计划 800 字、推荐信 2 封", "body": [
+            ("ol", [
+                "本人签字的**奖学金申请表**",
+                "**南京农业大学学习申请表**",
+                "**签证申请表**",
+                "**CSCA 成绩**",
+                "**最高学历证明公证件**（应届生可交预毕业证明）",
+                "**最高学历成绩单公证件**",
+                "**学习/研究计划**（**800 字以上**）",
+                "**推荐信 2 封**（校长、班主任等）",
+                "**外国人体格检查表**（**6 个月有效**）",
+                "**语言能力证明**（HSK 5 级及以上）",
+                "**无犯罪记录证明**",
+                "**护照复印件**及居留许可材料",
+            ]),
+            ("p", "奖学金申请者提交 ①~⑫ 全部材料，自费申请者提交 ②~⑫。① ② ③ ⑨ ⑩ 的表格可在申请系统下载。"),
+            ("note", "非中文或英文的材料须附公证翻译件；体检表用《外国人体格检查表》表样，6 个月内有效。"),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "学费 2 万~3 万 3 千元/年 · 双人间 1,000~1,200 元/月", "body": [
+            ("table", {"head": ["项目", "金额"], "rows": [
+                ["**学费（中文授课）**", "文科类 **20,000 元/年** · 理工农类 **22,000 元/年** · 医学艺术体育类 **33,000 元/年**"],
+                ["**报名费**", "**500 元或 80 美元**（不退）"],
+                ["**宿舍（滨江）**", "2 人间 **1,200 元/月** · 一个月以内短期 60 元/天"],
+                ["**宿舍（卫岗）**", "2 人间 **1,000 元/月** · 一个月以内短期 50 元/天"],
+                ["教材", "按实际价格"],
+            ]}),
+            ("p", "两处宿舍均为带卫生间、洗漱间和热水器的双人间。保险按学校指引的留学生保险平台办理。"),
+            ("note", "以上为学校公开的费用标准；如学校调整，以申请系统显示和录取通知为准。"),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "奖学金须另外签署奖学金申请表", "body": [
+            ("p", "南京农业大学为国际学生设有奖学金。2027 年国际本科简章写明，申请奖学金者须另签**奖学金申请表**并随 12 项材料一并提交。"),
+            ("p", "奖学金种类、金额条件和申请时间由学校国际教育学院每年公告，建议在申请本科的同时单独核对奖学金日程。"),
+            ("note", "申请奖学金与自费申请使用同一套申请材料和在线系统，区别在于是否提交第 1 项奖学金申请表。"),
+        ]},
+        {"id": "campus", "label": "CAMPUS", "h": "1902 年三江师范学堂起源 · 教育部直属 · 双一流", "body": [
+            ("p", "南京农业大学的前身是 **1902 年三江师范学堂农学博物科** 和 1914 年金陵大学农科。1952 年，金陵大学农学院与南京大学农学院等合并成立南京农学院，1984 年更名为南京农业大学。"),
+            ("p", "学校是**教育部直属**高校，**211 工程**、**985 优势学科创新平台**、**双一流**建设高校，以农业和生命科学为特色，农、理、经、管、工、文、法协调发展。"),
+            ("p", "学校在南京设 **卫岗、滨江、浦口** 三个校区，国际学生本科阶段在卫岗和滨江校区住宿。"),
+            ("note", "申请与录取进度在南京农业大学国际学生在线申请系统查询。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "programmes", "label": "PROGRAMMES", "h": "71 majors in 19 colleges, all Chinese-taught", "body": [
+            ("p", "The September 2027 international bachelor's intake covers **71 majors in 19 colleges**, **all taught in Chinese**. Agronomy, seed science and engineering, biological breeding science, grassland science, turfgrass science and engineering, animal science, smart agriculture, electronic information science and technology, automation, artificial intelligence, computer science and technology, data science and big data technology, agricultural and forestry economics and management, international economics and trade, marketing, e-commerce, business administration, digital economics, agricultural mechanisation and automation, agricultural electrification, industrial design, vehicle engineering, agricultural intelligent equipment engineering, new energy science and engineering, mechanical engineering, finance, accounting, investment and fintech are among them."),
+            ("p", "Also offered: aquaculture, food science and engineering, food quality and safety, bioengineering, food nutrition and health, English, Japanese, horticulture, landscape architecture, Chinese materia medica, protected agriculture science and engineering, landscape gardening, tea science, tourism management, sociology, rural regional development, law, performance, cultural heritage, engineering management, industrial engineering, logistics engineering, information management and information systems, information resource management, biotechnology, biological science, plant protection, land resource management, human geography and urban-rural planning, public administration, human resource management, labour and social security, ecology, agricultural resources and environment, environmental engineering, environmental science, information and computing science, statistics, applied chemistry, veterinary medicine, veterinary pharmacy and veterinary public health."),
+            ("table", {"head": ["Item", "Detail"], "rows": [
+                ["Level", "**Bachelor's degree**"],
+                ["Duration", "**4 years**"],
+                ["Language", "**All Chinese-taught**"],
+                ["Scale", "**19 colleges · 71 majors**"],
+                ["Entry", "**September 2027**"],
+            ]}),
+            ("note", "The exact major list and CSCA subjects follow the application system notices and the university's programme information."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "Under 25 · high school diploma · HSK 5", "body": [
+            ("list", [
+                "**Diploma**: high school diploma or equivalent, with good grades",
+                "**Age**: **25 or under**",
+                "**Health**: sound health meeting the study-in-China medical requirements",
+                "**Nationality**: non-Chinese with a valid ordinary passport · former Chinese citizens need a valid foreign passport or nationality certificate for **4+ years** and **2+ years** of actual residence abroad in the last four years (nine months in a year counts as a year)",
+                "**Language**: **HSK 5 or above** (certificate within validity)",
+                "**CSCA**: **required from every bachelor's applicant from 2026/27**, subjects per major in the system notice",
+            ]),
+            ("note", "Documents not in Chinese or English need a notarised translation; the Foreigner Physical Examination Form is valid for six months."),
+        ]},
+        {"id": "deadlines", "label": "DEADLINES", "h": "Documents by 31 May, CSCA by June", "body": [
+            ("table", {"head": ["Step", "Time", "Note"], "rows": [
+                ["**Online application**", "**From 20 October 2026 to 31 May 2027**", "NJAU online application system for international students"],
+                ["**CSCA result**", "Latest **June 2027**", "An exam booking confirmation may be submitted first"],
+                ["**Application fee**", "With the application", "**500 RMB or 80 USD** (non-refundable) · put name and passport number in the remark · email the receipt the same or next day"],
+                ["**Entry**", "**September 2027**", "Per the admission letter"],
+            ]}),
+            ("p", "Everything is submitted online: register in the NJAU system, choose a major, upload the 12 documents and pay the fee."),
+            ("note", "If documents are incomplete the university will ask for supplements; watch the system status and your mailbox."),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "12 documents: 800-character plan, two letters", "body": [
+            ("ol", [
+                "Signed **scholarship application form**",
+                "**NJAU study application form**",
+                "**Visa application form**",
+                "**CSCA result**",
+                "**Notarised highest diploma** (or pre-graduation certificate for final-year students)",
+                "**Notarised transcript of the highest diploma**",
+                "**Study/research plan** (**800+ characters**)",
+                "**Two recommendation letters** (principal, head teacher etc.)",
+                "**Foreigner Physical Examination Form** (**valid six months**)",
+                "**Language proof** (HSK 5 or above)",
+                "**Non-criminal record**",
+                "**Passport copy** and residence permit papers",
+            ]),
+            ("p", "Scholarship applicants submit items 1-12; self-funded applicants submit 2-12. Forms for items 1, 2, 3, 9 and 10 are downloadable from the application system."),
+            ("note", "Documents in other languages need notarised translations; the physical examination form is valid six months."),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "Tuition 20,000-33,000 RMB a year · double room 1,000-1,200 RMB a month", "body": [
+            ("table", {"head": ["Item", "Amount"], "rows": [
+                ["**Tuition (Chinese-taught)**", "Humanities **20,000 RMB a year** · science, engineering and agriculture **22,000** · medicine, arts and sport **33,000**"],
+                ["**Application fee**", "**500 RMB or 80 USD** (non-refundable)"],
+                ["**Dormitory (Binjiang)**", "Double room **1,200 RMB a month** · under a month 60 RMB a day"],
+                ["**Dormitory (Weigang)**", "Double room **1,000 RMB a month** · under a month 50 RMB a day"],
+                ["Textbooks", "At actual cost"],
+            ]}),
+            ("p", "Both dormitories offer double rooms with bathroom, washroom and water heater. Insurance is arranged through the platform indicated by the university."),
+            ("note", "These are the university's published fee standards; changes follow the application system and admission letter."),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "A separate scholarship application form is required", "body": [
+            ("p", "NJAU offers scholarships for international students. The 2027 bachelor's guide states that scholarship applicants sign and submit a **separate scholarship application form** together with the 12 documents."),
+            ("p", "Scholarship types, amounts and dates are announced each year by the International Education College; check the scholarship calendar alongside the bachelor's application."),
+            ("note", "Scholarship and self-funded applicants use the same documents and online system; the difference is the signed scholarship form (item 1)."),
+        ]},
+        {"id": "campus", "label": "CAMPUS", "h": "From the 1902 Sanjiang Normal College · MOE-affiliated · Double First-Class", "body": [
+            ("p", "NJAU traces its history to the **agricultural and natural history department of Sanjiang Normal College (1902)** and the agricultural college of the University of Nanking (1914). In 1952 the agricultural colleges of the University of Nanking and Nanjing University merged into Nanjing Agricultural College, renamed Nanjing Agricultural University in 1984."),
+            ("p", "It is directly under the **Ministry of Education**, a **211** and **985 advantaged discipline innovation platform** university and a **Double First-Class** university, strong in agriculture and life sciences across agriculture, science, economics, management, engineering, humanities and law."),
+            ("p", "The university has three campuses in Nanjing: **Weigang, Binjiang and Pukou**. International bachelor's students live on the Weigang and Binjiang campuses."),
+            ("note", "Check application and admission progress in NJAU's online application system for international students."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://coie.njau.edu.cn/info/1178/7260.htm", "label_zh": "南京农业大学国际教育学院 — 2027 年国际本科生招生简章（2026-10-20，PDF 8 页）", "label_en": "Nanjing Agricultural University College of International Education — 2027 international bachelor's guide (20 October 2026, 8-page PDF)"},
+        {"url": "https://coie.njau.edu.cn/lhlx/zsxx/fybz.htm", "label_zh": "南京农业大学国际教育学院 — 费用标准", "label_en": "Nanjing Agricultural University College of International Education — fee standards"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1023", "label_zh": "다음 카페 요강 글 (Oul3/1023)", "label_en": "Cafe post (Oul3/1023)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 南京林业大学 2027 학부
+{
+    "slug": "njfu-undergrad-2027",
+    "cat": "undergrad",
+    "order": 87,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1022",
+    "checked": "2026. 12. 19",
+    "title_zh": "南京林业大学 2027 来华留学本科（汉语国际教育）— 5 月截止，学费 16,500 元",
+    "title_en": "Nanjing Forestry University 2027 international bachelor's (Chinese Language and International Education) — closes in May, tuition 16,500 RMB",
+    "crumb_zh": "南京林业大学 本科（2027）",
+    "crumb_en": "Nanjing Forestry University (bachelor's, 2027)",
+    "eyebrow_zh": "南京 · 1902 年三江师范学堂·1910 年金陵大学堂起源 · 江苏省·教育部·国家林草局共建 · 双一流（林业工程） / 本科 4 年（最长 6 年）· 汉语国际教育 1 个专业 · 中文授课 / 申请 2027 年 3~5 月（5 月截止）· 2027 年 9 月入学 / HSK 4 级 180（各项 60）· CSCA 文科中文·数学（HSK 4 免文科中文） / 报名费 400 元（不退）· 学费 16,500 元/年 · 保险 600 元/年 · 宿舍 2 人间 6 人套间 360 元/月",
+    "eyebrow_en": "NANJING · TRACED TO SANJIANG NORMAL COLLEGE (1902) AND THE UNIVERSITY OF NANKING (1910) · CO-FOUNDED BY JIANGSU PROVINCE, THE MOE AND THE NATIONAL FORESTRY AND GRASSLAND ADMINISTRATION · DOUBLE FIRST-CLASS (FORESTRY ENGINEERING) / BACHELOR'S 4 YEARS (UP TO 6) · ONE MAJOR: CHINESE LANGUAGE AND INTERNATIONAL EDUCATION · CHINESE-TAUGHT / APPLY MARCH-MAY 2027 (CLOSES IN MAY) · SEPTEMBER 2027 ENTRY / HSK 4 AT 180 (60 EACH) · CSCA HUMANITIES CHINESE AND MATHS (HSK 4 EXEMPTS HUMANITIES CHINESE) / FEE 400 RMB (NON-REFUNDABLE) · TUITION 16,500 RMB A YEAR · INSURANCE 600 RMB A YEAR · DORM: SIX-PERSON SUITE WITH DOUBLE ROOMS, 360 RMB A MONTH",
+    "h1_zh": "南京林业大学 2027 年国际学生本科（汉语国际教育）",
+    "h1_en": "Nanjing Forestry University: 2027 international bachelor's (Chinese Language and International Education)",
+    "sub_zh": "南京 · 双一流 · 汉语国际教育 1 个专业 · 4 年（最长 6 年）· 5 月截止 · HSK 4 级 180 · CSCA 文科中文·数学 · 学费 16,500 元/年 · 宿舍 360 元/月",
+    "sub_en": "Nanjing · Double First-Class · one major: Chinese Language and International Education · 4 years (up to 6) · closes in May · HSK 4 at 180 · CSCA humanities Chinese and maths · tuition 16,500 RMB a year · dorm 360 RMB a month",
+    "desc_zh": "南京林业大学 2027 年 9 月入学来华留学本科招收汉语国际教育专业，学制 4 年，最长 6 年，中文授课。申请时间为 2027 年 3 月至 5 月（5 月截止），9 月入学。要求 18~28 周岁、高中毕业以上、HSK 4 级 180 分（各项 60）以上；CSCA 考文科中文与数学，持有效 HSK 4 级 180 分可免文科中文。报名费 400 元不退，学费 16,500 元/年，保险 600 元/年，宿舍为 2 人间 6 人套间 360 元/月，毕业要求 HSK 5 级。",
+    "desc_en": "Nanjing Forestry University admits international bachelor's students for September 2027 to one Chinese-taught major, Chinese Language and International Education (4 years, up to 6). Applications run from March to May 2027 (closing in May) for September entry. Applicants must be 18-28 with a high school diploma and HSK 4 at 180 (60 in each section); the CSCA covers humanities Chinese and maths, and a valid HSK 4 180 exempts humanities Chinese. The fee is 400 RMB, non-refundable; tuition 16,500 RMB a year, insurance 600 RMB a year, a six-person suite with double rooms 360 RMB a month, and graduation requires HSK 5.",
+    "lead_zh": "**2027 年 3 月至 5 月（5 月截止）**：网上提交申请与报名费，**2027 年 9 月入学**。只招 **汉语国际教育 1 个专业**，学制 **4 年（最长 6 年）**，中文授课。门槛是 **HSK 4 级 180 分（各项 60）**，**CSCA 考文科中文与数学**（HSK 4 级 180 可免文科中文）。报名费 **400 元**不退，学费 **16,500 元/年**，保险 600 元/年，宿舍 2 人间 6 人套间 **360 元/月**，**毕业须 HSK 5 级**。",
+    "lead_en": "**March to May 2027 (closing in May)**: apply online and pay the fee for **September 2027 entry**. Just **one major, Chinese Language and International Education**, **4 years (up to 6)**, Chinese-taught. The bar is **HSK 4 at 180 (60 each)** and the **CSCA in humanities Chinese and maths** (HSK 4 at 180 exempts humanities Chinese). The fee is **400 RMB**, non-refundable; tuition **16,500 RMB a year**, insurance 600 RMB, a six-person suite with double rooms **360 RMB a month**, and **HSK 5 is required to graduate**.",
+    "tags_zh": ["5 月截止 · 汉语国际教育 1 个专业 · 4 年", "HSK 4 级 180 · CSCA 文科中文·数学 · 毕业 HSK 5", "学费 16,500 元/年 · 宿舍 360 元/月 · 报名费 400 元"],
+    "tags_en": ["Closes in May · one major: Chinese Language and International Education · 4 years", "HSK 4 at 180 · CSCA humanities Chinese and maths · HSK 5 to graduate", "Tuition 16,500 RMB a year · dorm 360 RMB a month · fee 400 RMB"],
+    "facts_zh": [
+        ("学校", "**南京林业大学（NJFU）** · 南京 · 前身 **1902 年三江师范学堂** 与 **1910 年金陵大学堂**；1952 年成立南京林学院，1985 年改为现名 · **江苏省人民政府、教育部、国家林业和草原局共建** · **国家双一流建设高校**（林业工程为双一流建设学科） · 以林学为特色"),
+        ("校区", "**新庄主校区**（南京市玄武区龙蟠路 159 号）· 校训「诚朴雄伟、树木树人」"),
+        ("招生", "**2027 年 9 月入学** · **汉语国际教育 1 个专业**（人文社会科学学院·生态文明传播学院）· 本科 **4 年**（最长 6 年）· **中文授课**"),
+        ("申请资格", "**18~28 周岁** · 身体健康 · 高中毕业及以上 · 中文水平能熟练学习 · 非中国籍、持有效普通护照 · 曾是中国公民后移民外国者：须在 **2023-04-30 前**取得外国国籍，且 2023-04-30 至 2027-04-30 期间在国外实际居住 **2 年以上**"),
+        ("语言", "**HSK 4 级 180 分以上（各项 60 分以上）**，证书在有效期内 · 未满 18 周岁须交在华监护人公证材料、出生证明、父母国籍证明等"),
+        ("CSCA", "**CSCA 文科中文 + 数学**（考试语言选中文）· **有效 HSK 4 级 180 分可免文科中文**，只考数学"),
+        ("申请时间", "**2027 年 3 月 ~ 5 月（5 月截止）** · 在南京林业大学国际学生在线服务系统提交 · **2027 年 9 月入学**"),
+        ("申请材料（11 项）", "① 入学申请表（贴 2 寸蓝底照片、本人签名） ② 护照复印件 ③ 最高学历证明公证件或在读证明 ④ 高中成绩单公证件 ⑤ 外国人体格检查表 ⑥ HSK 4 级成绩 ⑦ 经济担保书与银行存款证明 ⑧ **无犯罪记录证明** ⑨ 中文书写的**学习计划（1,000 字以上）** ⑩ 未满 18 周岁者的监护人公证等材料 ⑪ 其他补充材料"),
+        ("费用", "**报名费 400 元（不退）** · **学费 16,500 元/年** · **保险 600 元/年** · **宿舍：2 人间 6 人套间 360 元/月**（独立厨房、卫生间、家具、热水器、空调）"),
+        ("奖学金", "**4 种**：中国政府奖学金 · 留学江苏政府奖学金 · 南京市政府外国留学生奖学金 · 南京林业大学留学生新生奖学金"),
+        ("毕业", "**毕业须通过 HSK 5 级** · 学校根据高中成绩、语言水平和面试（复试）综合评定 · 结果在申请系统查询"),
+    ],
+    "facts_en": [
+        ("University", "**Nanjing Forestry University (NJFU)** · Nanjing · origins in **Sanjiang Normal College (1902)** and the **University of Nanking (1910)**; Nanjing Forestry College founded in 1952, present name from 1985 · **co-founded by the Jiangsu Provincial People's Government, the Ministry of Education and the National Forestry and Grassland Administration** · **Double First-Class** university (forestry engineering) · forestry as its signature"),
+        ("Campus", "**Xinzhuang main campus** (159 Longpan Road, Xuanwu District, Nanjing) · motto: sincerity, simplicity, majesty, and cultivating trees and people"),
+        ("Admission", "**September 2027 entry** · **one major: Chinese Language and International Education** (School of Humanities and Social Sciences / School of Ecological Civilisation Communication) · bachelor's **4 years** (up to 6) · **Chinese-taught**"),
+        ("Eligibility", "**18-28 years old** · sound health · high school diploma or above · able to study in Chinese · non-Chinese with a valid ordinary passport · former Chinese citizens need foreign nationality **before 30 April 2023** and **2+ years** of actual residence abroad between 30 April 2023 and 30 April 2027"),
+        ("Language", "**HSK 4 at 180 or above (60 in each section)**, certificate within validity · applicants under 18 submit a guardianship notarisation, birth certificate and parents' nationality proof"),
+        ("CSCA", "**CSCA humanities Chinese + maths** (Chinese exam language) · **a valid HSK 4 at 180 exempts humanities Chinese**, leaving maths only"),
+        ("Application period", "**March to May 2027 (closing in May)** · NJFU online service system for international students · **September 2027 entry**"),
+        ("Documents (11)", "1) application form (2-inch blue-background photo, signed) 2) passport copy 3) notarised highest diploma or enrolment certificate 4) notarised high school transcript 5) Foreigner Physical Examination Form 6) HSK 4 result 7) financial guarantee and bank deposit certificate 8) **non-criminal record** 9) **study plan in Chinese (1,000+ characters)** 10) guardianship papers for applicants under 18 11) other supporting documents"),
+        ("Costs", "**Fee 400 RMB (non-refundable)** · **tuition 16,500 RMB a year** · **insurance 600 RMB a year** · **dormitory: six-person suite with double rooms 360 RMB a month** (kitchen, bathroom, furniture, water heater, air conditioning)"),
+        ("Scholarships", "**Four**: Chinese Government Scholarship · Study in Jiangsu provincial scholarship · Nanjing municipal scholarship for international students · NJFU freshman scholarship"),
+        ("Graduation", "**HSK 5 required to graduate** · admission is decided on high school grades, language level and an interview (re-exam) · results in the application system"),
+    ],
+    "secs_zh": [
+        {"id": "programmes", "label": "PROGRAMMES", "h": "汉语国际教育 1 个专业 · 4 年（最长 6 年）", "body": [
+            ("p", "2027 年南京林业大学国际学生本科由 **人文社会科学学院·生态文明传播学院** 招收 **汉语国际教育** 专业 **1 个**。中文授课，学制 **4 年**，最长修业年限 **6 年**，**2027 年 9 月入学**。"),
+            ("table", {"head": ["项目", "内容"], "rows": [
+                ["专 业", "**汉语国际教育**（1 个专业）"],
+                ["学 制", "**4 年**（最长 6 年）"],
+                ["授课语言", "**中文**"],
+                ["CSCA", "**文科中文 + 数学**（HSK 4 级 180 可免文科中文）"],
+                ["毕业要求", "**HSK 5 级**"],
+            ]}),
+            ("note", "具体课程与培养方案以学校公布为准。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "18~28 周岁 · 高中毕业 · HSK 4 级 180", "body": [
+            ("list", [
+                "**年龄**：**18~28 周岁**",
+                "**学历**：高中毕业及以上",
+                "**健康**：身体健康，符合来华留学体检标准",
+                "**国籍**：非中国籍，持有效普通护照 · 曾是中国公民、后移民外国者须在 **2023-04-30 前**取得外国国籍，且 2023-04-30 至 2027-04-30 在国外实际居住 **2 年以上**",
+                "**语言**：**HSK 4 级 180 分以上（各项 60 分以上）**，在有效期内",
+                "**未满 18 周岁**：须交在华监护人公证材料、出生证明、父母国籍证明等",
+            ]),
+            ("note", "高中成绩单与毕业证明须公证；应届生可先交在读证明，入学时补交毕业证明原件。"),
+        ]},
+        {"id": "deadlines", "label": "DEADLINES", "h": "2027 年 3~5 月申请，5 月截止", "body": [
+            ("table", {"head": ["环节", "时间", "备注"], "rows": [
+                ["**在线申请**", "**2027 年 3 月 ~ 5 月**", "南京林业大学国际学生在线服务系统"],
+                ["**申请截止**", "**2027 年 5 月**", "以学校公布的截止日为准"],
+                ["**入学**", "**2027 年 9 月**", "以录取通知书为准"],
+                ["**报名费**", "提交申请时", "**400 元**（不退）"],
+            ]}),
+            ("p", "在南京林业大学国际学生在线服务系统注册并填写申请表，上传全部材料并缴纳报名费。"),
+            ("note", "提交后留意申请系统状态和邮箱，按学校要求补交材料。"),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "学习计划 1,000 字以上（中文）· 11 项材料", "body": [
+            ("ol", [
+                "**入学申请表**（贴 2 寸蓝底照片、本人签名）",
+                "**护照复印件**",
+                "**最高学历证明公证件** 或 在读证明",
+                "**高中成绩单公证件**",
+                "**外国人体格检查表**",
+                "**HSK 4 级成绩**",
+                "**经济担保书** 与 银行存款证明",
+                "**无犯罪记录证明**",
+                "中文书写的 **学习计划（1,000 字以上）**",
+                "未满 18 周岁者的 **监护人公证等材料**",
+                "其他补充材料",
+            ]),
+            ("note", "非中文或英文材料须附公证翻译件；申请表照片为 2 寸蓝底。"),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "学费 16,500 元/年 · 宿舍 360 元/月", "body": [
+            ("table", {"head": ["项目", "金额"], "rows": [
+                ["**学费**", "**16,500 元/年**"],
+                ["**报名费**", "**400 元**（不退）"],
+                ["**保险费**", "**600 元/年**"],
+                ["**宿舍**", "**2 人间 6 人套间 360 元/月**（独立厨房、卫生间、家具、热水器、空调）"],
+            ]}),
+            ("p", "学制 4 年，最长修业 6 年。住宿为套间结构，公共区域与卧室分开，设施齐全。"),
+            ("note", "费用如有调整，以学校申请系统和录取通知为准。"),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "4 种奖学金 · 毕业须 HSK 5 级", "body": [
+            ("list", [
+                "**中国政府奖学金**",
+                "**留学江苏政府奖学金**",
+                "**南京市政府外国留学生奖学金**",
+                "**南京林业大学留学生新生奖学金**",
+            ]),
+            ("p", "学校根据高中成绩、语言水平以及面试（复试）综合评定录取。**毕业须通过 HSK 5 级**，入学后仍需继续学习中文。"),
+            ("note", "奖学金名额与申请办法以学校国际教育学院公告为准。"),
+        ]},
+        {"id": "campus", "label": "CAMPUS", "h": "1902 年三江师范学堂·1910 年金陵大学堂起源 · 双一流", "body": [
+            ("p", "南京林业大学前身为 **1902 年三江师范学堂** 和 **1910 年金陵大学堂**；1952 年成立南京林学院，1985 年更名为南京林业大学。"),
+            ("p", "学校由 **江苏省人民政府、教育部、国家林业和草原局共建**，是国家 **双一流** 建设高校，**林业工程** 为双一流建设学科。"),
+            ("p", "主校区位于南京市玄武区龙蟠路 159 号，校训是「诚朴雄伟、树木树人」。"),
+            ("note", "申请与录取结果在南京林业大学国际学生在线服务系统查看。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "programmes", "label": "PROGRAMMES", "h": "One major: Chinese Language and International Education · 4 years (up to 6)", "body": [
+            ("p", "For September 2027 NJFU admits international bachelor's students to **one major, Chinese Language and International Education**, offered by the School of Humanities and Social Sciences / School of Ecological Civilisation Communication. It is Chinese-taught, **4 years** (up to 6), **September 2027 entry**."),
+            ("table", {"head": ["Item", "Detail"], "rows": [
+                ["Major", "**Chinese Language and International Education** (one major)"],
+                ["Duration", "**4 years** (up to 6)"],
+                ["Language", "**Chinese**"],
+                ["CSCA", "**Humanities Chinese + maths** (HSK 4 at 180 exempts humanities Chinese)"],
+                ["Graduation", "**HSK 5**"],
+            ]}),
+            ("note", "Courses and the training plan follow the university's published information."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "18-28 · high school diploma · HSK 4 at 180", "body": [
+            ("list", [
+                "**Age**: **18-28**",
+                "**Diploma**: high school diploma or above",
+                "**Health**: sound health meeting the study-in-China medical standard",
+                "**Nationality**: non-Chinese with a valid ordinary passport · former Chinese citizens need foreign nationality **before 30 April 2023** and **2+ years** of actual residence abroad from 30 April 2023 to 30 April 2027",
+                "**Language**: **HSK 4 at 180 or above (60 in each section)**, within validity",
+                "**Under 18**: guardianship notarisation, birth certificate and parents' nationality proof required",
+            ]),
+            ("note", "Transcripts and diploma are notarised; final-year students may submit an enrolment certificate and bring the diploma original at registration."),
+        ]},
+        {"id": "deadlines", "label": "DEADLINES", "h": "Apply March-May 2027, closing in May", "body": [
+            ("table", {"head": ["Step", "Time", "Note"], "rows": [
+                ["**Online application**", "**March to May 2027**", "NJFU online service system for international students"],
+                ["**Deadline**", "**May 2027**", "Per the date announced by the university"],
+                ["**Entry**", "**September 2027**", "Per the admission letter"],
+                ["**Fee**", "With the application", "**400 RMB** (non-refundable)"],
+            ]}),
+            ("p", "Register in NJFU's online service system for international students, complete the application form, upload the documents and pay the fee."),
+            ("note", "Watch the system status and your mailbox for requests to supplement documents."),
+        ]},
+        {"id": "documents", "label": "DOCUMENTS", "h": "Study plan of 1,000+ Chinese characters · 11 documents", "body": [
+            ("ol", [
+                "**Application form** (2-inch blue-background photo, signed)",
+                "**Passport copy**",
+                "**Notarised highest diploma** or enrolment certificate",
+                "**Notarised high school transcript**",
+                "**Foreigner Physical Examination Form**",
+                "**HSK 4 result**",
+                "**Financial guarantee** and bank deposit certificate",
+                "**Non-criminal record**",
+                "**Study plan in Chinese (1,000+ characters)**",
+                "**Guardianship papers** for applicants under 18",
+                "Other supporting documents",
+            ]),
+            ("note", "Documents not in Chinese or English need notarised translations."),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "Tuition 16,500 RMB a year · dorm 360 RMB a month", "body": [
+            ("table", {"head": ["Item", "Amount"], "rows": [
+                ["**Tuition**", "**16,500 RMB a year**"],
+                ["**Application fee**", "**400 RMB** (non-refundable)"],
+                ["**Insurance**", "**600 RMB a year**"],
+                ["**Dormitory**", "**Six-person suite with double rooms, 360 RMB a month** (kitchen, bathroom, furniture, water heater, air conditioning)"],
+            ]}),
+            ("p", "The programme lasts four years, up to six. The suite has shared living space separate from the bedrooms."),
+            ("note", "Fees follow the application system and admission letter if adjusted."),
+        ]},
+        {"id": "scholarship", "label": "SCHOLARSHIP", "h": "Four scholarships · HSK 5 to graduate", "body": [
+            ("list", [
+                "**Chinese Government Scholarship**",
+                "**Study in Jiangsu provincial scholarship**",
+                "**Nanjing municipal scholarship for international students**",
+                "**NJFU international freshman scholarship**",
+            ]),
+            ("p", "Admission is decided on high school grades, language level and an interview (re-exam). **HSK 5 is required to graduate**, so Chinese study continues after entry."),
+            ("note", "Places and application methods follow the International Education College's notices."),
+        ]},
+        {"id": "campus", "label": "CAMPUS", "h": "From Sanjiang Normal College (1902) and the University of Nanking (1910) · Double First-Class", "body": [
+            ("p", "NJFU traces its origins to **Sanjiang Normal College (1902)** and the **University of Nanking (1910)**; Nanjing Forestry College was founded in 1952 and took its present name in 1985."),
+            ("p", "It is co-founded by the **Jiangsu Provincial People's Government, the Ministry of Education and the National Forestry and Grassland Administration**, and is a **Double First-Class** university with **forestry engineering** as a Double First-Class discipline."),
+            ("p", "The main campus is at 159 Longpan Road, Xuanwu District, Nanjing. The motto is sincerity, simplicity, majesty, and cultivating trees and people."),
+            ("note", "Check application and admission results in NJFU's online service system for international students."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://iec.njfu.edu.cn/lxnl/zszl/20261210/i369006.html", "label_zh": "南京林业大学国际教育学院 — 2027 年南京林业大学来华留学本科生（汉语国际教育专业）招生简章（2026-12-10）", "label_en": "Nanjing Forestry University College of International Education — 2027 international bachelor's guide, Chinese Language and International Education (10 December 2026)"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1022", "label_zh": "다음 카페 요강 글 (Oul3/1022)", "label_en": "Cafe post (Oul3/1022)", "kind": "cafe"},
+    ],
+},
+
+]

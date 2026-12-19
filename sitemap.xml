@@ -857,6 +857,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/neu-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/njau-undergrad-2027.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njau-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/njau-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/njau-undergrad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/njfu-undergrad-2027.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njfu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/njfu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/njfu-undergrad-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/njmu-mbbs.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -2928,6 +2946,24 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/neu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/neu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/neu-undergrad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/njau-undergrad-2027.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njau-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/njau-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/njau-undergrad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/njfu-undergrad-2027.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njfu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/njfu-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/njfu-undergrad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njmu-mbbs.html</loc>
