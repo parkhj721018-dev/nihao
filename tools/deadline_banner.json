@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20b",
+  "version": "2026-12-20c",
   "updated": "2026-12-20",
   "max": 8,
   "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -43,6 +43,7 @@
     {"date": "2027-01-15", "slug": "zjut-language", "url": "https://cafe.daum.net/nihaoabroad/7jVm/138", "ko": "저장공업대 3월 중국어 연수", "zh": "浙江工业大学 3 月汉语进修", "en": "ZJUT March Chinese course"},
     {"date": "2027-01-15", "slug": "ruc-cpc-2027", "url": "https://cafe.daum.net/nihaoabroad/Oul2/853", "ko": "인민대 CPC 영어석사 1차", "zh": "中国人民大学 CPC 英文硕士第一批", "en": "Renmin CPC English MA round 1"},
     {"date": "2027-01-15", "slug": "cuc-language", "url": "https://cafe.daum.net/nihaoabroad/7jVm/149", "ko": "중국전매대 봄 중국어 연수", "zh": "中国传媒大学 春季汉语", "en": "CUC spring Chinese"},
-    {"date": "2027-01-15", "slug": "shnu-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/151", "ko": "상하이사범대 봄 중국어 연수", "zh": "上海师范大学 春季汉语", "en": "SHNU spring Chinese"}
+    {"date": "2027-01-15", "slug": "shnu-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/151", "ko": "상하이사범대 봄 중국어 연수", "zh": "上海师范大学 春季汉语", "en": "SHNU spring Chinese"},
+    {"date": "2027-01-15", "slug": "xjtu-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/161", "ko": "시안교통대 봄 중국어 연수", "zh": "西安交通大学 春季汉语进修", "en": "XJTU spring Chinese programme"}
   ]
 }

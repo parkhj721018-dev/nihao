@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 2026-12-20 13시 동기화분 (대학원 1편)
 
-- 电子科技大学 2027 国际学生硕士·博士 — 카페 Oul2/875 (12-20 10:25 공개 발행)
+- 电子科技大学 2027 国际学生硕士·博士 — 카페 Oul2/875 (12-20 10:25 공개 발행) → Oul2/878 (12-20 18:13 재발행, 본문 동일)
 
 근거(직접 확인, 학교 공식 영문 국제학생 사이트)
   https://en.uestc.edu.cn/info/1072/5541.htm  (「★2027 Application Starts From Dec.1st,2026」, 2026-10-10)
@@ -21,7 +21,7 @@ PAGES = [
     "slug": "uestc-grad-2027",
     "cat": "grad",
     "order": 92,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/875",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/878",
     "checked": "2026. 12. 20",
     "title_zh": "电子科技大学 2027 国际学生硕士·博士 — 英文硕士 15·博士 14 个专业，3 月 1 日截止，学费 2.5 万 / 3.4 万元",
     "title_en": "University of Electronic Science and Technology of China 2027 master's and doctoral programmes — 15 and 14 English-taught majors, closes 1 March, tuition 25,000 and 34,000 RMB",
@@ -268,7 +268,7 @@ PAGES = [
         {"url": "https://en.uestc.edu.cn/info/1098/3172.htm", "label_zh": "电子科技大学 — Ph.D Majors & Research Fields（2026-09-01）", "label_en": "UESTC — PhD majors and research fields (1 September 2026)"},
         {"url": "https://en.uestc.edu.cn/admission/scholarships_cost/fee_structure.htm", "label_zh": "电子科技大学 — Fee Structure（2024 学年以后适用）", "label_en": "UESTC — fee structure (applies from academic year 2024)"},
         {"url": "https://en.uestc.edu.cn/About_UESTC/General_Information.htm", "label_zh": "电子科技大学 — General Information（学校概况）", "label_en": "UESTC — general information (university profile)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/875", "label_zh": "다음 카페 요강 글 (Oul2/875)", "label_en": "Cafe post (Oul2/875)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/878", "label_zh": "다음 카페 요강 글 (Oul2/878)", "label_en": "Cafe post (Oul2/878)", "kind": "cafe"},
     ],
 },
 
