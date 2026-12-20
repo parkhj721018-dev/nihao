@@ -62,7 +62,7 @@ def render(lang, prefix="guide/", more_href="#deadlines"):
         )
     return (
         BEGIN + "\n"
-        '<div class="dlnotice" id="dlnotice" data-version="' + esc(d.get("version", "v1")) + '" role="region" aria-label="' + esc(label) + '">\n'
+        '<div class="dlnotice" id="dlnotice" data-version="' + esc(d.get("version", "v1")) + '" data-max="' + esc(d.get("max", 8)) + '" role="region" aria-label="' + esc(label) + '">\n'
         '  <div class="dlnotice-in">\n'
         '    <span class="dlnotice-label"><i></i>' + esc(label) + '</span>\n'
         '    <ul class="dlnotice-list">' + "".join(items) + '</ul>\n'

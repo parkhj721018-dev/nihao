@@ -88,10 +88,11 @@
   var notice = document.getElementById("dlnotice");
   if (notice) {
     var nItems = notice.querySelectorAll(".dlnotice-item");
+    var nMax = parseInt(notice.getAttribute("data-max"), 10) || 8;
     var nAlive = 0;
     for (var n = 0; n < nItems.length; n++) {
       var ndd = nItems[n].querySelector(".dd[data-date]");
-      if (ndd && dday(ndd.getAttribute("data-date")) < 0) {
+      if (ndd && (dday(ndd.getAttribute("data-date")) < 0 || nAlive >= nMax)) {
         nItems[n].style.display = "none";
       } else {
         nAlive++;
