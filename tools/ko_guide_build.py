@@ -53,8 +53,9 @@ GROUPS = {
     "scholarship": {"label": "중국정부장학금(CSC)", "anchor": "scholarships"},
     "medical": {"label": "의학 계열", "anchor": "courses"},
     "course": {"label": "어학연수·조기유학", "anchor": "courses"},
+    "info": {"label": "비용·준비 가이드", "anchor": "cost"},
 }
-GROUP_ORDER = ["uni", "scholarship", "medical", "course"]
+GROUP_ORDER = ["uni", "scholarship", "medical", "course", "info"]
 
 
 def ld_block(data):
@@ -398,11 +399,15 @@ CAL = [
     ("2027. 2. 19", "베이징대 학부 공통 마감", "guide/pku-undergrad.html", "베이징대 학부 4대 전형"),
     ("2027. 2. 26", "베이징대 의학부 학부 1차 마감", "guide/pku-med-undergrad.html", "베이징대 의학부 학부"),
     ("2027. 2. 26", "복단대 학부 1차 마감", "guide/fudan.html", "복단대 2027 요강"),
+    ("2027. 2. 26", "복단대 의대 2027 MBBS 1차 마감", "guide/fudan-mbbs-2027.html", "복단대 의대 MBBS"),
     ("2027. 2. 28", "칭화대 학부 2차 마감", "guide/tsinghua.html", "칭화대 2027 요강"),
     ("2027. 2. 28", "절강대 학부·석·박사 마감", "guide/zju.html", "절강대 2027 요강"),
     ("2027. 3. 31", "베이징대 의학부 학부 2차 마감", "guide/pku-med-undergrad.html", "베이징대 의학부 학부"),
     ("2027. 3. 31", "상해교통대 의학원 학부 마감", "guide/shsmu-med-2027.html", "상해교통대 의학원 학부"),
+    ("2027. 4. 15", "복단대 의대 2027 MBBS 2차 마감", "guide/fudan-mbbs-2027.html", "복단대 의대 MBBS"),
     ("2027. 5. 30", "쓰촨대 화시 MBBS 마지막 차수", "guide/scu-mbbs.html", "쓰촨대 화시 MBBS"),
+    ("2027. 6. 6", "북경임업대 장학금(베이징시 정부·감지북림) 마감", "guide/bjfu-undergrad-2027.html", "북경임업대 학부"),
+    ("2027. 6. 15", "북경임업대 학부 마감", "guide/bjfu-undergrad-2027.html", "북경임업대 학부"),
     ("2027. 6. 30", "시안교통대 의학부 MBBS·BDS (선착순)", "guide/xjtu-med-2027.html", "시안교통대 MBBS·BDS"),
     ("2027. 8. 25", "베이징 회문중 가을(9월) 학기 마감", "guide/huiwen-intl.html", "베이징 회문중 국제부"),
 ]
@@ -414,6 +419,7 @@ UNIS = [
         ("베이징대", "석사·박사", "중문 과정 2026. 12. 25 · HSK 6급+작문", "guide/pku-grad.html", "ko"),
         ("베이징대 의학부", "학부 — 임상 6년·구강 5년", "1차 2027. 2. 26 · HSK 5·6급 · CSCA 4과목", "guide/pku-med-undergrad.html", "ko"),
         ("칭화대", "학부·대학원", "학부 2차 2027. 2. 28 · 영어 수업 40개", "guide/tsinghua.html", "ko"),
+        ("북경임업대", "학부(본과) — 39개 전공", "2027. 6. 15 · HSK 4급 · CSCA(임학원 화학) · 연 24,800위안", "guide/bjfu-undergrad-2027.html", "ko"),
         ("베이징사범대", "석사·박사", "중·영문 수업 · 학교 공지 기준", "zh/guide/bnu.html", "zh"),
         ("중국인민대", "석사(중문)", "2027 요강 · 83개 전공(박사 별도)", "zh/guide/ruc.html", "zh"),
         ("베이징항공항천대", "석사·박사", "2027 요강", "zh/guide/buaa.html", "zh"),
@@ -422,6 +428,7 @@ UNIS = [
     ]),
     ("상하이", [
         ("복단대", "학부·석·박사·MBBS", "학부 1차 2027. 2. 26 · 석·박사 1차 12. 10", "guide/fudan.html", "ko"),
+        ("복단대 의대", "임상의학(MBBS) 영어 6년", "1차 2027. 2. 26 · IELTS 6.5 · 연 75,000위안", "guide/fudan-mbbs-2027.html", "ko"),
         ("상해교통대", "학부·석·박사", "학부 3차 접수 · CSC 1차 12. 15", "guide/sjtu.html", "ko"),
         ("상해교통대 의학원", "학부 — 임상·구강 5년", "2027. 3. 31 · HSK 5급 200점 · CSCA 4과목", "guide/shsmu-med-2027.html", "ko"),
         ("화동사범대", "봄 중국어 연수", "2026. 12. 25 · 학기 12,000·16,000위안", "guide/ecnu-language.html", "ko"),
@@ -496,7 +503,7 @@ def hub_ldjson(pages):
     url = SITE + "/guide/"
     items = {
         "@type": "ItemList",
-        "name": "2027 중국 대학 입학요강 (한국어)",
+        "name": "2027 중국 유학 입학요강·가이드 (한국어)",
         "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/guide/{p['slug']}.html", "name": p["crumb"]}
             for i, p in enumerate(pages)
@@ -600,7 +607,7 @@ def build_hub(pages):
     <p class="eyebrow">2027 CHINA STUDY · 한국어 총정리</p>
     <h1>중국 유학 총정리<span class="g-en">2027학년도 입학요강 · 마감일 · 장학금 · 대학별 요강</span></h1>
     <p class="g-lead">중국 유학을 어학연수·본과(학부)·석·박사·조기유학 네 갈래로 나눠 정리했습니다. 2027학년도 마감 캘린더에서 날짜를 확인하고, 대학별 입학요강에서 자격·서류·학비를 보고, 장학금 네 갈래와 비용·서류 체크리스트까지 이 한 페이지에서 이어집니다.</p>
-    <ul class="g-tags"><li class="is-key">대학별 요강 {len(pages)}편</li><li>마감 캘린더 {len(CAL)}줄</li><li>자주 묻는 질문 {len(FAQS)}문항</li></ul>
+    <ul class="g-tags"><li class="is-key">입학요강·가이드 {len(pages)}편</li><li>마감 캘린더 {len(CAL)}줄</li><li>자주 묻는 질문 {len(FAQS)}문항</li></ul>
     <div class="g-cta">
       <a class="btn btn-gold" href="../#consult">상담 신청</a>
       <a class="btn btn-line" href="#calendar">2027 마감 캘린더</a>
@@ -641,6 +648,11 @@ def build_hub(pages):
   </section>
 
   <section class="g-sec" id="cost"><h2><em>COST</em>비용·비자·서류 체크리스트</h2>
+    <h3 class="g-sub-h">비용·준비 총정리</h3>
+    <ul class="g-list">
+      <li><a href="china-study-cost-2027.html"><b>중국유학 비용 2027 총정리</b></a> — 어학연수부터 석·박사, 의대 MBBS까지 학비·기숙사·생활비와 1년 총비용 계산</li>
+      <li><a href="china-study-prep-2027.html"><b>중국유학 준비 순서 2027</b></a> — 고교 2학년부터 출국까지 7단계 (HSK·CSCA·서류 10종·장학금·X1 비자)</li>
+    </ul>
     <h3 class="g-sub-h">학비와 생활비</h3>
     <ul class="g-list">
       <li><b>어학연수</b> — 학기 10,000~16,000위안(상하이대 10,300, 남경대 10,500, 화동사범대 12,000·16,000). 교재와 기숙사 별도.</li>
