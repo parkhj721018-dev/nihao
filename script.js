@@ -84,6 +84,32 @@
     });
   }
 
+  /* ---------- 상단 마감 공지 배너 (지난 항목 숨김 · 닫기 기억) ---------- */
+  var notice = document.getElementById("dlnotice");
+  if (notice) {
+    var nItems = notice.querySelectorAll(".dlnotice-item");
+    var nAlive = 0;
+    for (var n = 0; n < nItems.length; n++) {
+      var ndd = nItems[n].querySelector(".dd[data-date]");
+      if (ndd && dday(ndd.getAttribute("data-date")) < 0) {
+        nItems[n].style.display = "none";
+      } else {
+        nAlive++;
+      }
+    }
+    var nKey = "dlnotice-" + (notice.getAttribute("data-version") || "v1");
+    var nClosed = false;
+    try { nClosed = window.localStorage.getItem(nKey) === "1"; } catch (e) {}
+    if (nClosed || nAlive === 0) notice.classList.add("is-closed");
+    var nClose = notice.querySelector(".dlnotice-x");
+    if (nClose) {
+      nClose.addEventListener("click", function () {
+        notice.classList.add("is-closed");
+        try { window.localStorage.setItem(nKey, "1"); } catch (e) {}
+      });
+    }
+  }
+
   /* ---------- 모바일 메뉴 ---------- */
   var burger = document.getElementById("burger");
   var mobileNav = document.getElementById("mobileNav");

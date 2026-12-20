@@ -1,0 +1,18 @@
+{
+  "version": "2026-12-20a",
+  "updated": "2026-12-20",
+  "source": "work/중국-유학-일정-캘린더.md (2026-12-20 D-day 기록 기준)",
+  "labels": {"ko": "마감 공지", "zh": "截止提醒", "en": "Deadline notice"},
+  "more": {"ko": "마감 일정 전체", "zh": "全部截止日程", "en": "All deadlines"},
+  "close": {"ko": "공지 닫기", "zh": "关闭提醒", "en": "Close notice"},
+  "items": [
+    {"date": "2026-12-20", "slug": "tsinghua-leaders", "url": "https://cafe.daum.net/nihaoabroad/Oul3/954", "ko": "칭화대 수학과학 선도인재 2차", "zh": "清华大学 数学领军计划第二批", "en": "Tsinghua maths leaders programme, round 2"},
+    {"date": "2026-12-20", "slug": "ouc-language", "url": "https://cafe.daum.net/nihaoabroad/7jVm/150", "ko": "중국해양대 봄 중국어 연수", "zh": "中国海洋大学 春季汉语进修", "en": "Ocean University of China spring Chinese"},
+    {"date": "2026-12-20", "slug": "shanghai-csc-b-2027", "url": "https://cafe.daum.net/nihaoabroad/V6Iw/26", "ko": "동제대 CSC 고수평", "zh": "同济大学 CSC 高水平", "en": "Tongji CSC High-Level"},
+    {"date": "2026-12-23", "slug": "bfa-acting-2027", "url": "https://cafe.daum.net/nihaoabroad/Oul3/988", "ko": "베이징영화학원 1차", "zh": "北京电影学院 第一批", "en": "Beijing Film Academy, round 1"},
+    {"date": "2026-12-25", "slug": "pku-grad", "url": "https://cafe.daum.net/nihaoabroad/Oul2/814", "ko": "베이징대 석·박 1차", "zh": "北京大学 硕博 第一批", "en": "Peking University graduate, round 1"},
+    {"date": "2026-12-25", "url": "https://cafe.daum.net/nihaoabroad/7jVm/131", "ko": "장안대 봄 어학연수", "zh": "长安大学 春季汉语", "en": "Chang'an University spring Chinese"},
+    {"date": "2026-12-25", "url": "https://cafe.daum.net/nihaoabroad/Oul3/947", "ko": "장쑤대 봄학기 본과", "zh": "江苏大学 春季本科", "en": "Jiangsu University spring bachelor's"},
+    {"date": "2026-12-25", "slug": "nju-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/142", "ko": "남경대 봄 중국어 연수", "zh": "南京大学 春季汉语", "en": "Nanjing University spring Chinese"}
+  ]
+}

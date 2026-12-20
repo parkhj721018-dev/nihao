@@ -539,9 +539,22 @@ def build_hub(pages, lang):
         city="北京" if lang == "zh" else "Beijing",
         note=esc(L["foot_note"]), home=L["home"], consult=L["consult"], admissions=L["admissions"],
     )
+    page_html = head + hero + foot
+    try:
+        import deadline_banner
+        page_html = page_html.replace(
+            "<body>",
+            "<body>\n\n" + deadline_banner.render(lang, "", "../#deadlines") + "\n",
+            1,
+        )
+        page_html = page_html.replace(
+            "</body>", '<script src="../../script.js"></script>\n</body>', 1
+        )
+    except Exception as exc:
+        print("hub banner skipped:", exc)
     out = os.path.join(ROOT, lang, "guide", "index.html")
     with open(out, "w", encoding="utf-8") as fh:
-        fh.write(head + hero + foot)
+        fh.write(page_html)
 
 
 def main():
@@ -598,6 +611,12 @@ def main():
         print(f"sitemap.xml updated: {len(ents)} URLs")
     except Exception as exc:  # 사이트맵 실패가 페이지 생성을 막지는 않는다
         print("sitemap build skipped:", exc)
+    try:
+        import deadline_banner
+        touched = deadline_banner.sync()
+        print("deadline banner synced:", ", ".join(touched))
+    except Exception as exc:
+        print("deadline banner skipped:", exc)
 
 
 if __name__ == "__main__":

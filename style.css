@@ -110,6 +110,66 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
 .btn-line { border-color: rgba(13, 34, 64, .22); color: var(--navy); background: #fff; }
 .btn-line:hover { border-color: var(--gold); color: var(--gold-2); }
 
+/* ---------------------------------------------------------------- 상단 마감 공지 띠 배너 */
+.dlnotice {
+  background: #FBF4E4;
+  color: var(--navy);
+  border-bottom: 1px solid rgba(184, 142, 61, .35);
+  font-size: 13px;
+}
+.dlnotice.is-closed { display: none; }
+.dlnotice-in {
+  max-width: var(--wrap); margin: 0 auto; padding: 0 32px;
+  min-height: 38px; display: flex; align-items: center; gap: 14px;
+}
+.dlnotice-label {
+  flex: none; display: inline-flex; align-items: center; gap: 7px;
+  font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em;
+  color: #8A6A22; white-space: nowrap;
+}
+.dlnotice-label i {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--gold-2);
+  box-shadow: 0 0 0 3px rgba(184, 142, 61, .18);
+}
+.dlnotice-list {
+  flex: 1 1 auto; min-width: 0; list-style: none; margin: 0; padding: 0;
+  display: flex; align-items: center; gap: 4px 16px; flex-wrap: wrap;
+  white-space: nowrap; overflow: hidden;
+}
+.dlnotice-item { flex: none; }
+.dlnotice-item a {
+  display: inline-flex; align-items: center; gap: 6px;
+  color: var(--navy); font-weight: 500; text-decoration: none;
+}
+.dlnotice-item a:hover { color: var(--gold-2); text-decoration: underline; text-underline-offset: 3px; }
+.dlnotice .dd { background: var(--gold); color: #14243D; font-size: 10.5px; padding: 1px 6px; line-height: 1.55; }
+.dlnotice .dd.d-hot { background: var(--red); color: #fff; }
+.dlnotice .dd.d-soon { background: var(--gold-soft); color: #1B2A42; }
+.dlnotice .dd.d-far { background: rgba(13, 34, 64, .08); color: var(--navy); }
+.dlnotice .dd.d-end { background: rgba(13, 34, 64, .08); color: var(--muted); }
+.dlnotice-more {
+  flex: none; font-size: 12px; font-weight: 600; color: var(--gold-2);
+  padding-left: 14px; border-left: 1px solid rgba(184, 142, 61, .35); white-space: nowrap;
+}
+.dlnotice-more:hover { color: var(--navy); }
+.dlnotice-x {
+  flex: none; background: none; border: 0; cursor: pointer;
+  color: #9B8F79; font-size: 12.5px; padding: 4px 2px 4px 4px; line-height: 1;
+}
+.dlnotice-x:hover { color: var(--navy); }
+@media (max-width: 900px) {
+  .dlnotice-in { flex-wrap: wrap; padding: 6px 16px; row-gap: 2px; min-height: 0; }
+  .dlnotice-label { order: 1; }
+  .dlnotice-more { order: 2; margin-left: auto; padding-left: 0; border-left: 0; font-size: 11.5px; }
+  .dlnotice-x { order: 3; }
+  .dlnotice-list {
+    order: 4; flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto;
+    gap: 14px; padding: 2px 0 3px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .dlnotice-list::-webkit-scrollbar { display: none; }
+  .dlnotice-item a { font-size: 12px; }
+}
+
 /* ---------------------------------------------------------------- 상단 D-DAY 바 */
 .daybar {
   background: var(--navy-3);
