@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-16 23시 30분 동기화분 (2편)
 
 - 南京大学 2027 中国政府奖学金（B类）高水平研究生 — 카페 V6Iw/12 (2026. 12. 16 22:13 공개)
-- 天津大学 2027 国际学生 硕士·博士 — 카페 Oul2/848 (2026. 12. 16 22:12 공개)
+- 天津大学 2027 国际学生 硕士·博士 — 카페 Oul2/876 (2026. 12. 20 12:07 공개 발행 · 12-16 Oul2/848 개정본)
 
 근거
 南京大学海外教育学院（留学生招生）
@@ -215,8 +215,8 @@ PAGES = [
     "slug": "tju-grad-2027",
     "cat": "grad",
     "order": 49,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/848",
-    "checked": "2026. 12. 16",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/876",
+    "checked": "2026. 12. 20",
     "title_zh": "天津大学 2027 国际学生硕士·博士 — 118·125 个专业，2027 年 5 月 31 日截止",
     "title_en": "Tianjin University 2027 international master's and doctoral programmes — 118 and 125 programmes, closing 31 May 2027",
     "crumb_zh": "天津大学 硕士·博士（2027 年）",
@@ -389,7 +389,7 @@ PAGES = [
         {"label_zh": "天津大学国际教育学院 — 硕士（2027 国际学生硕士招生，2026-09-30 发布）", "label_en": "Tianjin University School of International Education — master's programmes for 2027 international students (30 September 2026)", "url": "https://sie.tju.edu.cn/lxtd/ss/202609/t20260930_324730.html"},
         {"label_zh": "天津大学国际教育学院 — 博士（2027 国际学生博士招生）", "label_en": "Tianjin University School of International Education — doctoral programmes for 2027 international students", "url": "https://sie.tju.edu.cn/lxtd/bs/202609/t20260930_324732.html"},
         {"label_zh": "Graduate Admission — 英文页面（118 个硕士·125 个博士，2026-09-30 至 2027-05-31）", "label_en": "TJU Graduate Admission, English page (118 master's and 125 doctoral programmes, 30 September 2026 to 31 May 2027)", "url": "https://en.tju.edu.cn/info/1018/11226.htm"},
-        {"kind": "cafe", "label_zh": "韩语原版简章 — 天津大学 2027 硕士·博士", "label_en": "Daum cafe — Tianjin University 2027 master's and doctoral programmes (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/848"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 天津大学 2027 硕士·博士", "label_en": "Daum cafe — Tianjin University 2027 master's and doctoral programmes (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/876"},
     ],
 },
 

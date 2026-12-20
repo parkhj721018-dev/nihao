@@ -68,6 +68,18 @@ def organization_node():
     return node
 
 
+def website_node():
+    return {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        "url": SITE + "/",
+        "name": "니하오유학",
+        "alternateName": ["你好留学", "Nihao Study Abroad"],
+        "inLanguage": ["ko", "zh-Hans", "en"],
+        "publisher": {"@id": ORG_ID},
+    }
+
+
 def _tidy(out):
     out = out.rstrip(" ,;·")
     KO_STOP = ("및", "와", "과", "또는", "그리고")
@@ -262,7 +274,7 @@ def page_ldjson(p, title, desc_text):
             {"@type": "ListItem", "position": 3, "name": p["crumb"], "item": url},
         ],
     }
-    return ld_block({"@context": "https://schema.org", "@graph": [article, crumbs, organization_node()]})
+    return ld_block({"@context": "https://schema.org", "@graph": [website_node(), article, crumbs, organization_node()]})
 
 
 def build_page(p, all_pages):
@@ -518,7 +530,7 @@ def hub_ldjson(pages):
             {"@type": "ListItem", "position": 2, "name": "중국 유학 총정리", "item": url},
         ],
     }
-    return ld_block({"@context": "https://schema.org", "@graph": [page, items, faq, crumbs, organization_node()]})
+    return ld_block({"@context": "https://schema.org", "@graph": [website_node(), page, items, faq, crumbs, organization_node()]})
 
 
 def build_hub(pages):

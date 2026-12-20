@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20a",
+  "version": "2026-12-20b",
   "updated": "2026-12-20",
   "max": 8,
   "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -35,6 +35,7 @@
     {"date": "2026-12-31", "slug": "npu-grad-2027", "url": "https://cafe.daum.net/nihaoabroad/Oul2/856", "ko": "서북공업대 석·박 1차", "zh": "西北工业大学 硕博第一批", "en": "NPU graduate round 1"},
     {"date": "2026-12-31", "slug": "caa-grad-2027", "url": "https://cafe.daum.net/nihaoabroad/Oul2/869", "ko": "중국미술학원 석사 CSC 고수평", "zh": "中国美术学院 硕士 CSC 高水平", "en": "China Academy of Art master's CSC High-Level"},
     {"date": "2026-12-31", "slug": "ynu-grad-2027", "url": "https://cafe.daum.net/nihaoabroad/Oul2/873", "ko": "윈난대 CSC 고수평 학교 접수", "zh": "云南大学 CSC 高水平校内平台", "en": "Yunnan University CSC High-Level portal"},
+    {"date": "2026-12-31", "slug": "uibe-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/160", "ko": "대외경제무역대 봄 중국어 연수", "zh": "对外经济贸易大学 春季汉语进修", "en": "UIBE spring Chinese programme"},
     {"date": "2027-01-03", "slug": "jsnu-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/155", "ko": "강소사범대 봄 중국어 연수", "zh": "江苏师范大学 春季汉语", "en": "Jiangsu Normal University spring Chinese"},
     {"date": "2027-01-05", "slug": "ybu-language-2027", "url": "https://cafe.daum.net/nihaoabroad/7jVm/154", "ko": "연변대 봄 중국어 연수", "zh": "延边大学 春季汉语", "en": "Yanbian University spring Chinese"},
     {"date": "2027-01-10", "slug": "shu-language", "url": "https://cafe.daum.net/nihaoabroad/7jVm/129", "ko": "상하이대 봄 어학연수", "zh": "上海大学 春季汉语", "en": "Shanghai University spring Chinese"},
