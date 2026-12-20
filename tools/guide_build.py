@@ -161,7 +161,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="alternate" hreflang="en" href="{alt_en}">
 <link rel="alternate" hreflang="x-default" href="{alt_zh}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="{brand_name}">
+<meta property="og:site_name" content="니하오유학">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
@@ -275,6 +275,15 @@ def guide_ldjson(p, lang, title, desc_text, cat):
         "url": home,
         "logo": {"@type": "ImageObject", "url": LOGO_IMAGE, "width": 512, "height": 512},
     }
+    website = {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        "url": SITE + "/",
+        "name": "니하오유학",
+        "alternateName": ["你好留学", "Nihao Study Abroad"],
+        "inLanguage": ["ko", "zh-Hans", "en"],
+        "publisher": {"@id": ORG_ID},
+    }
     article = {
         "@type": "Article",
         "@id": url + "#article",
@@ -299,7 +308,7 @@ def guide_ldjson(p, lang, title, desc_text, cat):
             {"@type": "ListItem", "position": 3, "name": p[f"crumb_{lang}"], "item": url},
         ],
     }
-    return ld_block({"@context": "https://schema.org", "@graph": [article, crumbs]})
+    return ld_block({"@context": "https://schema.org", "@graph": [website, article, crumbs]})
 
 def ko_map():
     """한국어판(/guide/*.html)이 있는 zh·en slug 를 찾아 사이트 한국어 URL 로 잇는다.
