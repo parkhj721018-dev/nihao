@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-20 21:30 야간 동기화분 (어학연수 1편 + 조기유학 1편)
 
 - 北京大学 2027 春季学期汉语进修（一般进修生 GVS3）— 카페 7jVm/162 (12-20 21:24 공개 발행)
-- 北京德威英国国际学校(DCB) 2027-2028학년도 입학 — 카페 Oul4/252 (12-20 21:08 공개 발행)
+- 北京德威英国国际学校(DCB) 2027-2028학년도 입학 — 카페 Oul4/252 (12-20 21:08 공개 발행) → Oul4/254 (12-21 08:23 재발행, 본문 동일)
 
 근거(직접 확인 · 12-20 19:30 카페 회차에서 원문 대조한 공식 자료)
   北京大学留学生办公室 — 学期汉语进修项目
@@ -182,8 +182,8 @@ PAGES = [
     "slug": "dcb-2027",
     "cat": "course",
     "order": 43,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul4/252",
-    "checked": "2026. 12. 20",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul4/254",
+    "checked": "2026. 12. 20 / 12. 21",
     "title_zh": "北京德威英国国际学校 2027-2028 入学 — 全年滚动录取，学费 25.1 万~38.5 万元",
     "title_en": "Dulwich College Beijing 2027-2028 admissions — rolling admissions, tuition 251,000 to 385,000 RMB a year",
     "crumb_zh": "北京德威英国国际学校（2027-2028）",
@@ -332,7 +332,7 @@ PAGES = [
         {"url": "https://beijing.dulwich.org", "label_zh": "北京德威英国国际学校 — 官网（招生与学费页面）", "label_en": "Dulwich College Beijing — official website (admissions and fees pages)"},
         {"url": "https://beijing.dulwich.org", "label_zh": "北京德威英国国际学校 — LIVE ADMISSIONS GUIDE（PDF，2026-07-06，18 页）", "label_en": "Dulwich College Beijing — LIVE ADMISSIONS GUIDE (PDF, 6 July 2026, 18 pages)"},
         {"url": "https://beijing.dulwich.org", "label_zh": "北京德威英国国际学校 — 2026/2027 Tuition and Fee Information（PDF）", "label_en": "Dulwich College Beijing — 2026/2027 Tuition and Fee Information (PDF)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul4/252", "label_zh": "다음 카페 요강 글 (Oul4/252)", "label_en": "Cafe post (Oul4/252)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul4/254", "label_zh": "다음 카페 요강 글 (Oul4/254)", "label_en": "Cafe post (Oul4/254)", "kind": "cafe"},
     ],
 },
 

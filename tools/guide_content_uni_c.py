@@ -8,8 +8,8 @@ PAGES = [
     "slug": "bnu",
     "cat": "grad",
     "order": 7,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/825",
-    "checked": "2026. 11. 27 / 12. 03",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/879",
+    "checked": "2026. 11. 27 / 12. 03 / 12. 21",
     "title_zh": "北京师范大学 2027 硕士·博士招生简章（中英文授课）",
     "title_en": "Beijing Normal University 2027 Master's and Doctoral Admissions",
     "crumb_zh": "北京师范大学",
@@ -32,8 +32,10 @@ PAGES = [
         ("申请费", "600 元（不退，奖学金申请者也需缴纳）"),
         ("中文要求", "一般 HSK 5 级 195 分 · 文学院 210 分 · 国际中文教育 6 级 220 分＋HSKK 高级 65 分"),
         ("英文要求", "按项目要求提交 TOEFL iBT 或 IELTS 成绩"),
-        ("学费（硕士）", "文科 25,300 元/年 · 理工医艺 32,300 元/年"),
-        ("学制", "中文授课学术硕士 3 年 · 英文授课硕士 2 年 · 博士 3~4 年"),
+        ("学费（硕士）", "文科 25,300 元/年 · 理工医艺 32,300 元/年 · 国际中文教育 两年共 65,000 元 · 英文授课 两年共 60,000 元"),
+        ("学费（博士）", "文科 32,300 元/年 · 理工医艺 41,400 元/年 · 英文授课 三年共 98,000 元"),
+        ("学制", "中文授课学术硕士 3 年 · 英文授课学术硕士 2 年 · 专业硕士（中英文）2 年 · 国际中文教育博士 4 年 · 其他博士 3 年"),
+        ("住宿", "北京校区国际学生公寓 单人间·双人间，录取后在线预订（免住宿费奖学金生由学校统一安排）· 珠海校区凤凰书院国际学生公寓 双人间 7,500 元/学年，学校统一安排"),
         ("入学时间", "2027 年 9 月"),
     ],
     "facts_en": [
@@ -42,8 +44,10 @@ PAGES = [
         ("Application fee", "¥600, non-refundable (required of scholarship applicants too)"),
         ("Chinese requirement", "Generally HSK 5 with 195 · School of Chinese 210 · International Chinese Education HSK 6 with 220 plus HSKK Advanced 65"),
         ("English requirement", "TOEFL iBT or IELTS as each project requires"),
-        ("Tuition (master's)", "Humanities ¥25,300 / year · science, engineering, medicine, arts ¥32,300 / year"),
-        ("Duration", "Chinese-taught academic master's 3 years · English-taught master's 2 years · doctoral 3–4 years"),
+        ("Tuition (master's)", "Humanities ¥25,300 / year · science, engineering, medicine, arts ¥32,300 / year · International Chinese Education ¥65,000 for two years · English-taught ¥60,000 for two years"),
+        ("Tuition (doctoral)", "Humanities ¥32,300 / year · science, engineering, medicine, arts ¥41,400 / year · English-taught ¥98,000 for three years"),
+        ("Duration", "Chinese-taught academic master's 3 years · English-taught academic master's 2 years · professional master's (Chinese or English) 2 years · International Chinese Education doctoral 4 years · other doctoral 3 years"),
+        ("Accommodation", "Beijing campus international student apartments (single and double rooms), booked online after admission (scholarship students with free accommodation are assigned by the university) · Zhuhai campus Fenghuang College apartments, double room ¥7,500 per academic year, assigned by the university"),
         ("Start of study", "September 2027"),
     ],
     "secs_zh": [
@@ -92,6 +96,12 @@ PAGES = [
                 ["博士 · 全部专业", "英文", "—", "三年共 98,000 元"],
             ]}),
             ("p", "国际中文教育硕士与英语授课项目按总额计费。文科中文授课硕士三年总额约 75,900 元，与英文授课两年 60,000 元相比，年限与总额需要一起计算。"),
+        ]},
+        {"id": "duration", "label": "DURATION & HOUSING", "h": "学制与住宿", "body": [
+            ("p", "学习方式为全日制。**中文授课学术学位硕士 3 年，英文授课学术学位硕士 2 年；中文授课和英文授课专业学位硕士均为 2 年；国际中文教育博士 4 年，其他所有博士 3 年**（具体以专业目录为准）。"),
+            ("p", "**北京校区**：留学生公寓提供单人间、双人间等房型，录取后按留学生办公室通知在线预订；被录取为免交住宿费的奖学金生不用预订，由学校统一安排。校外住宿须在入住 24 小时内到当地公安机关办理住宿登记，并在报到时提交校外住宿申请。"),
+            ("p", "**珠海校区**：凤凰书院国际学生公寓为双人间，学校统一安排，**住宿费每人 7,500 元/学年**。"),
+            ("p", "录取者持《录取通知书》和《外国留学人员来华确认表》（JW201/202）到中国使领馆申请 **X1 签证**来华。"),
         ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "奖学金", "body": [
             ("list", [
@@ -158,6 +168,12 @@ PAGES = [
             ]}),
             ("p", "The International Chinese Education master's and the English-taught projects are priced as totals. A three-year Chinese-taught humanities master's comes to about ¥75,900, against ¥60,000 for two English-taught years — compare duration and total together."),
         ]},
+        {"id": "duration", "label": "DURATION & HOUSING", "h": "Duration and housing", "body": [
+            ("p", "Study is full-time. **A Chinese-taught academic master's takes 3 years and an English-taught academic master's 2 years; professional master's degrees in both Chinese and English take 2 years; the International Chinese Education doctorate takes 4 years and all other doctorates 3 years** (see the programme catalogue for details)."),
+            ("p", "**Beijing campus**: the international student apartments offer single and double rooms, booked online after admission as the international office instructs; scholarship students who receive free accommodation are assigned by the university and do not book. Off-campus residents must register with the local public security office within 24 hours of moving in and submit an off-campus housing application at registration."),
+            ("p", "**Zhuhai campus**: Fenghuang College international student apartments are double rooms assigned by the university, at **¥7,500 per person per academic year**."),
+            ("p", "Admitted students apply for an **X1 visa** at a Chinese embassy or consulate with the Admission Notice and the JW201/202 form."),
+        ]},
         {"id": "scholarship", "label": "SCHOLARSHIP", "h": "Scholarships", "body": [
             ("list", [
                 "Chinese Government Scholarship, including the High Level Graduate Program (Type B); CSC applicants must file by 25 January 2027.",
@@ -177,8 +193,13 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "label_zh": "北京师范大学 2027 硕博简章全文", "label_en": "Full 2027 guide for Beijing Normal University", "url": "https://cafe.daum.net/nihaoabroad/Oul2/825"},
-        {"kind": "official", "label_zh": "北师大留学生招生 admission-is.bnu.edu.cn", "label_en": "BNU international admissions — admission-is.bnu.edu.cn", "url": "https://admission-is.bnu.edu.cn"},
+        {"kind": "cafe", "label_zh": "北京师范大学 2027 硕博简章全文", "label_en": "Full 2027 guide for Beijing Normal University", "url": "https://cafe.daum.net/nihaoabroad/Oul2/879"},
+        {"kind": "official", "label_zh": "北京师范大学留学生招生网 — 2027 年外国留学生硕士/博士研究生招生简章", "label_en": "BNU international admissions — 2027 master's and doctoral prospectus", "url": "https://admission-is.bnu.edu.cn/zsxm/yjsxm/ssyjs/jz/"},
+        {"kind": "official", "label_zh": "北京师范大学留学生招生网 — 博士简章", "label_en": "BNU international admissions — doctoral prospectus", "url": "https://admission-is.bnu.edu.cn/zsxm/yjsxm/bsyjs/jz1/"},
+        {"kind": "official", "label_zh": "北京师范大学留学生招生网 — 2027 年留学生研究生项目招生简章发布及申请启动通知（2026-11-18）", "label_en": "BNU international admissions — 2027 graduate programmes application launch notice (18 November 2026)", "url": "https://admission-is.bnu.edu.cn/tzgg/8a6e6d5b53814a5e8a734a862363ba42.html"},
+        {"kind": "official", "label_zh": "北京师范大学 — 英文版硕士招生简章", "label_en": "Beijing Normal University — English master's admission brochure", "url": "https://admission-is.bnu.edu.cn/english/admissionprogram/postgraduateprogram/masterdegree/admissionbrochure2/index.html"},
+        {"kind": "official", "label_zh": "北京师范大学国际学生在线申请系统", "label_en": "BNU online application system for international students", "url": "https://international.bnu.edu.cn/"},
+        {"kind": "official", "label_zh": "北京师范大学留学生招生 admission-is.bnu.edu.cn", "label_en": "BNU international admissions — admission-is.bnu.edu.cn", "url": "https://admission-is.bnu.edu.cn"},
     ],
 },
 
