@@ -1,5 +1,5 @@
 {
- "version": "2026-12-21a",
+ "version": "2026-12-21b",
  "updated": "2026-12-21",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -252,6 +252,14 @@
    "en": "UIBE spring Chinese programme"
   },
   {
+   "date": "2026-12-31",
+   "slug": "jlu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/163",
+   "ko": "길림대 봄 중국어·중국문화 연수",
+   "zh": "吉林大学 汉语与中国文化进修",
+   "en": "Jilin University Chinese Language and Culture"
+  },
+  {
    "date": "2027-01-03",
    "slug": "jsnu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/155",
@@ -322,6 +330,14 @@
    "ko": "시안교통대 봄 중국어 연수",
    "zh": "西安交通大学 春季汉语进修",
    "en": "XJTU spring Chinese programme"
+  },
+  {
+   "date": "2027-01-15",
+   "slug": "heu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul3/1034",
+   "ko": "하얼빈공정대 2027 학부 1차",
+   "zh": "哈尔滨工程大学 2027 本科第一批",
+   "en": "Harbin Engineering University 2027 bachelor's round 1"
   },
   {
    "date": "2027-01-16",
