@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 2026-12-17 09시 동기화분 추가 2편
 
-- 北京化工大学 2027 국제학생 학부 — 카페 Oul3/984 (2026. 12. 16 23:54 공개 발행)
+- 北京化工大学 2027 국제학생 학부 — 카페 Oul3/984 (2026. 12. 16 23:54 공개 발행, 12-22 20:30 확장판 Oul3/1048 로 링크 갱신)
 - 南京大学 2027 봄 장기 중국어 연수 — 카페 7jVm/142 (2026. 12. 17 08:27 공개 발행)
 
 근거
@@ -22,8 +22,8 @@ PAGES = [
     "slug": "buct-undergrad-2027",
     "cat": "undergrad",
     "order": 65,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/984",
-    "checked": "2026. 12. 17",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1048",
+    "checked": "2026. 12. 22",
     "title_zh": "北京化工大学 2027 国际学生本科 — 英文授课 7 个专业，2027 年 6 月 30 日截止",
     "title_en": "Beijing University of Chemical Technology 2027 international bachelor's — seven programmes in English, closing 30 June 2027",
     "crumb_zh": "北京化工大学 本科（2027 年）",
@@ -177,7 +177,7 @@ PAGES = [
         {"label_zh": "北京化工大学 — 2027 国际学生本科生招生简章（PDF，2026-11）", "label_en": "BUCT — 2027 admission book for international undergraduates (PDF, November 2026)", "url": "https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-12/2027Admission%20Book%20for%20International%20PG%20Programs.pdf"},
         {"label_zh": "北京化工大学巴黎居里工程师学院 — 2027 国际学生本科生招生简章（2026-11-06）", "label_en": "BUCT Paris Curie Engineer School — 2027 international undergraduate guide (6 November 2026)", "url": "https://engineer.buct.edu.cn/2026/1118/c10611a224545/page.htm"},
         {"label_zh": "ELIC 留学中国 — 2027 年北京化工大学国际学生本科生招生简章（简章全文转载，2026-12-16）", "label_en": "ELIC Study in China — 2027 BUCT undergraduate prospectus, full-text repost (16 December 2026)", "url": "https://china.elic.com.cn/2026/12/16/2027%e5%b9%b4%e5%8c%97%e4%ba%ac%e5%8c%96%e5%b7%a5%e5%a4%a7%e5%ad%a6%e5%9b%bd%e9%99%85%e5%ad%a6%e7%94%9f%e6%9c%ac%e7%a7%91%e7%94%9f%e6%8b%9b%e7%94%9f%e7%ae%80%e7%ab%a0/"},
-        {"kind": "cafe", "label_zh": "韩语原版简章 — 北京化工大学 2027 本科", "label_en": "Daum cafe — BUCT 2027 bachelor's (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/984"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 北京化工大学 2027 本科（Oul3/1048）", "label_en": "Daum cafe — BUCT 2027 bachelor's (Korean, Oul3/1048)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1048"},
     ],
 },
 
