@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22a",
+ "version": "2026-12-22b",
  "updated": "2026-12-22",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -21,14 +21,6 @@
  "items": [
   {
    "date": "2026-12-20",
-   "slug": "tsinghua-leaders",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/931",
-   "ko": "칭화대 수학과학 선도인재 2차",
-   "zh": "清华大学 数学领军计划第二批",
-   "en": "Tsinghua Yau Leaders round 2"
-  },
-  {
-   "date": "2026-12-20",
    "slug": "ouc-language",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/150",
    "ko": "중국해양대 봄 중국어 연수",
@@ -44,12 +36,44 @@
    "en": "Tongji CSC High-Level"
   },
   {
+   "date": "2026-12-20",
+   "slug": "tsinghua-leaders",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul3/931",
+   "ko": "칭화대 수학과학 선도인재 2차",
+   "zh": "清华大学 数学领军计划第二批",
+   "en": "Tsinghua Yau Leaders round 2"
+  },
+  {
    "date": "2026-12-23",
    "slug": "bfa-acting-2027",
    "url": "https://cafe.daum.net/nihaoabroad/Oul3/988",
    "ko": "베이징영화학원 1차",
    "zh": "北京电影学院 第一批",
    "en": "Beijing Film Academy, round 1"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "cau-language",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/131",
+   "ko": "장안대 봄 어학연수",
+   "zh": "长安大学 春季汉语",
+   "en": "Chang'an University spring Chinese"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ecnu-language",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/125",
+   "ko": "화동사범대 봄 어학연수",
+   "zh": "华东师大 春季汉语",
+   "en": "ECNU spring Chinese"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "jinan-univ-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/146",
+   "ko": "지난대 화문학원 봄 중국어",
+   "zh": "暨南大学华文学院 春季中文",
+   "en": "Jinan University Chinese Language College spring Chinese"
   },
   {
    "date": "2026-12-25",
@@ -69,19 +93,11 @@
   },
   {
    "date": "2026-12-25",
-   "slug": "ecnu-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/125",
-   "ko": "화동사범대 봄 어학연수",
-   "zh": "华东师大 春季汉语",
-   "en": "ECNU spring Chinese"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "cau-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/131",
-   "ko": "장안대 봄 어학연수",
-   "zh": "长安大学 春季汉语",
-   "en": "Chang'an University spring Chinese"
+   "slug": "shandong-csc-b-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/29",
+   "ko": "중국석유대(화둥) CSC 고수평",
+   "zh": "中国石油大学（华东）CSC 高水平",
+   "en": "China University of Petroleum (East China) CSC High-Level"
   },
   {
    "date": "2026-12-25",
@@ -92,20 +108,20 @@
    "en": "Jiangsu University spring bachelor's"
   },
   {
-   "date": "2026-12-25",
-   "slug": "jinan-univ-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/146",
-   "ko": "지난대 화문학원 봄 중국어",
-   "zh": "暨南大学华文学院 春季中文",
-   "en": "Jinan University Chinese Language College spring Chinese"
+   "date": "2026-12-30",
+   "slug": "nankai-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/153",
+   "ko": "난카이대 봄 중국어 연수",
+   "zh": "南开大学 春季汉语",
+   "en": "Nankai spring Chinese"
   },
   {
-   "date": "2026-12-25",
-   "slug": "shandong-csc-b-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/29",
-   "ko": "중국석유대(화둥) CSC 고수평",
-   "zh": "中国石油大学（华东）CSC 高水平",
-   "en": "China University of Petroleum (East China) CSC High-Level"
+   "date": "2026-12-30",
+   "slug": "nuaa-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/148",
+   "ko": "남경항공항천대 봄 중국어",
+   "zh": "南京航空航天大学 春季汉语",
+   "en": "NUAA spring Chinese"
   },
   {
    "date": "2026-12-30",
@@ -124,44 +140,12 @@
    "en": "Xiamen University spring Chinese"
   },
   {
-   "date": "2026-12-30",
-   "slug": "nuaa-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/148",
-   "ko": "남경항공항천대 봄 중국어",
-   "zh": "南京航空航天大学 春季汉语",
-   "en": "NUAA spring Chinese"
-  },
-  {
-   "date": "2026-12-30",
-   "slug": "nankai-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/153",
-   "ko": "난카이대 봄 중국어 연수",
-   "zh": "南开大学 春季汉语",
-   "en": "Nankai spring Chinese"
-  },
-  {
    "date": "2026-12-31",
-   "slug": "ynu-yunnan-scholarship-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/13",
-   "ko": "윈난대 윈난성 정부장학금",
-   "zh": "云南大学 云南省政府奖学金",
-   "en": "Yunnan Provincial Scholarship at Yunnan University"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "tju-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/143",
-   "ko": "천진대 봄 중국어 연수",
-   "zh": "天津大学 春季汉语",
-   "en": "Tianjin University spring Chinese"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "hust-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/124",
-   "ko": "화중과기대 봄 어학연수",
-   "zh": "华中科技大学 汉语进修",
-   "en": "HUST spring Chinese"
+   "slug": "caa-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul2/869",
+   "ko": "중국미술학원 석사 CSC 고수평",
+   "zh": "中国美术学院 硕士 CSC 高水平",
+   "en": "China Academy of Art master's CSC High-Level"
   },
   {
    "date": "2026-12-31",
@@ -181,35 +165,11 @@
   },
   {
    "date": "2026-12-31",
-   "slug": "npu-undergrad",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/970",
-   "ko": "서북공업대 본과 1차",
-   "zh": "西北工业大学 本科第一批",
-   "en": "NPU bachelor's round 1"
-  },
-  {
-   "date": "2026-12-31",
    "slug": "cnu-spring-2027",
    "url": "https://cafe.daum.net/nihaoabroad/Oul3/1021",
    "ko": "수도사범대 봄학기 학부·연수",
    "zh": "首都师范大学 春季本科·进修",
    "en": "Capital Normal University spring bachelor's and course"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "tjfsu-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/144",
-   "ko": "천진외국어대 봄 중국어",
-   "zh": "天津外国语大学 春季汉语",
-   "en": "TFSU spring Chinese"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "scnu-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/145",
-   "ko": "화남사범대 봄 중국어",
-   "zh": "华南师范大学 春季汉语",
-   "en": "South China Normal spring Chinese"
   },
   {
    "date": "2026-12-31",
@@ -221,35 +181,11 @@
   },
   {
    "date": "2026-12-31",
-   "slug": "npu-grad-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul2/856",
-   "ko": "서북공업대 석·박 1차",
-   "zh": "西北工业大学 硕博第一批",
-   "en": "NPU graduate round 1"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "caa-grad-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul2/869",
-   "ko": "중국미술학원 석사 CSC 고수평",
-   "zh": "中国美术学院 硕士 CSC 高水平",
-   "en": "China Academy of Art master's CSC High-Level"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "ynu-grad-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul2/873",
-   "ko": "윈난대 CSC 고수평 학교 접수",
-   "zh": "云南大学 CSC 高水平校内平台",
-   "en": "Yunnan University CSC High-Level portal"
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "uibe-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/160",
-   "ko": "대외경제무역대 봄 중국어 연수",
-   "zh": "对外经济贸易大学 春季汉语进修",
-   "en": "UIBE spring Chinese programme"
+   "slug": "hust-language",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/124",
+   "ko": "화중과기대 봄 어학연수",
+   "zh": "华中科技大学 汉语进修",
+   "en": "HUST spring Chinese"
   },
   {
    "date": "2026-12-31",
@@ -261,11 +197,83 @@
   },
   {
    "date": "2026-12-31",
+   "slug": "npu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul2/856",
+   "ko": "서북공업대 석·박 1차",
+   "zh": "西北工业大学 硕博第一批",
+   "en": "NPU graduate round 1"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "npu-undergrad",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul3/970",
+   "ko": "서북공업대 본과 1차",
+   "zh": "西北工业大学 本科第一批",
+   "en": "NPU bachelor's round 1"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "scnu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/145",
+   "ko": "화남사범대 봄 중국어",
+   "zh": "华南师范大学 春季汉语",
+   "en": "South China Normal spring Chinese"
+  },
+  {
+   "date": "2026-12-31",
    "slug": "sisu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/165",
    "ko": "상하이외대 2027 봄 중국어 연수",
    "zh": "上海外国语大学 2027 春季汉语进修",
    "en": "SISU 2027 spring Chinese programme"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "tjfsu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/144",
+   "ko": "천진외국어대 봄 중국어",
+   "zh": "天津外国语大学 春季汉语",
+   "en": "TFSU spring Chinese"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "tju-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/143",
+   "ko": "천진대 봄 중국어 연수",
+   "zh": "天津大学 春季汉语",
+   "en": "Tianjin University spring Chinese"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "uibe-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/160",
+   "ko": "대외경제무역대 봄 중국어 연수",
+   "zh": "对外经济贸易大学 春季汉语进修",
+   "en": "UIBE spring Chinese programme"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "ynu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul2/873",
+   "ko": "윈난대 CSC 고수평 학교 접수",
+   "zh": "云南大学 CSC 高水平校内平台",
+   "en": "Yunnan University CSC High-Level portal"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "ynu-yunnan-scholarship-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/13",
+   "ko": "윈난대 윈난성 정부장학금",
+   "zh": "云南大学 云南省政府奖学金",
+   "en": "Yunnan Provincial Scholarship at Yunnan University"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "zhejiang-csc-b-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/37",
+   "ko": "저장성 4개 대학 CSC 고수평 (저장대 12월 31일)",
+   "zh": "浙江 4 校 CSC 高水平（浙江大学 12 月 31 日）",
+   "en": "Zhejiang four universities CSC High-Level"
   },
   {
    "date": "2027-01-01",
@@ -309,14 +317,6 @@
   },
   {
    "date": "2027-01-10",
-   "slug": "shu-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/129",
-   "ko": "상하이대 봄 어학연수",
-   "zh": "上海大学 春季汉语",
-   "en": "Shanghai University spring Chinese"
-  },
-  {
-   "date": "2027-01-10",
    "slug": "buaa-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/157",
    "ko": "북경항공항천대 봄 중국어 연수",
@@ -332,20 +332,20 @@
    "en": "HUST 2027 Chinese Language Foundation (spring)"
   },
   {
-   "date": "2027-01-15",
-   "slug": "zjut-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/138",
-   "ko": "저장공업대 3월 중국어 연수",
-   "zh": "浙江工业大学 3 月汉语进修",
-   "en": "ZJUT March Chinese course"
+   "date": "2027-01-10",
+   "slug": "shu-language",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/129",
+   "ko": "상하이대 봄 어학연수",
+   "zh": "上海大学 春季汉语",
+   "en": "Shanghai University spring Chinese"
   },
   {
    "date": "2027-01-15",
-   "slug": "ruc-cpc-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul2/853",
-   "ko": "인민대 CPC 영어석사 1차",
-   "zh": "中国人民大学 CPC 英文硕士第一批",
-   "en": "Renmin CPC English MA round 1"
+   "slug": "csu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/168",
+   "ko": "중남대 2027 봄 중국어 연수",
+   "zh": "中南大学 2027 春季汉语进修",
+   "en": "Central South University 2027 spring Chinese"
   },
   {
    "date": "2027-01-15",
@@ -354,6 +354,22 @@
    "ko": "중국전매대 봄 중국어 연수",
    "zh": "中国传媒大学 春季汉语",
    "en": "CUC spring Chinese"
+  },
+  {
+   "date": "2027-01-15",
+   "slug": "heu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul3/1034",
+   "ko": "하얼빈공정대 2027 학부 1차",
+   "zh": "哈尔滨工程大学 2027 本科第一批",
+   "en": "Harbin Engineering University 2027 bachelor's round 1"
+  },
+  {
+   "date": "2027-01-15",
+   "slug": "ruc-cpc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul2/853",
+   "ko": "인민대 CPC 영어석사 1차",
+   "zh": "中国人民大学 CPC 英文硕士第一批",
+   "en": "Renmin CPC English MA round 1"
   },
   {
    "date": "2027-01-15",
@@ -373,11 +389,11 @@
   },
   {
    "date": "2027-01-15",
-   "slug": "heu-undergrad-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/1034",
-   "ko": "하얼빈공정대 2027 학부 1차",
-   "zh": "哈尔滨工程大学 2027 本科第一批",
-   "en": "Harbin Engineering University 2027 bachelor's round 1"
+   "slug": "zjut-language",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/138",
+   "ko": "저장공업대 3월 중국어 연수",
+   "zh": "浙江工业大学 3 月汉语进修",
+   "en": "ZJUT March Chinese course"
   },
   {
    "date": "2027-01-16",
