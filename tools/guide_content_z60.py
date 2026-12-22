@@ -1542,6 +1542,7 @@ PAGES = [
         ]},
     ],
     "sources": [
+        {"url": "https://ic.ustc.edu.cn/", "label_zh": "中国科学技术大学国际学院 — 2027 国际学生招生（中国政府奖学金高水平研究生）", "label_en": "USTC International College — 2027 international admissions (Chinese Government Scholarship High-Level Graduate Programme)"},
         {"url": "https://gjy.ahmu.edu.cn/2026/1130/c6038a207516/page.htm", "label_zh": "安徽医科大学 — 安徽医科大学 2027/2028 学年高水平研究生项目招生简章（2026-11-30）", "label_en": "Anhui Medical University — 2027/2028 High-Level Graduate Programme brochure (30 November 2026)"},
         {"url": "https://iec.hfut.edu.cn/2026/1104/c11677a324299/page.htm", "label_zh": "合肥工业大学国际教育学院 — 2027 年合肥工业大学中国政府奖学金（B 类）「高水平研究生」项目招生简章（2026-11-04）", "label_en": "HFUT School of International Education — 2027 CGS (Type B) High-Level Graduate Programme brochure (4 November 2026)"},
         {"url": "https://sie.ahu.edu.cn/_upload/article/files/37/e5/c758d1c04c1b9f8bed8385aec3bd/8f645b78-fba5-4907-b5d4-958842af660e.pdf", "label_zh": "安徽大学 — 2027-2028 学年中国政府奖学金高水平研究生项目招生简章（PDF）", "label_en": "Anhui University — 2027-2028 CGS High-Level Graduate Programme brochure (PDF)"},
