@@ -151,7 +151,7 @@ PAGES = [
         {"id": "school", "label": "SCHOOL", "h": "无锡的 211·双一流，食品科学与工程世界第一", "body": [
             ("p", "江南大学在江苏无锡，教育部直属，国家「211 工程」重点建设高校和「双一流」建设高校。校史从 1902 年三江师范学堂算起，1958 年南京工学院食品工业系整建制东迁无锡成立无锡轻工业学院，2001 年与江南学院、无锡教育学院合并组建江南大学，2003 年东华大学无锡校区并入。"),
             ("p", "轻工技术与工程、食品科学与工程两个学科入选国家「双一流」建设学科。2026 软科世界一流学科排名里，食品科学与工程连续 8 年世界第一，纺织科学与工程世界第二，生物工程世界第五。"),
-            ("note", "研究生在蠡湖校区（无锡市滨湖区蠡湖大道 1800 号）一带；具体上课校区按学院确认。"),
+            ("note", "具体上课校区按学院确认；江南大学国际交流合作处位于无锡市滨湖区蠡湖大道 1800 号。"),
         ]},
     ],
     "secs_en": [
@@ -230,7 +230,7 @@ PAGES = [
         {"id": "school", "label": "SCHOOL", "h": "A 211 Double First-Class university in Wuxi, world No. 1 in food science", "body": [
             ("p", "Jiangnan University sits in Wuxi, Jiangsu, under the Ministry of Education, and is a national Project 211 and Double First-Class university. Its history runs from Sanjiang Normal College in 1902; in 1958 the food engineering department of Nanjing Institute of Technology moved wholesale to Wuxi as the Wuxi Institute of Light Industry; in 2001 it merged with Jiangnan College and Wuxi Education College to form Jiangnan University, and in 2003 Donghua University's Wuxi campus joined."),
             ("p", "Light Industry Technology and Engineering and Food Science and Engineering are national Double First-Class disciplines. In ShanghaiRanking's 2026 Global Ranking of Academic Subjects, Food Science and Engineering is world No. 1 for the eighth year running, Textile Science and Engineering world No. 2 and Biological Engineering world No. 5."),
-            ("note", "Graduate teaching is centred on the Lihu campus (1800 Lihu Avenue, Binhu District, Wuxi); confirm the teaching campus with the school."),
+            ("note", "Confirm the teaching campus with the school; Jiangnan University's international office is at 1800 Lihu Avenue, Binhu District, Wuxi."),
         ]},
     ],
     "sources": [
@@ -271,7 +271,7 @@ PAGES = [
     "facts_zh": [
         ("学校", "**上海大学（Shanghai University, SHU）** · 上海市属 · 教育部与上海市人民政府共建 · 国家 **211 工程** · 国家 **双一流** · 前身 1922 年上海大学，1994 年 5 月由上海工业大学、上海科学技术大学、原上海大学、上海科技高等专科学校合并组建 · 宝山·延长·嘉定校区 · 在校生 4 万余人、国际学生 3,416 名（146 个国家）· 2026 ARWU 301-400 位、2027 US News 279 位 · 14 个学科进入 ESI 全球前 1%"),
         ("招生层次与学制", "**国际学生硕士（2~3 年）· 博士（3~4 年）** · 2027 年秋季入学（8 月底~9 月初）· 报到 **2027-09-06（暂定）** · 中文授课 + 英文授课 · 在线申请 **apply.shu.edu.cn**"),
-        ("申请时间与方式", "**2026-11-30 ~ 2027-06-30** · 申请费 **500 元**（一经缴纳不退；未缴费不进入审核流程）· 每名申请人按专业目录报 1 个专业"),
+        ("申请时间与方式", "**2026-11-30 ~ 2027-06-30** · 申请费 **500 元**（一经缴纳不退；未缴费不进入审核流程）"),
         ("申请资格", "**非中国籍、持有效普通护照、身心健康** · **硕士：学士学位或同等学力，相关专业背景，GPA 2.5 以上（4 分制）** · **博士：硕士学位或同等学力，相关专业背景，GPA 3.0 以上（4 分制），有相关学术成果** · 应届生可交预毕业证明（2027-07-31 前毕业）· 艺术类需专业背景和作品集"),
         ("语言要求", "**中文授课：新 HSK 5 级 180 分以上（理工、经管、艺术类）· 210 分以上（人文社科类）**（2 年内成绩；汉语母语或汉语授课学位可免） · **英文授课：IELTS 6.5 · TOEFL 90（接受 MyBest、Essentials）· Duolingo 120 · GRE 320 · GMAT 550 · CAE / CPE 180 · NTS GAT / HAT 70%（巴基斯坦）**（英语母语或英语授课学位可免） · 外国语言文学专业另需 **HSK 3 级 180 分**以上"),
         ("导师与申请材料（15 项）", "**在线选择导师并获审核通过**（硕士免选：经济学院·管理学院·MBA 中心·国际教育学院·悉尼工商学院；博士免选：经济学院·管理学院）· 护照 · 蓝底证件照 295×413（100K 以内）· 自我介绍与学习计划视频（50MB 以内）· 最高学历证书 · 完整成绩单 · 语言成绩 · 推荐信 2 封（2026 年 9 月以后日期）· 导师审核 · 研究计划（800 字以上，艺术·戏剧影视 2,000 字以上）· 无犯罪记录 · 经济担保证明 · 外国人体格检查表（2026 年 9 月以后）· 作品集 / 论文 · 荣誉证书"),
