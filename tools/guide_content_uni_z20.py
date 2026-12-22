@@ -196,7 +196,7 @@ PAGES = [
         {"label_zh": "上海交通大学医学院留学生教育中心 — 2027 国际本科生中文授课项目招生简章（2026-12-15）", "label_en": "SJTU School of Medicine, International Student Education Centre — 2027 international bachelor's programmes taught in Chinese (15 December 2026)", "url": "https://www.shsmu.edu.cn/iso/info/1034/1664.htm"},
         {"label_zh": "上海交通大学医学院 — 医学院简介", "label_en": "SJTU School of Medicine — school profile", "url": "https://www.shsmu.edu.cn/xygk/xyjj.htm"},
         {"label_zh": "上海交通大学医学院 — 医学院沿革", "label_en": "SJTU School of Medicine — history", "url": "https://www.shsmu.edu.cn/xygk/fzlc/xyyg.htm"},
-        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 上海交通大学医学院 2027 本科（2026-12-22 재발행 Oul3/1047）", "label_en": "Daum cafe — SJTU School of Medicine 2027 bachelor's (republished 22 December 2026, Oul3/1047)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1047"},
+        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 上海交通大学医学院 2027 本科（2026-12-22 重发 Oul3/1047）", "label_en": "Daum cafe — SJTU School of Medicine 2027 bachelor's (republished 22 December 2026, Oul3/1047)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1047"},
     ],
 },
 

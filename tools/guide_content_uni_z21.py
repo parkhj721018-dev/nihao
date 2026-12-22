@@ -514,7 +514,7 @@ PAGES = [
     "sources": [
         {"label_zh": "东南大学海外教育学院 — 2027 年东南大学国际学生（本科生）招生简章（2026-10-10）", "label_en": "Southeast University, College of International Education — 2027 international undergraduate prospectus (10 October 2026)", "url": "https://cis.seu.edu.cn/2025/1125/c14298a546679/page.htm"},
         {"label_zh": "ELIC 留学中国 — 2027 年东南大学国际学生本科生招生简章（简章全文转载，2026-11-02）", "label_en": "ELIC Study in China — 2027 Southeast University undergraduate prospectus, full-text repost (2 November 2026)", "url": "https://china.elic.com.cn/2026/11/02/2027%e5%b9%b4%e4%b8%9c%e5%8d%97%e5%a4%a7%e5%ad%a6%e5%9b%bd%e9%99%85%e5%ad%a6%e7%94%9f%e6%9c%ac%e7%a7%91%e7%94%9f%e6%8b%9b%e7%94%9f%e7%ae%80%e7%ab%a0/"},
-        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 东南大学 2027 本科（2026-12-22 재발행 Oul3/1046）", "label_en": "Daum cafe — Southeast University 2027 bachelor's (republished 22 December 2026, Oul3/1046)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1046"},
+        {"kind": "cafe", "label_zh": "다음 카페 요강 글 — 东南大学 2027 本科（2026-12-22 重发 Oul3/1046）", "label_en": "Daum cafe — Southeast University 2027 bachelor's (republished 22 December 2026, Oul3/1046)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1046"},
     ],
 },
 
