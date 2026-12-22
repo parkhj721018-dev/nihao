@@ -1,6 +1,6 @@
 {
- "version": "2026-12-21c",
- "updated": "2026-12-21",
+ "version": "2026-12-22a",
+ "updated": "2026-12-22",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -260,6 +260,22 @@
    "en": "Jilin University Chinese Language and Culture"
   },
   {
+   "date": "2026-12-31",
+   "slug": "sisu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/165",
+   "ko": "상하이외대 2027 봄 중국어 연수",
+   "zh": "上海外国语大学 2027 春季汉语进修",
+   "en": "SISU 2027 spring Chinese programme"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "swjtu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/167",
+   "ko": "서남교통대 2027 봄 중국어 연수",
+   "zh": "西南交通大学 2027 春季汉语",
+   "en": "SWJTU 2027 spring Chinese programme"
+  },
+  {
    "date": "2027-01-03",
    "slug": "jsnu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/155",
@@ -274,6 +290,14 @@
    "ko": "연변대 봄 중국어 연수",
    "zh": "延边大学 春季汉语",
    "en": "Yanbian University spring Chinese"
+  },
+  {
+   "date": "2027-01-08",
+   "slug": "fujian-csc-b-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/36",
+   "ko": "복건성 5개 대학 CSC 고수평 (복건사범 1월 8일)",
+   "zh": "福建 5 校 CSC 高水平（福建师范 1 月 8 日）",
+   "en": "Fujian five universities CSC High-Level"
   },
   {
    "date": "2027-01-09",
@@ -298,6 +322,14 @@
    "ko": "북경항공항천대 봄 중국어 연수",
    "zh": "北京航空航天大学 春季汉语",
    "en": "Beihang University spring Chinese"
+  },
+  {
+   "date": "2027-01-10",
+   "slug": "hust-foundation-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/166",
+   "ko": "화중과기대 2027 한어예과 (봄)",
+   "zh": "华中科技大学 2027 汉语预科（春季）",
+   "en": "HUST 2027 Chinese Language Foundation (spring)"
   },
   {
    "date": "2027-01-15",
