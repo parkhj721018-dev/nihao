@@ -398,7 +398,7 @@ PAGES = [
     ],
     "sources": [
         {"label": "2027 베이징 조기유학(중·고교) 입학요강 총정리", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/236"},
-        {"label": "칭화부중 도향호학교 2027-2028 외국 국적 입학요강", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/246"},
+        {"label": "베이징 도향호학교 2027-2028 외국 국적 입학요강", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/246"},
         {"label": "베이징 회문중학 국제부 유학생반 2027 입학요강", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/247"},
         {"label": "상하이 송경령학교 국제부 2027-2028 입학요강", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/245"},
         {"label": "칭화대부속중학교 국제부(THIS) 입학요강", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/244"},

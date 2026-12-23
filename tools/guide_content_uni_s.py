@@ -3,7 +3,7 @@
 
 - 厦门大学 2027 临床医学 MBBS (카페 Oul3/940)
 - 北京大学医学部 2027 预科班 (카페 7jVm/127)
-- 清华附中稻香湖学校 (THISDL) 2027-2028 (카페 Oul4/246)
+- 北京市海淀区稻香湖学校 (THISDL) 2027-2028 (카페 Oul4/246)
 """
 
 PAGES = [
@@ -398,27 +398,27 @@ PAGES = [
     ],
 },
 
-# ────────────────────────────────────────────── 清华附中稻香湖学校
+# ────────────────────────────────────────────── 北京市海淀区稻香湖学校（THISDL）
 {
     "slug": "thisdl",
     "cat": "course",
     "order": 8,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul4/246",
-    "checked": "2026. 12. 11",
-    "title_zh": "清华附中稻香湖学校（THISDL）2027-2028 国际学生招生（全年滚动 · 学费 17 万~24 万元）",
-    "title_en": "Tsinghua International School Daoxiang Lake (THISDL) 2027-28 admissions (rolling; ¥170,000–240,000 a year)",
-    "crumb_zh": "清华附中稻香湖学校",
-    "crumb_en": "Tsinghua International School Daoxiang Lake",
+    "checked": "2026. 12. 23",
+    "title_zh": "北京市海淀区稻香湖学校（THISDL）2027-2028 国际学生招生（全年滚动 · 学费 17 万~24 万元）",
+    "title_en": "Tsinghsiang International School Daoxiang Lake (THISDL) 2027-28 admissions (rolling; ¥170,000–240,000 a year)",
+    "crumb_zh": "北京市海淀区稻香湖学校",
+    "crumb_en": "Tsinghsiang International School Daoxiang Lake",
     "eyebrow_zh": "2027-2028 / G1~G11 · 全年滚动 · 每月评估",
     "eyebrow_en": "2027-28 / GRADES 1–11 / ROLLING / MONTHLY ASSESSMENT",
-    "h1_zh": "清华附中稻香湖学校",
-    "h1_en": "Tsinghua International School Daoxiang Lake",
-    "sub_zh": "北京海淀 · K-12 · 外籍国际部 G1~G11 · AP·A-Level · 英语授课",
-    "sub_en": "Haidian, Beijing · K-12 · international division Grades 1–11 · AP and A-Level · English-taught",
-    "desc_zh": "清华附中稻香湖学校（THISDL）2027-2028 学年招收外国国籍学生：G1~G11 全年滚动招生，每月评估，学期中可插班；学费标准 24 万~28 万元、优惠后 17 万~24 万元，申请费 2,000 元，住宿 4 万或 6 万元；评估以 MAP、英语写作与家庭面谈为主，不要求中文，也不要求 HSK。",
-    "desc_en": "THISDL admits foreign-national students for 2027-28 in Grades 1–11 on a rolling basis, with monthly assessments and mid-year transfers possible. Standard tuition is ¥240,000–280,000 and discounted tuition ¥170,000–240,000, plus a ¥2,000 application fee and boarding at ¥40,000 or ¥60,000. Assessment uses MAP, English writing and a family interview; no Chinese or HSK is required.",
-    "lead_zh": "这所学校适合“中文零基础、想走英语国际课程”的学生：入学评估用英语进行，中文从对外汉语班的基础课开始。和清华附中国际部（THIS）名字相近，但校区、招生年级和学费都不同，申请前要先确认是哪一所。",
-    "lead_en": "This school suits students with no Chinese who want an English international curriculum: assessment is in English and Chinese starts from beginner classes. Its name is close to Tsinghua International School (THIS), but the campus, grades and fees differ, so confirm which one is meant before applying.",
+    "h1_zh": "北京市海淀区稻香湖学校",
+    "h1_en": "Tsinghsiang International School Daoxiang Lake",
+    "sub_zh": "北京海淀 · K-12 · 外籍国际部 G1~G11 · AP·A-Level · 英语授课 · 简称 THISDL",
+    "sub_en": "Haidian, Beijing · K-12 · international division Grades 1–11 · AP and A-Level · English-taught · THISDL",
+    "desc_zh": "北京市海淀区稻香湖学校（THISDL，英文名 Tsinghsiang International School Daoxiang Lake）2027-2028 学年招收外国国籍学生：G1~G11 全年滚动招生，每月评估，学期中可插班；学费标准 24 万~28 万元、优惠后 17 万~24 万元，申请费 2,000 元，住宿 4 万或 6 万元；评估以 MAP、英语写作与家庭面谈为主，不要求中文，也不要求 HSK。",
+    "desc_en": "THISDL (Tsinghsiang International School Daoxiang Lake, 北京市海淀区稻香湖学校) admits foreign-national students for 2027-28 in Grades 1–11 on a rolling basis, with monthly assessments and mid-year transfers possible. Standard tuition is ¥240,000–280,000 and discounted tuition ¥170,000–240,000, plus a ¥2,000 application fee and boarding at ¥40,000 or ¥60,000. Assessment uses MAP, English writing and a family interview; no Chinese or HSK is required.",
+    "lead_zh": "这所学校适合“中文零基础、想走英语国际课程”的学生：入学评估用英语进行，中文从对外汉语班的基础课开始。学校 2020 年由清华附中与海淀区教委合办，2024 年政策调整后清华附中不再直接承办（不再直营）；2025 年 3 月按政策调整校名，现名北京市海淀区稻香湖学校（简称“清香”），英文名 Tsinghsiang International School Daoxiang Lake，THISDL 简称和网址不变。简称和清华附中国际部（THIS）相近，但校区、招生年级和学费都不同，申请前要先确认是哪一所。",
+    "lead_en": "This school suits students with no Chinese who want an English international curriculum: assessment is in English and Chinese starts from beginner classes. It was founded in 2020 by Tsinghua University High School and the Haidian District Education Bureau, but Tsinghua University High School relinquished direct administration in 2024 under a change in government policy. In March 2025 the school adjusted its name: it is now 北京市海淀区稻香湖学校, its English name is Tsinghsiang International School Daoxiang Lake, and the THISDL abbreviation and web address stay the same. The abbreviation is close to Tsinghua International School (THIS), but the campus, grades and fees differ, so confirm which one is meant before applying.",
     "tags_zh": ["G1~G11 · 全年滚动 · 每月评估", "学费优惠后 17 万~24 万元", "英语评估 · 无需 HSK"],
     "tags_en": ["Grades 1–11, rolling, monthly assessment", "Discounted tuition ¥170,000–240,000", "Assessed in English; no HSK"],
     "facts_zh": [
@@ -447,7 +447,7 @@ PAGES = [
     ],
     "secs_zh": [
         {"id": "overview", "label": "OVERVIEW", "h": "学校与学部", "body": [
-            ("p", "学校 2020 年在海淀区开办，是 K-12 民办非营利学校，占地 145 亩，建筑面积 16.2 万平方米，学生约 1,900 人、教职工约 400 人，师生比 1:4，90% 教师有硕士学历、90% 有海外背景。"),
+            ("p", "学校 2020 年在海淀区开办，是 K-12 民办非营利学校，占地 145 亩，建筑面积 16.2 万平方米，学生约 1,900 人、教职工约 400 人，师生比 1:4，90% 教师有硕士学历、90% 有海外背景。学校由清华附中与海淀区教委于 2020 年合办，2024 年政策调整后清华附中不再直接承办；2025 年 3 月按政策调整校名，现名北京市海淀区稻香湖学校，英文名 Tsinghsiang International School Daoxiang Lake，THISDL 简称和网址不变。"),
             ("table", {"head": ["学部", "年级与方向"], "rows": [
                 ["外籍国际部", "G1~G11 · 外国国籍学生 · 海外升学"],
                 ["双语国际部", "G1~G11 · G1~G6 国内与国际并行，G7 起海外升学"],
@@ -506,7 +506,7 @@ PAGES = [
     ],
     "secs_en": [
         {"id": "overview", "label": "OVERVIEW", "h": "School and divisions", "body": [
-            ("p", "The school opened in Haidian in 2020 as a non-profit K-12 school on a 145-mu site with 162,000 square metres of buildings, about 1,900 students and 400 staff, a 1:4 teacher ratio, and 90% of teachers holding master's degrees and 90% with overseas backgrounds."),
+            ("p", "The school opened in Haidian in 2020 as a non-profit K-12 school on a 145-mu site with 162,000 square metres of buildings, about 1,900 students and 400 staff, a 1:4 teacher ratio, and 90% of teachers holding master's degrees and 90% with overseas backgrounds. It was founded by Tsinghua University High School and the Haidian District Education Bureau; Tsinghua University High School relinquished direct administration in 2024, and in March 2025 the school adjusted its name to 北京市海淀区稻香湖学校, English name Tsinghsiang International School Daoxiang Lake, with the THISDL abbreviation and web address unchanged."),
             ("table", {"head": ["Division", "Grades and direction"], "rows": [
                 ["International division", "Grades 1–11 for foreign nationals; overseas university entry"],
                 ["Bilingual international division", "Grades 1–11; domestic and international in Grades 1–6, overseas from Grade 7"],
@@ -565,7 +565,8 @@ PAGES = [
     ],
     "sources": [
         {"kind": "cafe", "label_zh": "2027-2028 THISDL 招生简章（韩语版）", "label_en": "2027-28 THISDL guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul4/246"},
-        {"kind": "official", "label_zh": "清华附中稻香湖学校", "label_en": "Tsinghua International School Daoxiang Lake", "url": "https://www.thisdl.cn/"},
+        {"kind": "official", "label_zh": "北京市海淀区稻香湖学校（THISDL）", "label_en": "Tsinghsiang International School Daoxiang Lake (THISDL)", "url": "https://www.thisdl.edu.cn/"},
+        {"kind": "official", "label_zh": "学校公告 — 清华附中不再直接承办及校名调整说明", "label_en": "School announcement — Tsinghua University High School relinquished direct administration and the name change", "url": "https://www.thisdl.edu.cn/enSchool_Announcement.html"},
     ],
 },
 
