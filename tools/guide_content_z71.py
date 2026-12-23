@@ -1,0 +1,591 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-23 21시 동기화분 (2/2)
+
+- 南昌大学 2027-2028 学年中国政府奖学金「高水平研究生」项目 — 카페 V6Iw/50 (12-23 19:30 공개 발행)
+- 武汉理工大学 2027 年中国政府奖学金「高水平研究生」项目 — 카페 V6Iw/51 (12-23 21:00 공개 발행)
+- 东北林业大学 2027 年国际学生本科 — 카페 Oul3/1056 (12-23 19:59 공개 발행)
+
+근거(공식 1차)
+  南昌大学国际教育学院 — 关于申请南昌大学2027—2028学年中国政府奖学金“高水平研究生”项目的通知
+    https://iec.ncu.edu.cn/info/1691/22826.htm (2026-11-05)
+  南昌大学 — 学校简介 https://www.ncu.edu.cn/xxgk/xxjj.htm (데이터 2026-09 기준)
+
+  武汉理工大学留学生管理服务中心 — 2027年武汉理工大学中国政府奖学金“高水平研究生”项目申请指南
+    http://isc.whut.edu.cn/zslq/jxjzn/202612/t20261210_1440314.shtml (2026-12-10)
+    English: https://sie.whut.edu.cn/english/sch/ch/202611/t20261105_1426832.shtml (2026-11-05)
+  武汉理工大学 — 学校简介 http://www.whut.edu.cn/xuexiaogaikuang/xxjj/ (데이터 2026-06 기준)
+
+  东北林业大学国际交流学院 — 本科生项目 https://siee.nefu.edu.cn/jjy/bksxm.htm
+    English: https://siee.nefu.edu.cn/English/Programs/Bachelor.htm
+  东北林业大学 — 学校简介 https://www.nefu.edu.cn/xxgk/xxjj.htm
+
+원문에 있는 값만 실었고, 학교 직통 연락처(전화·메일)는 넣지 않았다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────────────────────── 南昌大学 2027-2028 中国政府奖学金 高水平研究生
+{
+    "slug": "ncu-csc-2027",
+    "cat": "scholarship",
+    "order": 50,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/50",
+    "checked": "2026. 12. 23",
+    "title_zh": "南昌大学 2027-2028 学年中国政府奖学金「高水平研究生」项目 — 机构代码 10403，2027 年 3 月 1 日截止，所有专业均可申请，中文授课 HSK 4 级，硕士 35·博士 40 周岁以下",
+    "title_en": "Nanchang University 2027-2028 Chinese Government Scholarship High-Level Graduate Programme — agency code 10403, closing 1 March 2027, all programmes open, HSK 4 for Chinese-taught programmes, master's under 35 and PhD generally under 40",
+    "crumb_zh": "南昌大学 CSC 高水平研究生（2027-2028）",
+    "crumb_en": "Nanchang University — CSC High-Level Graduate Programme (2027-2028)",
+    "eyebrow_zh": "江西南昌 · 1921 年江西公立医学专门学校 · 国家双一流建设高校 · 教育部与江西省部省合建 · 江西省一流大学整体建设高校 / 2027-2028 学年中国政府奖学金「高水平研究生」项目 · 硕士 · 博士 / 2027-03-01 截止 · 机构代码 10403 · 申请类型 B 类 / 非中国籍 · 硕士 35 周岁·博士一般 40 周岁以下 · 中文授课 HSK 4 级 / 所有专业均可申请 · 先南昌大学来华留学生在线申请平台 apply.ncu.edu.cn，获推荐后再在 CSC 系统申请 / 前湖·青山湖·东湖三校区 · 42 个教学单位",
+    "eyebrow_en": "NANCHANG, JIANGXI · JIANGXI PROVINCIAL MEDICAL COLLEGE 1921 · NATIONAL DOUBLE FIRST-CLASS UNIVERSITY · CO-BUILT BY THE MINISTRY OF EDUCATION AND JIANGXI PROVINCE · JIANGXI PROVINCIAL FIRST-CLASS UNIVERSITY / 2027-2028 CHINESE GOVERNMENT SCHOLARSHIP HIGH-LEVEL GRADUATE PROGRAMME · MASTER'S · PHD / CLOSES 1 MARCH 2027 · AGENCY CODE 10403 · APPLICATION TYPE B / NON-CHINESE NATIONAL · MASTER'S UNDER 35 · PHD GENERALLY UNDER 40 · CHINESE-TAUGHT HSK 4 / ALL PROGRAMMES OPEN · APPLY FIRST ON THE NCU INTERNATIONAL STUDENT PLATFORM apply.ncu.edu.cn, THEN IN THE CSC SYSTEM AFTER NOMINATION / QIANHU, QINGSHANHU AND DONGHU CAMPUSES · 42 TEACHING UNITS",
+    "h1_zh": "南昌大学 2027-2028 学年中国政府奖学金「高水平研究生」项目",
+    "h1_en": "Nanchang University: 2027-2028 Chinese Government Scholarship High-Level Graduate Programme",
+    "sub_zh": "南昌 · 1921 年 · 部省合建 · 前湖·青山湖·东湖 · 3 月 1 日截止 · 机构代码 10403 · 所有专业 · HSK 4 级 · 硕士 35·博士 40 周岁以下 · 先学校平台，后 CSC 系统",
+    "sub_en": "Nanchang · 1921 · co-built by ministry and province · Qianhu, Qingshanhu and Donghu campuses · closes 1 March 2027 · agency code 10403 · all programmes · HSK 4 · master's under 35, PhD generally under 40 · university platform first, then CSC system",
+    "desc_zh": "南昌大学 2027-2028 学年中国政府奖学金「高水平研究生」项目（硕士、博士）：2027 年 3 月 1 日截止。先在南昌大学来华留学生在线申请平台（apply.ncu.edu.cn）提交材料，学校资格审查和面试后确定奖学金候选人推荐名单，获推荐者再在国家留学基金委在线申请系统（www.csc.edu.cn/laihua）填写《中国政府奖学金申请表》，申请类型 B 类，机构代码 10403。所有专业均可申请，中文授课 HSK 4 级，硕士 35 周岁以下、博士一般 40 周岁以下。学习计划 1,000 字以上（博士须中方导师签字），推荐信 2 封，护照有效期晚于 2027 年 9 月。通知未列奖学金资助金额。",
+    "desc_en": "Nanchang University's 2027-2028 Chinese Government Scholarship High-Level Graduate Programme (master's and PhD): closes on 1 March 2027. Apply first on the NCU international student online application platform (apply.ncu.edu.cn); after the university reviews qualifications and holds interviews, it draws up a list of recommended scholarship candidates, who then complete the Application Form for Chinese Government Scholarship in the China Scholarship Council online system (www.csc.edu.cn/laihua), application type B, agency code 10403. All programmes are open. Chinese-taught programmes require HSK Level 4; master's applicants must be under 35 and PhD applicants generally under 40. The study plan must be over 1,000 characters or words (signed by the Chinese supervisor for PhD), two recommendation letters are required, and the passport must be valid beyond September 2027. The notice does not state scholarship amounts.",
+    "lead_zh": "**南昌大学 2027-2028 学年中国政府奖学金「高水平研究生」项目（硕士·博士）**：**2027 年 3 月 1 日**截止。申请分三步：**① 南昌大学来华留学生在线申请平台（apply.ncu.edu.cn）**提交信息与材料 → **② 学校资格审查、组织面试，确定奖学金候选人推荐名单** → **③ 候选人登录国家留学基金委在线申请系统（www.csc.edu.cn/laihua）填写《中国政府奖学金申请表》并上传材料，申请类型 B 类，机构代码 10403**。**所有专业均可申请**（专业列表见官方通知附件）。**中文授课项目须达到 HSK 4 级**（曾以中文为教学语言获得中国高校相应学位的可不提供 HSK 证明）。**硕士 35 周岁以下，博士一般 40 周岁以下**。学习计划 **1,000 字以上**（博士须中方导师签字），推荐信 2 封（副教授以上），护照有效期晚于 **2027 年 9 月**。该通知未列奖学金资助内容与金额，按中国政府奖学金「高水平研究生」项目规定执行。",
+    "lead_en": "**Nanchang University's 2027-2028 Chinese Government Scholarship High-Level Graduate Programme (master's and PhD)**: closes on **1 March 2027**. There are three steps: **① apply with information and documents on the NCU international student online application platform (apply.ncu.edu.cn)** → **② the university reviews qualifications, organises interviews and decides the list of recommended scholarship candidates** → **③ recommended candidates sign in to the China Scholarship Council online application system (www.csc.edu.cn/laihua), complete the Application Form for Chinese Government Scholarship and upload all materials, with application type B and agency code 10403**. **All programmes are open** (the list of programmes is in the attachment to the official notice). **Chinese-taught programmes require HSK Level 4** (applicants who obtained a corresponding degree from a Chinese university taught in Chinese may omit the HSK certificate). **Master's applicants must be under 35; PhD applicants generally under 40**. The study plan must be **over 1,000 characters or words** (signed by the Chinese supervisor for PhD), with two recommendation letters (associate professor or above), and the passport must be valid beyond **September 2027**. The notice does not state the scholarship coverage or amounts; the Chinese Government Scholarship High-Level Graduate Programme rules apply.",
+    "tags_zh": [
+        "2027-03-01 截止 · 机构代码 10403 · 申请类型 B 类 · 先学校平台 apply.ncu.edu.cn → 面试 → CSC 系统",
+        "所有专业均可申请 · 中文授课 HSK 4 级 · 硕士 35·博士一般 40 周岁以下",
+        "学习计划 1,000 字以上（博士须导师签字）· 推荐信 2 封 · 护照晚于 2027 年 9 月 · 通知未列资助金额",
+    ],
+    "tags_en": [
+        "Closes 1 March 2027 · agency code 10403 · application type B · university platform apply.ncu.edu.cn → interview → CSC system",
+        "All programmes open · HSK 4 for Chinese-taught programmes · master's under 35, PhD generally under 40",
+        "Study plan over 1,000 characters (PhD signed by supervisor) · 2 recommendation letters · passport valid beyond September 2027 · no amounts stated in the notice",
+    ],
+    "facts_zh": [
+        ("学校", "**南昌大学（Nanchang University, NCU）** · 江西南昌 · 国家「双一流」建设高校 · 教育部与江西省「部省合建」高校 · 江西省一流大学整体建设高校 · **前湖、青山湖、东湖** 3 个校区，前湖主校区占地面积 4,260 余亩 · 前身江西医学院、江西大学、江西工业大学分别溯源于 **1921 年**江西公立医学专门学校、1940 年国立中正大学、1958 年江西工学院；1993 年江西大学与江西工业大学合并组建南昌大学，2005 年与江西医学院合并组建新的南昌大学 · 42 个教学单位 · 27 个博士学位授权一级学科、4 个博士专业学位授权类别、18 个博士后科研流动站、52 个硕士学位授权一级学科、36 个硕士专业学位授权类别 · 5 所直属附属医院、19 个国家临床重点专科 · 材料科学与工程入选国家「双一流」建设学科 · **18 个学科进入 ESI 全球前 1%**，其中 4 个学科进入前 1‰（农业科学 0.167‰、化学 0.816‰、工程学 0.923‰、临床医学 0.977‰）· 食品学科 US News 全球大学学科排名第 9 位 · 59 个国家级一流本科专业建设点、77 门国家「一流课程」· 本部在编教职工 4,216 人（中国科学院院士 3 人、中国工程院院士 2 人）· 全日制本科学生 36,400 余人（外国留学生 1,130 余人），各类学历在校研究生 21,400 余人（外国留学生 80 余人）（学校简介，信息和数据截至 2026 年 9 月）"),
+        ("项目", "**2027-2028 学年中国政府奖学金「高水平研究生」项目** · 面向来校攻读硕士或博士学位的来华留学生 · 学校组织专家对申请者进行面试考核，通过考核者被推荐至国家留学基金管理委员会进行奖学金资格最终评审 · 申请类型 **B 类** · 机构代码 **10403**"),
+        ("申请时间", "**申请截止日期：2027 年 3 月 1 日** · 学校对申请者进行资格审查，统一组织符合条件的申请者面试考核，并依据考核成绩确定奖学金候选人推荐名单 · 候选人登录国家留学基金委留学生在线申请系统填写《中国政府奖学金申请表》并上传所有申请材料"),
+        ("申请条件", "**非中国籍公民，身心健康** · **硕士**：具有学士学位或同等学历，学习成绩优秀，年龄不超过 **35 周岁** · **博士**：具有硕士学位或同等学历，学习成绩优秀，年龄一般不超过 **40 周岁** · **中文授课**：中文水平须达到 HSK 四级；曾使用中文为教学语言获得中国高校相应学位的，可不提供 HSK 证明 · 符合南昌大学对来华留学生在语言能力、学术能力及其它相关方面的入学要求"),
+        ("招生专业", "**所有专业均可申请**（专业列表见官方通知附件）"),
+        ("申请流程", "① 登录南昌大学来华留学生在线申请平台 **apply.ncu.edu.cn** 填写信息并上传材料 → ② 2027 年 3 月 1 日截止，学校资格审查、组织面试、确定候选人推荐名单 → ③ 候选人登录国家留学基金管理委员会留学生在线申请系统 **csc.edu.cn/laihua** 填写《中国政府奖学金申请表》并上传所有申请材料；申请类型为 **B 类**，机构代码 **10403**"),
+        ("资助内容", "该通知没有列出奖学金资助内容与金额 · 按中国政府奖学金「高水平研究生」项目规定资助（由学校统筹学费，住宿、生活费、综合医疗保险按项目标准执行——本页不列金额，以官方通知和录取通知为准）"),
+        ("申请材料", "**9 项**：① 护照首页（有效期应晚于 **2027 年 9 月**）② 经公证的最高学历证明（在校生提交预计毕业证明或在学证明）③ 学习成绩单（本科·硕士（如有）·博士（如有）阶段，教务处·研究生院盖章）④ 语言能力证明（中文授课：有效期内 HSK 成绩报告）⑤ 来华学习计划（**1,000 字以上**，中文或英文；**博士须中方导师签字**）⑥ 推荐信 2 封（所申请专业领域 2 名副教授以上专家，中文或英文）⑦ 个人作品（艺术、设计类，可选）⑧ 《外国人体格检查表》（缺项·无照片·无骑缝章·无签字盖章无效，**6 个月有效**）⑨ 无犯罪记录证明（提交申请之日前 6 个月以内）"),
+    ],
+    "facts_en": [
+        ("University", "**Nanchang University (NCU)** · Nanchang, Jiangxi · a national **Double First-Class** university · **co-built by the Ministry of Education and Jiangxi Province** · a Jiangxi provincial first-class university under overall construction · three campuses: **Qianhu, Qingshanhu and Donghu**, with the Qianhu main campus covering more than 4,260 mu · its predecessors — Jiangxi Medical College, Jiangxi University and Jiangxi Polytechnic — trace back to the **1921** Jiangxi Provincial Medical College, the 1940 National Chung Cheng University and the 1958 Jiangxi Institute of Technology; Jiangxi University and Jiangxi Polytechnic merged into Nanchang University in 1993, and NCU merged with the former Jiangxi Medical College in 2005 · 42 teaching units · 27 first-level doctoral authorisation disciplines, 4 professional doctoral categories, 18 postdoctoral research stations, 52 first-level master's authorisation disciplines, 36 professional master's categories · 5 directly affiliated hospitals and 19 national clinical key specialties · Materials Science and Engineering is a national Double First-Class discipline · **18 disciplines in the ESI global top 1%**, 4 of them in the top 1‰ (agricultural sciences 0.167‰, chemistry 0.816‰, engineering 0.923‰, clinical medicine 0.977‰) · Food Science ranked 9th in the US News global university subject rankings · 59 national first-class undergraduate programme sites and 77 national first-class courses · 4,216 staff at the main campus (3 academicians of the Chinese Academy of Sciences and 2 of the Chinese Academy of Engineering) · 36,400-plus full-time undergraduates (1,130-plus international students) and 21,400-plus degree-seeking graduate students (80-plus international students) (university profile, data as of September 2026)"),
+        ("Programme", "**2027-2028 Chinese Government Scholarship High-Level Graduate Programme** · for international students seeking a master's or doctoral degree · the university organises experts to interview applicants, and those who pass are recommended to the China Scholarship Council for final scholarship qualification review · application type **B** · agency code **10403**"),
+        ("Dates", "**Application deadline: 1 March 2027** · the university reviews qualifications, organises interviews for qualified applicants and decides the list of recommended scholarship candidates based on interview results · candidates complete the Application Form for Chinese Government Scholarship and upload all application materials in the China Scholarship Council online application system"),
+        ("Eligibility", "**A non-Chinese citizen in good physical and mental health** · **master's**: a bachelor's degree or equivalent, excellent academic results, aged **under 35** · **PhD**: a master's degree or equivalent, excellent academic results, generally **under 40** · **Chinese-taught**: Chinese proficiency at **HSK Level 4**; applicants who obtained a corresponding degree from a Chinese university taught in Chinese may omit the HSK certificate · must also meet NCU's admission requirements for international students in language ability, academic ability and other relevant aspects"),
+        ("Programmes", "**All programmes are open to application** (the programme list is in the attachment to the official notice)"),
+        ("How to apply", "① Register on the NCU international student online application platform **apply.ncu.edu.cn**, complete the information and upload materials → ② deadline 1 March 2027; the university reviews qualifications, organises interviews and decides the candidate recommendation list → ③ candidates sign in to the China Scholarship Council online application system **csc.edu.cn/laihua**, complete the Application Form for Chinese Government Scholarship and upload all application materials; application type **B**, agency code **10403**"),
+        ("Coverage", "The notice does not list the scholarship coverage or amounts · funding follows the Chinese Government Scholarship High-Level Graduate Programme rules (tuition is coordinated by the university; accommodation, stipend and comprehensive medical insurance follow the programme standard — this page gives no amounts; the official notice and admission notice prevail)"),
+        ("Documents", "**9 items**: ① passport home page (valid beyond **September 2027**) ② notarised highest diploma (current students submit a pre-graduation certificate or proof of enrolment) ③ academic transcripts (bachelor's, master's if any, PhD if any; stamped by the registrar or graduate school) ④ language certificate (Chinese-taught: valid HSK report) ⑤ study plan in China (**over 1,000 characters or words**, Chinese or English; **signed by the Chinese supervisor for PhD**) ⑥ two recommendation letters (two experts with the title of associate professor or above in the applicant's field, Chinese or English) ⑦ personal works (art and design programmes, optional) ⑧ Foreigner Physical Examination Form (invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp; **valid six months**) ⑨ non-criminal record (issued within six months before the application date)"),
+    ],
+    "secs_zh": [
+        {"id": "dates", "label": "DATES", "h": "2027 年 3 月 1 日截止，机构代码 10403，申请类型 B 类 — 先学校平台，后 CSC 系统", "body": [
+            ("table", {"head": ["项目", "2027-2028 学年"], "rows": [
+                ["**申请截止**", "**2027 年 3 月 1 日**"],
+                ["**机构代码 / 申请类型**", "**10403 / B 类**"],
+                ["**资助类别**", "**硕士研究生 · 博士研究生**"],
+                ["**招生专业**", "**所有专业均可申请**（专业列表见官方通知附件）"],
+                ["**第一步**", "南昌大学来华留学生在线申请平台 **apply.ncu.edu.cn**"],
+                ["**第二步**", "学校资格审查 → 组织面试 → 确定奖学金候选人推荐名单"],
+                ["**第三步**", "候选人登录国家留学基金委在线申请系统 **csc.edu.cn/laihua** 填写申请表并上传材料"],
+            ]}),
+            ("note", "官方通知为「关于申请南昌大学2027—2028学年中国政府奖学金「高水平研究生」项目的通知」（2026-11-05），未列奖学金资助金额。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "硕士 35 周岁以下·博士一般 40 周岁以下；中文授课 HSK 4 级", "body": [
+            ("table", {"head": ["项目", "要求"], "rows": [
+                ["**国籍与健康**", "**非中国籍公民**，身心健康"],
+                ["**硕士**", "具有**学士学位或同等学历**，学习成绩优秀，年龄不超过 **35 周岁**"],
+                ["**博士**", "具有**硕士学位或同等学历**，学习成绩优秀，年龄一般不超过 **40 周岁**"],
+                ["**中文授课**", "中文水平须达到 **HSK 四级**"],
+                ["**HSK 免交**", "曾使用中文为教学语言获得中国高校相应学位的，可不提供 HSK 证明"],
+                ["**其他**", "符合南昌大学对来华留学生在语言能力、学术能力及其它相关方面的入学要求"],
+            ]}),
+            ("note", "面试由学校统一组织，依据考核成绩确定奖学金候选人推荐名单；最终评审由国家留学基金管理委员会进行。"),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "apply.ncu.edu.cn 学校申请 → 资格审查·面试 → 推荐名单 → CSC 系统（B 类·10403）", "body": [
+            ("ol", [
+                "**① 学校平台申请**：登录南昌大学来华留学生在线申请平台（**apply.ncu.edu.cn**），按要求如实填写信息并上传材料",
+                "**② 截止与面试**：**2027 年 3 月 1 日**截止；学校对申请者进行资格审查，统一组织符合条件的申请者参与面试考核，并依据考核成绩确定奖学金候选人推荐名单",
+                "**③ CSC 系统申请**：候选人登录国家留学基金管理委员会留学生在线申请系统（**www.csc.edu.cn/laihua**），填写《中国政府奖学金申请表》并上传所有申请材料；在线填写时申请类型为 **B 类**，机构代码 **10403**",
+            ]),
+            ("table", {"head": ["材料", "要求"], "rows": [
+                ["1 护照首页", "有效期应晚于 **2027 年 9 月**"],
+                ["2 经公证的最高学历证明", "在校生提交预计毕业证明或在学证明"],
+                ["3 学习成绩单", "本科·硕士（如有）·博士（如有）阶段；教务处·研究生院或有关管理部门开具并盖章；英语以外语种须附翻译件及公证件"],
+                ["4 语言能力证明", "中文授课：有效期内 HSK 成绩报告"],
+                ["5 来华学习计划", "**1,000 字以上**，中文或英文；**博士须中方导师签字**"],
+                ["6 推荐信 2 封", "所申请专业领域 **2 名副教授以上**专家；中文或英文；含学习动机、综合能力、未来发展预期"],
+                ["7 个人作品", "艺术、设计类专业，可通过「作品/其他支撑材料」上传（如影像、绘画作品）"],
+                ["8 《外国人体格检查表》", "中国卫生检疫部门统一印制；缺项·无照片·无骑缝章·无签字盖章无效；**6 个月有效**"],
+                ["9 无犯罪记录证明", "所在地公安机关出具，**提交申请之日前 6 个月以内**"],
+            ]}),
+            ("note", "所有材料须清晰、真实、有效；因材料不清晰或无法识别造成的后果由申请人自行承担。"),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "1921 年江西公立医学专门学校，部省合建、国家双一流，前湖·青山湖·东湖三校区", "body": [
+            ("p", "南昌大学是国家「双一流」建设高校、教育部与江西省「部省合建」高校、江西省一流大学整体建设高校。学校前身江西医学院、江西大学和江西工业大学分别溯源于 **1921 年**创建的江西公立医学专门学校、1940 年创建的国立中正大学和 1958 年创建的江西工学院；1993 年江西大学与江西工业大学合并组建南昌大学，2005 年与江西医学院合并组建新的南昌大学。"),
+            ("p", "学校现有**前湖、青山湖、东湖** 3 个校区，前湖主校区占地面积 4,260 余亩。学校简介（数据截至 2026 年 9 月）：42 个教学单位；27 个博士学位授权一级学科、4 个博士专业学位授权类别、18 个博士后科研流动站、52 个硕士学位授权一级学科、36 个硕士专业学位授权类别；5 所直属附属医院、19 个国家临床重点专科；材料科学与工程入选国家「双一流」建设学科；**18 个学科进入 ESI 全球前 1%**，其中 4 个学科进入全球前 1‰；食品学科位居 US News 全球大学学科排名第 9 位；本部在编教职工 4,216 人；全日制本科学生 36,400 余人、各类学历在校研究生 21,400 余人。"),
+            ("note", "学校简介信息和数据截至 2026 年 9 月。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "dates", "label": "DATES", "h": "Closes 1 March 2027, agency code 10403, application type B — university platform first, then the CSC system", "body": [
+            ("table", {"head": ["Item", "2027-2028"], "rows": [
+                ["**Application deadline**", "**1 March 2027**"],
+                ["**Agency code / application type**", "**10403 / Type B**"],
+                ["**Categories**", "**Master's · PhD**"],
+                ["**Programmes**", "**All programmes are open** (the list is in the attachment to the official notice)"],
+                ["**Step 1**", "NCU international student online application platform **apply.ncu.edu.cn**"],
+                ["**Step 2**", "The university reviews qualifications → holds interviews → decides the list of recommended scholarship candidates"],
+                ["**Step 3**", "Candidates sign in to the China Scholarship Council online application system **csc.edu.cn/laihua**, complete the application form and upload materials"],
+            ]}),
+            ("note", "The official notice is the Notice on Applying for Nanchang University's 2027-2028 Chinese Government Scholarship High-Level Graduate Programme (5 November 2026); it does not state scholarship amounts."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "Master's under 35 · PhD generally under 40; Chinese-taught HSK 4", "body": [
+            ("table", {"head": ["Item", "Requirement"], "rows": [
+                ["**Nationality and health**", "**A non-Chinese citizen**, in good physical and mental health"],
+                ["**Master's**", "A **bachelor's degree or equivalent**, excellent academic results, aged **under 35**"],
+                ["**PhD**", "A **master's degree or equivalent**, excellent academic results, generally **under 40**"],
+                ["**Chinese-taught**", "Chinese proficiency at **HSK Level 4**"],
+                ["**HSK exemption**", "Applicants who obtained a corresponding degree from a Chinese university taught in Chinese may omit the HSK certificate"],
+                ["**Other**", "Must meet NCU's admission requirements for international students in language ability, academic ability and other relevant aspects"],
+            ]}),
+            ("note", "Interviews are organised by the university; the recommended candidate list is based on interview results, and final review is conducted by the China Scholarship Council."),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "Apply at apply.ncu.edu.cn → qualification review and interview → recommendation list → CSC system (Type B, 10403)", "body": [
+            ("ol", [
+                "**① University platform**: sign in to the NCU international student online application platform (**apply.ncu.edu.cn**), complete the information truthfully and upload materials",
+                "**② Deadline and interview**: deadline **1 March 2027**; the university reviews qualifications, organises interviews for qualified applicants and decides the list of recommended scholarship candidates based on interview results",
+                "**③ CSC system**: candidates sign in to the China Scholarship Council online application system (**www.csc.edu.cn/laihua**), complete the Application Form for Chinese Government Scholarship and upload all materials; when filling in online, choose application type **B** and agency code **10403**",
+            ]),
+            ("table", {"head": ["Document", "Requirement"], "rows": [
+                ["1 Passport home page", "Valid beyond **September 2027**"],
+                ["2 Notarised highest diploma", "Current students submit a pre-graduation certificate or proof of enrolment"],
+                ["3 Academic transcripts", "Bachelor's, master's (if any), PhD (if any) stages; issued and stamped by the registrar, graduate school or relevant department; translation and notarisation for languages other than English"],
+                ["4 Language certificate", "Chinese-taught: valid HSK report"],
+                ["5 Study plan in China", "**Over 1,000 characters or words**, Chinese or English; **signed by the Chinese supervisor for PhD**"],
+                ["6 Two recommendation letters", "**Two experts with the title of associate professor or above** in the applicant's field; Chinese or English; covering motivation, overall ability and future prospects"],
+                ["7 Personal works", "Art and design programmes may upload through Works/Other Supporting Materials (videos, paintings, etc.)"],
+                ["8 Foreigner Physical Examination Form", "Printed uniformly by the Chinese health and quarantine authority; invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp; **valid six months**"],
+                ["9 Non-criminal record", "Issued by the local public security authority, **within six months before the application date**"],
+            ]}),
+            ("note", "All materials must be clear, authentic and valid; consequences of unclear or unreadable materials are borne by the applicant."),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "Jiangxi Provincial Medical College 1921 · co-built by ministry and province · national Double First-Class · Qianhu, Qingshanhu and Donghu campuses", "body": [
+            ("p", "Nanchang University is a national **Double First-Class** university, a university **co-built by the Ministry of Education and Jiangxi Province**, and a Jiangxi provincial first-class university under overall construction. Its predecessors — Jiangxi Medical College, Jiangxi University and Jiangxi Polytechnic — trace back to the **1921** Jiangxi Provincial Medical College, the 1940 National Chung Cheng University and the 1958 Jiangxi Institute of Technology. Jiangxi University and Jiangxi Polytechnic merged into Nanchang University in 1993, and the university merged with Jiangxi Medical College in 2005."),
+            ("p", "The university has three campuses — **Qianhu, Qingshanhu and Donghu** — with the Qianhu main campus covering more than 4,260 mu. University profile (data as of September 2026): 42 teaching units; 27 first-level doctoral authorisation disciplines, 4 professional doctoral categories, 18 postdoctoral research stations, 52 first-level master's authorisation disciplines and 36 professional master's categories; 5 directly affiliated hospitals and 19 national clinical key specialties; Materials Science and Engineering is a national Double First-Class discipline; **18 disciplines in the ESI global top 1%**, 4 of them in the top 1‰; Food Science ranked 9th in the US News global university subject rankings; 4,216 staff at the main campus; 36,400-plus full-time undergraduates and 21,400-plus degree-seeking graduate students."),
+            ("note", "Profile information and data as of September 2026."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://iec.ncu.edu.cn/info/1691/22826.htm", "label_zh": "南昌大学国际教育学院 — 关于申请南昌大学2027—2028学年中国政府奖学金「高水平研究生」项目的通知（2026-11-05）", "label_en": "Nanchang University, School of International Education — Notice on applying for the 2027-2028 Chinese Government Scholarship High-Level Graduate Programme (5 November 2026)"},
+        {"url": "https://www.ncu.edu.cn/xxgk/xxjj.htm", "label_zh": "南昌大学 — 学校简介（数据截至 2026 年 9 月）", "label_en": "Nanchang University — university profile (data as of September 2026)"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/50", "label_zh": "다음 카페 요강 글 (V6Iw/50)", "label_en": "Cafe post (V6Iw/50)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 武汉理工大学 2027 中国政府奖学金 高水平研究生
+{
+    "slug": "whut-csc-2027",
+    "cat": "scholarship",
+    "order": 51,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/51",
+    "checked": "2026. 12. 23",
+    "title_zh": "武汉理工大学 2027 年中国政府奖学金「高水平研究生」项目 — 机构代码 10497，2027 年 3 月 10 日截止，硕士 3 年·博士 4 年，HSK 4 级（理工）/ HSK 5 级（文科）· IELTS 6.0·TOEFL 80",
+    "title_en": "Wuhan University of Technology 2027 Chinese Government Scholarship High-Level Graduate Programme — agency code 10497, closing 10 March 2027, master's 3 years and PhD 4 years, HSK 4 (science and engineering) / HSK 5 (humanities), IELTS 6.0, TOEFL 80",
+    "crumb_zh": "武汉理工大学 CSC 高水平研究生（2027）",
+    "crumb_en": "Wuhan University of Technology — CSC High-Level Graduate Programme (2027)",
+    "eyebrow_zh": "湖北武汉 · 1898 年湖北工艺学堂 · 教育部直属全国重点大学 · 国家 211 工程 · 双一流建设高校 / 2027 年中国政府奖学金「高水平研究生」项目 · 硕士 · 博士 / 2027-03-10 截止 · 机构代码 10497 · 项目类别 B / 非中国籍 · 硕士 35 周岁·博士 40 周岁以下 · 中文 HSK 4 级（理工）/ HSK 5 级（文科）· 英文 TOEFL 80·IELTS 6.0 / 免学费·住宿费 · 生活费博士 3,500·硕士 3,000 元/月 · 综合医疗保险 / 硕士 3 年·博士 4 年（含汉语补习）· CSC 系统 + admission.whut.edu.cn",
+    "eyebrow_en": "WUHAN, HUBEI · HUBEI CRAFT SCHOOL 1898 · NATIONAL KEY UNIVERSITY DIRECTLY UNDER THE MINISTRY OF EDUCATION · PROJECT 211 · DOUBLE FIRST-CLASS / 2027 CHINESE GOVERNMENT SCHOLARSHIP HIGH-LEVEL GRADUATE PROGRAMME · MASTER'S · PHD / CLOSES 10 MARCH 2027 · AGENCY CODE 10497 · PROGRAMME CATEGORY B / NON-CHINESE NATIONAL · MASTER'S UNDER 35 · PHD UNDER 40 · CHINESE HSK 4 (SCIENCE AND ENGINEERING) / HSK 5 (HUMANITIES) · ENGLISH TOEFL 80, IELTS 6.0 / TUITION AND ACCOMMODATION WAIVED · STIPEND 3,500 PHD / 3,000 MASTER'S RMB A MONTH · COMPREHENSIVE MEDICAL INSURANCE / MASTER'S 3 YEARS, PHD 4 YEARS (INCLUDING CHINESE PREPARATION) · CSC SYSTEM + admission.whut.edu.cn",
+    "h1_zh": "武汉理工大学 2027 年中国政府奖学金「高水平研究生」项目",
+    "h1_en": "Wuhan University of Technology: 2027 Chinese Government Scholarship High-Level Graduate Programme",
+    "sub_zh": "武汉 · 1898 年 · 教育部直属 · 211·双一流 · 马房山·余家头·南湖 · 3 月 10 日截止 · 机构代码 10497 · 硕士 3 年·博士 4 年 · HSK 4/5 级 · TOEFL 80·IELTS 6.0 · 免学费·住宿费 + 生活费 3,000·3,500 元/月 + 保险",
+    "sub_en": "Wuhan · 1898 · directly under the Ministry of Education · 211 and Double First-Class · Mafangshan, Yujiatou and Nanhu campuses · closes 10 March 2027 · agency code 10497 · master's 3 years, PhD 4 years · HSK 4/5 · TOEFL 80, IELTS 6.0 · tuition and accommodation waived + stipend 3,000 / 3,500 RMB a month + insurance",
+    "desc_zh": "武汉理工大学 2027 年中国政府奖学金「高水平研究生」项目（硕士、博士）：2027 年 3 月 10 日截止。只招全日制硕士和博士，硕士奖学金期限 3 年、博士 4 年（含汉语补习和专业学习，原则上不延长）。在 CSC 系统（项目类别 B，机构代码 10497）和武汉理工大学留学生管理服务中心学生网上报名系统（admission.whut.edu.cn）同时申请。免学费、免住宿费，生活费博士 3,500 元、硕士 3,000 元/月，综合医疗保险，国际旅费自理。硕士 35 周岁、博士 40 周岁以下。中文授课理工科 HSK 4 级、文科 HSK 5 级（未达要求须汉语补习 1 年）；英文授课 TOEFL 80 / IELTS 6.0（无标准成绩须参加学校英语笔试或面试）。初审结果 3 月底、最终结果 6 月底。",
+    "desc_en": "Wuhan University of Technology's 2027 Chinese Government Scholarship High-Level Graduate Programme (master's and PhD): closes on 10 March 2027. Only full-time master's and PhD students are admitted; the scholarship lasts 3 years for master's and 4 years for PhD (including Chinese language preparation and major study, not extended in principle). Apply in both the CSC system (programme category B, agency code 10497) and the WUT online application system (admission.whut.edu.cn). Tuition and accommodation are waived; the stipend is 3,500 RMB a month for PhD and 3,000 for master's students, plus comprehensive medical insurance; international travel is self-funded. Master's applicants must be under 35 and PhD applicants under 40. Chinese-taught programmes require HSK 4 for science and engineering and HSK 5 for humanities (one year of Chinese preparation if below); English-taught programmes require TOEFL 80 or IELTS 6.0 (a WUT English written or oral test if no standard score). Initial results come at the end of March and final results at the end of June.",
+    "lead_zh": "**武汉理工大学 2027 年中国政府奖学金「高水平研究生」项目（硕士·博士）**：**2027 年 3 月 10 日**截止，**项目类别 B · 机构代码 10497**。只招**全日制硕士和博士**，硕士奖学金期限 **3 年**、博士 **4 年**（录取时确定的学习年限，含汉语补习和专业学习，原则上不延长）。在**国家留学基金委来华留学网上报名系统**和**武汉理工大学留学生管理服务中心学生网上报名系统（admission.whut.edu.cn）**同时申请。**免学费 · 免住宿费 · 生活费博士 3,500 元、硕士 3,000 元/月 · 综合医疗保险 · 国际旅费自理**。**硕士 35 周岁、博士 40 周岁以下**。中文授课：理工科 **HSK 4 级**、文科 **HSK 5 级**以上（未达要求可申请，但须汉语补习 1 年）；英文授课：**TOEFL 80 / IELTS 6.0**（不能提供标准化成绩的须参加学校英语笔试或面试；英语母语免试）。**不招收学习本国语言或英语、法语等第三国语言文学类专业的学生**；**非其他奖学金获得者**。**初审结果 3 月底 · 最终结果 6 月底**。",
+    "lead_en": "**Wuhan University of Technology's 2027 Chinese Government Scholarship High-Level Graduate Programme (master's and PhD)**: apply by **10 March 2027**, **programme category B · agency code 10497**. Only **full-time master's and PhD students** are admitted; the scholarship lasts **3 years** for master's and **4 years** for PhD (the study period fixed at admission, including Chinese language preparation and major study, not extended in principle). Apply in both the **China Scholarship Council online application system** and the **WUT International Student Management and Service Centre online application system (admission.whut.edu.cn)**. **Tuition waived · accommodation waived · stipend 3,500 RMB a month for PhD and 3,000 for master's · comprehensive medical insurance · international travel self-funded**. **Master's applicants under 35, PhD applicants under 40**. Chinese-taught: **HSK 4** for science and engineering, **HSK 5** for humanities (applicants below may still apply but must take one year of Chinese preparation); English-taught: **TOEFL 80 / IELTS 6.0** (those without a standard score sit WUT's English written or oral test; native English speakers are exempt). **Applicants intending to study their native language or a third-country language such as English or French are not admitted**; **holders of other scholarships are not eligible**. **Initial results at the end of March · final results at the end of June**.",
+    "tags_zh": [
+        "2027-03-10 截止 · 机构代码 10497 · 项目类别 B · CSC 系统 + admission.whut.edu.cn 两处申请",
+        "硕士 3 年·博士 4 年（含汉语补习）· HSK 4 级（理工）/ HSK 5 级（文科）· TOEFL 80·IELTS 6.0 · 35·40 周岁以下",
+        "免学费·住宿费 · 生活费博士 3,500·硕士 3,000 元/月 · 保险 · 初审 3 月底·最终 6 月底 · 其他奖学金获得者不可",
+    ],
+    "tags_en": [
+        "Closes 10 March 2027 · agency code 10497 · programme category B · apply in both the CSC system and admission.whut.edu.cn",
+        "Master's 3 years, PhD 4 years (including Chinese preparation) · HSK 4 (science and engineering) / HSK 5 (humanities) · TOEFL 80, IELTS 6.0 · under 35 and under 40",
+        "Tuition and accommodation waived · stipend 3,500 PhD / 3,000 master's RMB a month · insurance · initial results end of March, final end of June · holders of other scholarships not eligible",
+    ],
+    "facts_zh": [
+        ("学校", "**武汉理工大学（Wuhan University of Technology, WUT）** · 湖北武汉 · **教育部直属全国重点大学** · 首批列入国家「**211 工程**」和「**双一流**」建设高校 · 教育部和交通运输部等部委共建高校 · 办学历史起源于 **1898 年**建立的**湖北工艺学堂**，办学 128 年，共培养 70 余万名高级专门人才 · 教育部直属高校中为建材建工、交通、汽车三大行业培养人才规模最大的学校 · **马房山、余家头、南湖**三个校区，占地近 4,000 亩，校舍总建筑面积 246.1 万平方米，4 座图书馆藏书 425 万余册 · 35 个教学科研单位 · 教职工 5,000 余人（国家级人才计划 190 余人、省部级 640 余人）· 一级学科博士学位授予点 23 个、一级学科硕士学位授予点 45 个、博士后科研流动站 21 个、博士专业学位类别 6 个、硕士专业学位类别 27 个 · **材料科学与工程连续两轮入选国家「双一流」建设学科** · 本科专业 103 个（国家一流本科专业建设点 54 个、国家特色专业 15 个）· 国家级一流本科课程 87 门、国家级精品资源共享课 17 门、国家级精品视频公开课 8 门 · 普通本科生 37,000 余人、博士硕士生 24,000 余人、来华留学生年度规模 1,200 余人（学校简介，数据截至 2026 年 6 月）"),
+        ("项目", "**2027 年中国政府奖学金「高水平研究生」项目** · 中国教育部资助的全额奖学金项目 · **只招收全日制硕士研究生和博士研究生** · 硕士奖学金期限 **3 年**；博士奖学金期限 **4 年** · 奖学金资助期限为录取时确定的学习年限，包括汉语补习和专业学习的期限，原则上不予延长 · 项目类别 **B** · 机构代码 **10497**"),
+        ("申请时间", "**截止时间：2027 年 3 月 10 日** · 招生初审结果一般将在 **3 月底**通知学生本人 · **6 月底**通知最后录取结果 · 关于申请状态和录取进程的邮件和电话咨询不予回复，须关注学校网站最新消息"),
+        ("资助内容", "**① 免除学费 ② 免除住宿费 ③ 生活费：博士 3,500 元/月/人，硕士 3,000 元/月/人 ④ 综合医疗保险 ⑤ 国际旅费：自理**"),
+        ("申请人资格", "**非中国籍公民，身体健康** · **硕士**：须具有学士学位，年龄不超过 **35 周岁** · **博士**：须具有硕士学位，年龄不超过 **40 周岁** · **中文授课**：理工科学生 HSK 四级（含）以上，文科学生 HSK 五级（含）以上，可直接进入专业学习；未达要求者可申请，但须汉语补习一年方可进入专业院系学习；母语为汉语或上一阶段使用汉语教学的申请者，经学校认定可免除 HSK 成绩 · **英文授课**：须提供 TOEFL 80 分、IELTS 6 分；不能提供标准化英语测试证明的，须进行英语笔试或面试；母语为英语可免除 · **不招收学习本国语言或英语、法语等第三国语言文学类专业的学生** · **非其他奖学金获得者** · 同等条件下有学术成果者优先（参考论文期刊等级排序）"),
+        ("招生专业", "武汉理工大学研究生院网站公布的硕士和博士专业（gd.whut.edu.cn/zs/zsjz/）· 官方网站公布的硕博专业详见学校留学生服务网站（sie.whut.edu.cn/english/ist/po）· 以学校当年公布的专业目录为准"),
+        ("申请流程", "**① CSC 系统**：登录国家留学基金委来华留学网上报名系统（csc.edu.cn/laihua 或 campuschina.org →「网上报名学生入口」）填写申请信息，**招生机构代码 10497，项目类别 B**，完成后打印系统生成的《中国政府奖学金申请表》 → **② 学校系统**：登录武汉理工大学留学生管理服务中心学生网上报名系统（**admission.whut.edu.cn**），填写《武汉理工大学外国留学生申请表》，完成在线申请并上传申请材料扫描版"),
+        ("申请材料", "**10 项**：①《中国政府奖学金申请表》（中文或英文）②《武汉理工大学国际学生入学申请表》（中文或英文）③ 经公证的最高学历学位证明和成绩单（在校生提交预毕业证明，须说明预期学位和毕业时间；中英文以外须附经公证的中/英文译文）④ 来华学习和研究计划（**1,000 字**，中文或英文）⑤ 两名教授或副教授的推荐信（中文或英文）⑥《外国人体格检查表》复印件（原件报到时携带；缺项·无照片·无骑缝章·无签字盖章无效；**6 个月有效**）⑦ 有效普通护照复印件（个人信息页，有效期应晚于 **2027 年 12 月**）⑧ HSK 成绩报告（如有）；英语授课且母语非英语者须提交 TOEFL 或 IELTS 证明 ⑨ 武汉理工大学教授同意接收函（已联系并获得则附上）⑩ 无犯罪记录证明"),
+        ("其他规定", "申请初期不需寄送纸质材料，但最高学历学位证明和成绩单必须提供公证件信息 · 申请材料不全及学校招生机构代码错误将不予受理 · 不能按录取期限来华学习者奖学金资格不予保留 · 奖学金获得者来华后不得变更《录取通知书》上的录取院校、学习专业及学习期限 · 须按规定参加每年一度的奖学金年度评审"),
+    ],
+    "facts_en": [
+        ("University", "**Wuhan University of Technology (WUT)** · Wuhan, Hubei · a **national key university directly under the Ministry of Education** · in the first batch of national **Project 211** and **Double First-Class** universities · co-built by the Ministry of Education, the Ministry of Transport and other ministries · its history dates back to the **Hubei Craft School** founded in **1898**; in 128 years it has trained more than 700,000 specialised professionals · the largest provider among Ministry of Education universities for the three industries of building materials and construction, transport, and automobiles · three campuses — **Mafangshan, Yujiatou and Nanhu** — covering nearly 4,000 mu, with 2.461 million square metres of buildings and 4 libraries holding more than 4.25 million books · 35 teaching and research units · more than 5,000 staff (190-plus national-level and 640-plus provincial-level talent programme members) · 23 first-level doctoral and 45 first-level master's authorisation points, 21 postdoctoral research stations, 6 professional doctoral and 27 professional master's categories · **Materials Science and Engineering selected as a national Double First-Class discipline in two consecutive rounds** · 103 undergraduate majors (54 national first-class undergraduate programme sites, 15 national characteristic majors) · 87 national first-class undergraduate courses, 17 national excellent resource-sharing courses, 8 national excellent open video courses · more than 37,000 undergraduates, 24,000-plus doctoral and master's students, and an annual scale of 1,200-plus international students (university profile, data as of June 2026)"),
+        ("Programme", "**2027 Chinese Government Scholarship High-Level Graduate Programme** · a full scholarship programme funded by the Ministry of Education · **only full-time master's and PhD students** are admitted · scholarship duration **3 years** for master's, **4 years** for PhD · the funding period is the study period fixed at admission, including Chinese language preparation and major study, and is not extended in principle · programme category **B** · agency code **10497**"),
+        ("Dates", "**Deadline: 10 March 2027** · initial review results are normally notified at the **end of March** · final admission results at the **end of June** · emails and calls about application status or progress are not answered; watch the university website for the latest news"),
+        ("What the award covers", "**① Tuition waived ② accommodation waived ③ stipend: 3,500 RMB a month for PhD, 3,000 RMB a month for master's ④ comprehensive medical insurance ⑤ international travel: self-funded**"),
+        ("Eligibility", "**A non-Chinese citizen in good health** · **master's**: a bachelor's degree, **under 35** · **PhD**: a master's degree, **under 40** · **Chinese-taught**: science and engineering students HSK Level 4 or above, humanities students HSK Level 5 or above, to enter major study directly; those below may apply but must take one year of Chinese preparation before entering the school; applicants whose native language is Chinese or whose previous stage was taught in Chinese may be exempted from HSK upon the university's recognition · **English-taught**: TOEFL 80 or IELTS 6; those without a standardised English test score must take a WUT English written or oral test; native English speakers are exempt · **applicants intending to study their native language or a third-country language such as English or French are not admitted** · **holders of other scholarships are not eligible** · equal conditions: applicants with academic achievements have priority (ranked by journal level)"),
+        ("Programmes", "Master's and PhD programmes published on the WUT Graduate School website (gd.whut.edu.cn/zs/zsjz/) · the university's English- and Chinese-taught programme catalogue is on its international student website (sie.whut.edu.cn/english/ist/po) · the programme catalogue published by the university in the current year prevails"),
+        ("How to apply", "**① CSC system**: sign in to the China Scholarship Council online application system for study in China (csc.edu.cn/laihua or campuschina.org → Online Application for Students), complete the application information with **agency code 10497 and programme category B**, and print the generated Application Form for Chinese Government Scholarship → **② University system**: sign in to the WUT International Student Management and Service Centre online application system (**admission.whut.edu.cn**), complete the WUT Application Form for International Students, apply online and upload scanned application materials"),
+        ("Documents", "**10 items**: ① Application Form for Chinese Government Scholarship (Chinese or English) ② WUT International Student Application Form (Chinese or English) ③ notarised highest diploma and transcripts (current students submit a pre-graduation certificate stating the expected degree and graduation date; notarised Chinese or English translation for other languages) ④ study and research plan (**1,000 characters**, Chinese or English) ⑤ two recommendation letters from professors or associate professors (Chinese or English) ⑥ a copy of the Foreigner Physical Examination Form (bring the original at registration; invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp; **valid six months**) ⑦ a copy of a valid ordinary passport (personal information page, valid later than **December 2027**) ⑧ HSK report (if any); non-native English speakers for English-taught programmes must submit TOEFL or IELTS proof ⑨ an acceptance letter from a WUT professor (attach if obtained) ⑩ non-criminal record"),
+        ("Other rules", "No paper materials are needed in the initial application, but notarised information must be provided for the highest diploma and transcripts · incomplete materials or a wrong agency code are not accepted · scholarship qualification is not retained for those unable to come to China within the admission period · after arrival, scholarship recipients may not change the host university, major or duration of study stated in the Admission Notice · recipients must attend the annual scholarship review"),
+    ],
+    "secs_zh": [
+        {"id": "dates", "label": "DATES", "h": "2027 年 3 月 10 日截止，机构代码 10497，项目类别 B — CSC 系统 + admission.whut.edu.cn", "body": [
+            ("table", {"head": ["项目", "2027 年"], "rows": [
+                ["**申请截止**", "**2027 年 3 月 10 日**"],
+                ["**机构代码 / 项目类别**", "**10497 / B**"],
+                ["**资助类别**", "**全日制硕士研究生 · 博士研究生**"],
+                ["**奖学金期限**", "**硕士 3 年 · 博士 4 年**（含汉语补习和专业学习，原则上不延长）"],
+                ["**初审结果**", "**2027 年 3 月底**"],
+                ["**最终录取**", "**2027 年 6 月底**"],
+                ["**申请系统**", "国家留学基金委来华留学网上报名系统 + 武汉理工大学留学生管理服务中心学生网上报名系统（**admission.whut.edu.cn**）"],
+            ]}),
+            ("note", "关于申请状态和录取进程的邮件和电话咨询，学校不予回复；请关注学校网站最新消息。"),
+        ]},
+        {"id": "benefits", "label": "BENEFITS", "h": "免学费·住宿费 · 生活费博士 3,500·硕士 3,000 元/月 · 综合医疗保险 · 国际旅费自理", "body": [
+            ("table", {"head": ["项目", "资助内容"], "rows": [
+                ["**学费**", "**免除学费**"],
+                ["**住宿费**", "**免除住宿费**"],
+                ["**生活费**", "**博士 3,500 元/月/人 · 硕士 3,000 元/月/人**"],
+                ["**综合医疗保险**", "**提供**"],
+                ["**国际旅费**", "**自理**"],
+                ["**资助期限**", "录取时确定的学习年限（含汉语补习和专业学习），原则上不予延长"],
+                ["**其他规定**", "不能按录取期限来华者不保留资格 · 来华后不得变更院校·专业·学习期限 · 须参加年度评审"],
+            ]}),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "硕士 35·博士 40 周岁以下；中文 HSK 4 级（理工）/ HSK 5 级（文科）· 英文 TOEFL 80·IELTS 6.0", "body": [
+            ("table", {"head": ["项目", "要求"], "rows": [
+                ["**国籍与健康**", "**非中国籍公民，身体健康**"],
+                ["**硕士**", "**学士学位**，年龄不超过 **35 周岁**"],
+                ["**博士**", "**硕士学位**，年龄不超过 **40 周岁**"],
+                ["**中文授课**", "理工科 **HSK 四级（含）以上** · 文科 **HSK 五级（含）以上**，可直接进入专业学习；未达要求者可申请，但须**汉语补习一年**后方可进入专业院系；母语汉语或上一阶段汉语教学、经学校认定可免 HSK"],
+                ["**英文授课**", "**TOEFL 80 分 · IELTS 6 分**；不能提供标准化英语测试证明的须进行学校**英语笔试或面试**；母语为英语可免"],
+                ["**限制**", "**不招收学习本国语言或英语、法语等第三国语言文学类专业的学生** · **非其他奖学金获得者**"],
+                ["**优先**", "同等条件下有学术成果者优先（参考论文期刊等级排序）"],
+            ]}),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "CSC 系统（10497·B）→ 打印申请表 → WUT 系统 admission.whut.edu.cn 上传材料 → 初审 3 月底 → 录取 6 月底", "body": [
+            ("ol", [
+                "**① CSC 系统申请**：登录国家留学基金委来华留学网上报名系统（csc.edu.cn/laihua 或 campuschina.org →「网上报名学生入口」）填写申请信息，**招生机构代码 10497，项目类别 B**，完成后打印系统自动生成的《中国政府奖学金申请表》",
+                "**② 学校系统申请**：登录武汉理工大学留学生管理服务中心学生网上报名系统（**admission.whut.edu.cn**），填写《武汉理工大学外国留学生申请表》，完成在线申请并上传申请材料扫描版",
+                "**③ 初审**：招生初审结果一般将在 **3 月底**通知学生本人",
+                "**④ 录取**：**6 月底**通知最后录取结果 · 不能按录取期限来华学习者，奖学金资格不予保留",
+            ]),
+            ("table", {"head": ["材料", "要求"], "rows": [
+                ["1 《中国政府奖学金申请表》", "中文或英文填写"],
+                ["2 《武汉理工大学国际学生入学申请表》", "中文或英文填写"],
+                ["3 最高学历学位证明和成绩单", "**经公证**；在校生提交预毕业证明（须说明预期学位和毕业时间）；中英文以外须附经公证的中/英文译文"],
+                ["4 来华学习和研究计划", "**1,000 字**，中文或英文"],
+                ["5 推荐信 2 封", "两名教授或副教授，中文或英文"],
+                ["6 《外国人体格检查表》复印件", "原件报到时携带；缺项·无照片·无骑缝章·无签字盖章无效；**6 个月有效**"],
+                ["7 有效普通护照复印件", "个人信息页，有效期应晚于 **2027 年 12 月**"],
+                ["8 HSK 成绩报告（如有）", "英语授课且母语非英语者须提交 TOEFL 或 IELTS 证明"],
+                ["9 同意接收函（如有）", "已联系武汉理工大学教授并获得同意接收函的附上"],
+                ["10 无犯罪记录证明", "必交"],
+            ]}),
+            ("note", "申请初期不需寄送纸质材料，但最高学历学位证明和成绩单必须提供公证件信息。申请材料不全及学校招生机构代码错误将不予受理。"),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "1898 年湖北工艺学堂，教育部直属、211·双一流，马房山·余家头·南湖三校区", "body": [
+            ("p", "武汉理工大学是**教育部直属全国重点大学**，首批列入国家「**211 工程**」和「**双一流**」建设高校，是教育部和交通运输部等部委共建高校。学校办学历史起源于 **1898 年**建立的**湖北工艺学堂**，办学 128 年，共培养 70 余万名高级专门人才，是教育部直属高校中为建材建工、交通、汽车三大行业培养人才规模最大的学校。"),
+            ("p", "学校现有**马房山、余家头、南湖**三个校区，占地近 4,000 亩，校舍总建筑面积 246.1 万平方米，4 座图书馆藏书 425 万余册；设有 35 个教学科研单位；教职工 5,000 余人。学校简介（数据截至 2026 年 6 月）：一级学科博士学位授予点 23 个、一级学科硕士学位授予点 45 个、博士后科研流动站 21 个、博士专业学位类别 6 个、硕士专业学位类别 27 个；**材料科学与工程连续两轮入选国家「双一流」建设学科**；本科专业 103 个；普通本科生 37,000 余人、博士硕士生 24,000 余人、来华留学生年度规模 1,200 余人。"),
+            ("note", "学校简介数据截至 2026 年 6 月；招生专业以学校当年公布目录为准。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "dates", "label": "DATES", "h": "Closes 10 March 2027, agency code 10497, programme category B — CSC system plus admission.whut.edu.cn", "body": [
+            ("table", {"head": ["Item", "2027"], "rows": [
+                ["**Deadline**", "**10 March 2027**"],
+                ["**Agency code / category**", "**10497 / B**"],
+                ["**Categories**", "**Full-time master's · PhD**"],
+                ["**Scholarship duration**", "**Master's 3 years · PhD 4 years** (including Chinese preparation and major study, not extended in principle)"],
+                ["**Initial results**", "**End of March 2027**"],
+                ["**Final admission**", "**End of June 2027**"],
+                ["**Systems**", "China Scholarship Council online application system + WUT International Student Management and Service Centre online application system (**admission.whut.edu.cn**)"],
+            ]}),
+            ("note", "The university does not answer emails or calls about application status or progress; watch the university website for the latest news."),
+        ]},
+        {"id": "benefits", "label": "BENEFITS", "h": "Tuition and accommodation waived · stipend 3,500 PhD / 3,000 master's RMB a month · comprehensive medical insurance · international travel self-funded", "body": [
+            ("table", {"head": ["Item", "Coverage"], "rows": [
+                ["**Tuition**", "**Waived**"],
+                ["**Accommodation**", "**Waived**"],
+                ["**Stipend**", "**PhD 3,500 RMB a month per person · master's 3,000 RMB a month per person**"],
+                ["**Comprehensive medical insurance**", "**Provided**"],
+                ["**International travel**", "**Self-funded**"],
+                ["**Duration**", "The study period fixed at admission (including Chinese preparation and major study), not extended in principle"],
+                ["**Other rules**", "Qualification not retained for those unable to come within the admission period · host university, major and duration cannot be changed after arrival · annual review required"],
+            ]}),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "Master's under 35, PhD under 40; Chinese HSK 4 (science and engineering) / HSK 5 (humanities) · English TOEFL 80, IELTS 6.0", "body": [
+            ("table", {"head": ["Item", "Requirement"], "rows": [
+                ["**Nationality and health**", "**A non-Chinese citizen in good health**"],
+                ["**Master's**", "**A bachelor's degree**, **under 35**"],
+                ["**PhD**", "**A master's degree**, **under 40**"],
+                ["**Chinese-taught**", "Science and engineering: **HSK Level 4 or above** · humanities: **HSK Level 5 or above**, to enter major study directly; those below may apply but must take **one year of Chinese preparation** before entering the school; native Chinese speakers or those whose previous stage was taught in Chinese may be exempted from HSK upon the university's recognition"],
+                ["**English-taught**", "**TOEFL 80 · IELTS 6**; those without a standardised English test score must take the university's **English written or oral test**; native English speakers are exempt"],
+                ["**Restrictions**", "**Applicants intending to study their native language or a third-country language such as English or French are not admitted** · **holders of other scholarships are not eligible**"],
+                ["**Priority**", "Equal conditions: applicants with academic achievements have priority (ranked by journal level)"],
+            ]}),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "CSC system (10497, B) → print the form → upload materials in the WUT system admission.whut.edu.cn → initial results end of March → admission end of June", "body": [
+            ("ol", [
+                "**① CSC system**: sign in to the China Scholarship Council online application system (csc.edu.cn/laihua or campuschina.org → Online Application for Students), complete the application information with **agency code 10497 and programme category B**, and print the generated Application Form for Chinese Government Scholarship",
+                "**② University system**: sign in to the WUT International Student Management and Service Centre online application system (**admission.whut.edu.cn**), complete the WUT Application Form for International Students and upload scanned application materials",
+                "**③ Initial review**: initial results are normally notified at the **end of March**",
+                "**④ Admission**: final results are notified at the **end of June** · scholarship qualification is not retained for those unable to come to China within the admission period",
+            ]),
+            ("table", {"head": ["Document", "Requirement"], "rows": [
+                ["1 Application Form for Chinese Government Scholarship", "Completed in Chinese or English"],
+                ["2 WUT International Student Application Form", "Completed in Chinese or English"],
+                ["3 Highest diploma and transcripts", "**Notarised**; current students submit a pre-graduation certificate (stating the expected degree and graduation date); notarised Chinese or English translation for other languages"],
+                ["4 Study and research plan", "**1,000 characters**, Chinese or English"],
+                ["5 Two recommendation letters", "Two professors or associate professors, Chinese or English"],
+                ["6 A copy of the Foreigner Physical Examination Form", "Bring the original at registration; invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp; **valid six months**"],
+                ["7 A copy of a valid ordinary passport", "Personal information page, valid later than **December 2027**"],
+                ["8 HSK report (if any)", "Non-native English speakers for English-taught programmes must submit TOEFL or IELTS proof"],
+                ["9 Acceptance letter (if any)", "Attach if you have contacted a WUT professor and obtained an acceptance letter"],
+                ["10 Non-criminal record", "Required"],
+            ]}),
+            ("note", "No paper materials are needed in the initial application, but notarised information must be provided for the highest diploma and transcripts. Incomplete materials or a wrong agency code are not accepted."),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "Hubei Craft School 1898 · directly under the Ministry of Education · 211 and Double First-Class · Mafangshan, Yujiatou and Nanhu campuses", "body": [
+            ("p", "Wuhan University of Technology is a **national key university directly under the Ministry of Education**, one of the first national **Project 211** and **Double First-Class** universities, and is co-built by the Ministry of Education, the Ministry of Transport and other ministries. Its history dates back to the **Hubei Craft School** founded in **1898**; in 128 years it has trained more than 700,000 specialised professionals and is the largest provider among Ministry of Education universities for the three industries of building materials and construction, transport, and automobiles."),
+            ("p", "The university has three campuses — **Mafangshan, Yujiatou and Nanhu** — covering nearly 4,000 mu, with 2.461 million square metres of buildings and 4 libraries holding more than 4.25 million books; it has 35 teaching and research units and more than 5,000 staff. University profile (data as of June 2026): 23 first-level doctoral and 45 first-level master's authorisation points, 21 postdoctoral research stations, 6 professional doctoral and 27 professional master's categories; **Materials Science and Engineering selected as a national Double First-Class discipline in two consecutive rounds**; 103 undergraduate majors; more than 37,000 undergraduates, 24,000-plus doctoral and master's students, and an annual scale of 1,200-plus international students."),
+            ("note", "Profile data as of June 2026; the programme catalogue published by the university in the current year prevails."),
+        ]},
+    ],
+    "sources": [
+        {"url": "http://isc.whut.edu.cn/zslq/jxjzn/202612/t20261210_1440314.shtml", "label_zh": "武汉理工大学留学生管理服务中心 — 2027年武汉理工大学中国政府奖学金「高水平研究生」项目申请指南（2026-12-10）", "label_en": "WUT International Student Management and Service Centre — 2027 Chinese Government Scholarship High-Level Graduate Programme application guide (10 December 2026)"},
+        {"url": "https://sie.whut.edu.cn/english/sch/ch/202611/t20261105_1426832.shtml", "label_zh": "武汉理工大学 — 2027 Chinese Government Scholarship High Level Postgraduate Program（英文版，2026-11-05）", "label_en": "Wuhan University of Technology — 2027 Chinese Government Scholarship High-Level Postgraduate Program (English version, 5 November 2026)"},
+        {"url": "http://www.whut.edu.cn/xuexiaogaikuang/xxjj/", "label_zh": "武汉理工大学 — 学校简介（数据截至 2026 年 6 月）", "label_en": "Wuhan University of Technology — university profile (data as of June 2026)"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/51", "label_zh": "다음 카페 요강 글 (V6Iw/51)", "label_en": "Cafe post (V6Iw/51)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 东北林业大学 2027 国际学生本科
+{
+    "slug": "nefu-undergrad-2027",
+    "cat": "undergrad",
+    "order": 111,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1056",
+    "checked": "2026. 12. 23",
+    "title_zh": "东北林业大学 2027 年国际学生本科 — 2027 年 6 月 30 日截止，17 个学院 62 个专业，学费 16,500 / 21,500 元/学年，HSK 4 级 180（文学·法学 HSK 5 级 180），全体 CSCA",
+    "title_en": "Northeast Forestry University 2027 international bachelor's programmes — closes 30 June 2027, 17 schools and 62 majors, tuition 16,500 / 21,500 RMB a year, HSK 4 at 180 (literature and law HSK 5 at 180), CSCA required for all applicants",
+    "crumb_zh": "东北林业大学 2027 国际学生本科",
+    "crumb_en": "Northeast Forestry University — 2027 International Bachelor's Programmes",
+    "eyebrow_zh": "黑龙江哈尔滨 · 1952 年东北林学院 · 教育部直属 · 国家 211 工程 · 双一流建设高校 / 2027 年国际学生本科 · 17 个学院 62 个专业 / 2027-06-30 截止 · 学费中文 16,500 元/学年·英文 21,500 元/学年 / 非中国籍 · 高中毕业或同等学力 · 中文授课 HSK 4 级 180（文学·法学 HSK 5 级 180）· 英文 IELTS 6.0·TOEFL 80 / 所有申请人须参加 CSCA（专业中文·数学·物理·化学） / 申请费 400 元 · 住宿双人间 500 元/人/月 · 保险 800 元/年 · istudy.nefu.edu.cn",
+    "eyebrow_en": "HARBIN, HEILONGJIANG · NORTHEAST FORESTRY COLLEGE 1952 · DIRECTLY UNDER THE MINISTRY OF EDUCATION · PROJECT 211 · DOUBLE FIRST-CLASS / 2027 INTERNATIONAL BACHELOR'S PROGRAMMES · 17 SCHOOLS, 62 MAJORS / CLOSES 30 JUNE 2027 · TUITION 16,500 RMB A YEAR (CHINESE) · 21,500 RMB A YEAR (ENGLISH) / NON-CHINESE NATIONAL · HIGH SCHOOL DIPLOMA OR EQUIVALENT · CHINESE-TAUGHT HSK 4 AT 180 (LITERATURE AND LAW HSK 5 AT 180) · ENGLISH IELTS 6.0, TOEFL 80 / CSCA REQUIRED FOR ALL APPLICANTS (PROFESSIONAL CHINESE, MATHEMATICS, PHYSICS, CHEMISTRY) / APPLICATION FEE 400 RMB · TWIN ROOM 500 RMB PER PERSON A MONTH · INSURANCE 800 RMB A YEAR · istudy.nefu.edu.cn",
+    "h1_zh": "东北林业大学 2027 年国际学生本科（Bachelor）项目",
+    "h1_en": "Northeast Forestry University: 2027 International Bachelor's Programmes",
+    "sub_zh": "哈尔滨 · 1952 年 · 教育部直属 · 211·双一流 · 17 个学院 62 个专业 · 6 月 30 日截止 · 学费 16,500·21,500 元/学年 · HSK 4 级 180 / IELTS 6.0·TOEFL 80 · CSCA 全体",
+    "sub_en": "Harbin · 1952 · directly under the Ministry of Education · 211 and Double First-Class · 17 schools and 62 majors · closes 30 June 2027 · tuition 16,500 / 21,500 RMB a year · HSK 4 at 180 / IELTS 6.0, TOEFL 80 · CSCA required for all",
+    "desc_zh": "东北林业大学 2027 年国际学生本科：2027 年 6 月 30 日前在东北林业大学留学生招生系统（istudy.nefu.edu.cn）提交申请。17 个学院 62 个本科专业，其中国际经济与贸易 1 个专业中文·英文双语授课，其余 61 个中文授课。学费中文授课 16,500 元/学年、英文授课 21,500 元/学年；住宿双人间 500 元/人/月、单人间 1,000 元/人/月；申请费 400 元，保险费 800 元/年。中文授课 HSK 4 级 180 以上（文学·法学 HSK 5 级 180 以上），英文授课 IELTS 6.0 或 TOEFL 80 以上。所有申请人均须参加来华留学本科入学学业水平测试（CSCA：专业中文·数学·物理·化学），全英文授课本科无需专业中文。护照有效期晚于 2027 年 9 月，高中成绩单·毕业证书·体格检查表·无犯罪记录·经济担保证明。",
+    "desc_en": "Northeast Forestry University's 2027 international bachelor's programmes: apply in the NEFU international student admission system (istudy.nefu.edu.cn) before 30 June 2027. There are 62 undergraduate majors in 17 schools; only International Economics and Trade is taught bilingually in Chinese and English, while the other 61 are taught in Chinese. Tuition is 16,500 RMB a year for Chinese-taught programmes and 21,500 RMB a year for English-taught programmes; accommodation is 500 RMB per person a month for a twin room and 1,000 for a single room; the application fee is 400 RMB and insurance is 800 RMB a year. Chinese-taught programmes require HSK Level 4 at 180 or above (literature and law HSK Level 5 at 180 or above); English-taught programmes require IELTS 6.0 or TOEFL 80 or above. All applicants must take the China Scholastic Competency Assessment (CSCA: professional Chinese, mathematics, physics, chemistry); fully English-taught applicants are exempt from professional Chinese. The passport must be valid beyond September 2027, with high school transcripts, graduation certificate, physical examination form, non-criminal record and financial guarantee.",
+    "lead_zh": "**东北林业大学 2027 年国际学生本科**：**2027 年 6 月 30 日**前在**东北林业大学留学生招生系统（istudy.nefu.edu.cn）**提交申请。**17 个学院 · 62 个本科专业**（中文授课 61 个 · 中文·英文双语授课 1 个：国际经济与贸易）。**学费：中文授课 16,500 元/学年 · 英文授课 21,500 元/学年**；住宿双人间 500 元/人/月、单人间 1,000 元/人/月（不含水电网络）；**申请费 400 元 · 保险费 800 元/年**。**中文授课**：理学、工学、农学、医学、经济学、管理学、艺术学类 **HSK 四级 180 分以上**，文学、法学类 **HSK 五级 180 分以上**；**英文授课**：**IELTS 6.0 及以上**或 **TOEFL 80 分以上**。**所有申请人均须参加来华留学本科入学学业水平测试（CSCA）**——专业中文、数学、物理、化学 4 科；**全英文授课本科无需专业中文**。**护照有效期须晚于 2027 年 9 月**（英文版页面写 2027 年 12 月）。",
+    "lead_en": "**Northeast Forestry University's 2027 international bachelor's programmes**: apply in the **NEFU international student admission system (istudy.nefu.edu.cn)** before **30 June 2027**. **17 schools · 62 undergraduate majors** (61 taught in Chinese · 1 bilingual in Chinese and English: International Economics and Trade). **Tuition: 16,500 RMB a year for Chinese-taught programmes · 21,500 RMB a year for English-taught programmes**; accommodation is 500 RMB per person a month for a twin room and 1,000 for a single room (water, electricity and internet excluded); **application fee 400 RMB · insurance 800 RMB a year**. **Chinese-taught**: HSK Level 4 at **180 or above** for science, engineering, agriculture, medicine, economics, management and art; **HSK Level 5 at 180 or above** for literature and law; **English-taught**: **IELTS 6.0 or above** or **TOEFL 80 or above**. **All applicants must take the China Scholastic Competency Assessment (CSCA)** — professional Chinese, mathematics, physics and chemistry; **fully English-taught bachelor's applicants do not take professional Chinese**. **The passport must be valid beyond September 2027** (the English page says December 2027).",
+    "tags_zh": [
+        "2027-06-30 截止 · istudy.nefu.edu.cn · 17 个学院 62 个专业（中文 61 · 中英 1）",
+        "学费 16,500（中文）· 21,500（英文）元/学年 · 住宿 500·1,000 元/月 · 申请费 400 元 · 保险 800 元/年",
+        "HSK 4 级 180（文学·法学 HSK 5 级 180）· IELTS 6.0·TOEFL 80 · 全体 CSCA（专业中文·数学·物理·化学）",
+    ],
+    "tags_en": [
+        "Closes 30 June 2027 · istudy.nefu.edu.cn · 17 schools, 62 majors (61 Chinese-taught, 1 bilingual)",
+        "Tuition 16,500 RMB (Chinese) / 21,500 RMB (English) a year · accommodation 500 / 1,000 RMB a month · application fee 400 RMB · insurance 800 RMB a year",
+        "HSK 4 at 180 (literature and law HSK 5 at 180) · IELTS 6.0, TOEFL 80 · CSCA for all (professional Chinese, mathematics, physics, chemistry)",
+    ],
+    "facts_zh": [
+        ("学校", "**东北林业大学（Northeast Forestry University, NEFU）** · 黑龙江哈尔滨 · 以林学、林业工程等林科为特色和优势的行业特色鲜明的研究型大学 · **教育部直属** · **1952 年 7 月**创建，原名东北林学院（在浙江大学农学院森林系和东北农学院森林系基础上建立），1985 年 8 月更名东北林业大学，2000 年 2 月划归教育部直属管理，2005 年 10 月成为国家「211 工程」重点建设高校，2011 年 6 月成为国家「优势学科创新平台」重点建设高校，2017 年 9 月列为「双一流」建设高校，2022 年 2 月入选第二轮「双一流」 · 校园占地 136 公顷，拥有帽儿山实验林场（帽儿山森林公园）和凉水实验林场（凉水国家级自然保护区）等教学科研实习基地，总面积 3.3 万公顷 · 学校简介：22 个学院、1 个教学部、海南国际学院；80 个本科专业，26 个国家级一流本科专业建设点；9 个一级学科博士点、2 个专业学位博士点、2 个自设交叉学科博士点、19 个一级学科硕士点、19 个类别的专业学位硕士点、9 个博士后科研流动站；林业工程、林学 2 个世界一流建设学科，生物学、生态学、风景园林、农林经济管理 4 个国内一流建设学科；植物学与动物学进入 ESI 全球前 1‰，农业科学、环境与生态学、化学、材料科学、工程学、生物学与生物化学、地球科学 7 个学科进入 ESI 全球前 1%；研究生、全日制本科生 31,000 余人（本科生 20,400 余人、研究生 11,000 余人）；教职员工 2,600 余人（专任教师 1,600 余人），中国工程院院士 1 人、中国科学院院士 1 人；与近 30 个国家和地区 100 余所高校和研究机构合作；中国政府奖学金来华留学生接收院校，生源来自五大洲 100 余个国家"),
+        ("项目", "**2027 年国际学生本科（Bachelor）项目** · **17 个学院 · 62 个本科专业**（中文授课 61 个 · 中文·英文双语授课 1 个：国际经济与贸易）"),
+        ("申请时间", "**申请截止：2027 年 6 月 30 日前** · 在东北林业大学留学生招生系统（**istudy.nefu.edu.cn**）提交申请材料 · 学期：秋季学期 9 月—次年 1 月；春季学期 3 月—7 月"),
+        ("费用", "**学费：中文授课 16,500 元/学年；英文授课 21,500 元/学年** · 住宿费（不含水、电、网费）：双人间 500 元/人/月；单人间 1,000 元/人/月 · **申请费 400 元/人** · **保险费 800 元/年**"),
+        ("申请资格", "**非中国籍公民，身心健康，高中毕业或具有同等学力**（招生公告未列年龄限制）"),
+        ("语言要求", "**中文授课**：理学、工学、农学、医学、经济学、管理学、艺术学类，原则上 **HSK 四级 180 分及以上**；文学、法学类，原则上 **HSK 五级 180 分及以上** · **英文授课**：**IELTS 6.0 及以上**或 **TOEFL 80 分以上**成绩单，或者其他语言水平证明"),
+        ("CSCA", "**所有申请人均须参加来华留学本科入学学业水平测试（CSCA）**，测试形式以居家网考为主，包括**专业中文、数学、物理、化学 4 个科目** · 专业中文分文科中文和理科中文两类，中文授课申请人按申请专业类别参加相应方向；**全英文授课本科申请人无需参加专业中文测试** · 所有申请人须参加数学测试；物理和化学依专业类别与学校确认后参加 · 数学、物理、化学均提供中英文试卷 · 考试于每年 1 月、3 月、4 月、6 月、12 月进行（www.csca.cn）"),
+        ("申请材料", "**8 项**：① 护照（有效期须晚于 2027 年 9 月）② 高中阶段成绩单（非中英文须附英文翻译件并公证）③ 高中毕业证书（非中英文须附中/英文翻译件并公证）④ 语言成绩证明 ⑤ 来华留学本科入学学业水平测试成绩单 ⑥ 《外国人体格检查表》（中国卫生检疫部门统一印制，须用英文填写，缺项·无照片·无骑缝章·无签字盖章无效）⑦ 无犯罪记录证明（所在地公安机关出具，有效期内）⑧ 经济担保证明（学校文件下载页 siee.nefu.edu.cn/sqjlq1/wjxz.htm）"),
+        ("申请方式", "东北林业大学留学生招生系统 **istudy.nefu.edu.cn** 在线提交申请材料 · 申请材料及表格（外国人体格检查表、经济担保证明等）在学校国际交流学院网站下载"),
+    ],
+    "facts_en": [
+        ("University", "**Northeast Forestry University (NEFU)** · Harbin, Heilongjiang · a research university with distinctive strengths in forestry and forestry engineering · **directly under the Ministry of Education** · founded in **July 1952** as Northeast Forestry College (based on the forestry departments of Zhejiang University's College of Agriculture and Northeast Agricultural College), renamed Northeast Forestry University in August 1985, placed under the Ministry of Education in February 2000, designated a national **Project 211** university in October 2005, a national Advantageous Discipline Innovation Platform university in June 2011, a **Double First-Class** university in September 2017 and again in the second round in February 2022 · the campus covers 136 hectares, and with the Maoershan Experimental Forest Farm (Maoershan Forest Park) and Liangshui Experimental Forest Farm (Liangshui National Nature Reserve) the total teaching, research and practice area is 33,000 hectares · university profile: 22 schools, 1 teaching department and the Hainan International College; 80 undergraduate majors with 26 national first-class undergraduate programme sites; 9 first-level doctoral, 2 professional doctoral and 2 self-set interdisciplinary doctoral authorisation points, 19 first-level master's and 19 categories of professional master's authorisation points, 9 postdoctoral research stations; Forestry Engineering and Forestry are world-class disciplines, with Biology, Ecology, Landscape Architecture and Agricultural and Forestry Economic Management as domestic first-class disciplines; Plant and Animal Science is in the ESI global top 1‰, and Agricultural Science, Environment and Ecology, Chemistry, Materials Science, Engineering, Biology and Biochemistry, and Geoscience are in the ESI global top 1%; 31,000-plus graduate and full-time undergraduate students (20,400-plus undergraduates, 11,000-plus graduate students); 2,600-plus staff (1,600-plus full-time teachers), with 1 academician of the Chinese Academy of Engineering and 1 of the Chinese Academy of Sciences; cooperation with more than 100 universities and research institutions in nearly 30 countries and regions; a host institution for Chinese Government Scholarship students, with students from more than 100 countries on five continents"),
+        ("Programme", "**2027 international bachelor's programmes** · **17 schools · 62 undergraduate majors** (61 taught in Chinese · 1 bilingual in Chinese and English: International Economics and Trade)"),
+        ("Dates", "**Application deadline: before 30 June 2027** · submit application materials in the NEFU international student admission system (**istudy.nefu.edu.cn**) · semesters: autumn semester September to January; spring semester March to July"),
+        ("Fees", "**Tuition: Chinese-taught 16,500 RMB an academic year; English-taught 21,500 RMB an academic year** · accommodation (excluding water, electricity and internet): twin room 500 RMB per person a month; single room 1,000 RMB per person a month · **application fee 400 RMB per person** · **insurance 800 RMB a year**"),
+        ("Eligibility", "**A non-Chinese citizen in good physical and mental health, with a high school diploma or equivalent** (the admission notice states no age limit)"),
+        ("Language requirements", "**Chinese-taught**: science, engineering, agriculture, medicine, economics, management and art — in principle **HSK Level 4 at 180 or above**; literature and law — in principle **HSK Level 5 at 180 or above** · **English-taught**: **IELTS 6.0 or above** or **TOEFL 80 or above**, or other proof of English proficiency"),
+        ("CSCA", "**All applicants must take the China Scholastic Competency Assessment (CSCA)** for undergraduate admission, mainly an online proctored test at home, covering **professional Chinese, mathematics, physics and chemistry** · professional Chinese has arts and science versions; Chinese-taught applicants take the version matching their major; **fully English-taught bachelor's applicants do not take professional Chinese** · all applicants take mathematics; physics and chemistry are taken after confirming with the university according to the major category · mathematics, physics and chemistry papers are available in Chinese and English · tests take place in January, March, April, June and December each year (www.csca.cn)"),
+        ("Documents", "**8 items**: ① passport (valid beyond September 2027) ② high school transcripts (notarised English translation for languages other than Chinese or English) ③ high school graduation certificate (notarised Chinese or English translation for other languages) ④ language certificate ⑤ China Scholastic Competency Assessment score report ⑥ Foreigner Physical Examination Form (printed by the Chinese health and quarantine authority, completed in English; invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp) ⑦ non-criminal record (issued by the local public security authority, within validity) ⑧ financial guarantee (templates at siee.nefu.edu.cn/sqjlq1/wjxz.htm)"),
+        ("How to apply", "Submit application materials online in the NEFU international student admission system **istudy.nefu.edu.cn** · forms (Foreigner Physical Examination Form, financial guarantee, etc.) can be downloaded from the College of International Education and Exchange website"),
+    ],
+    "secs_zh": [
+        {"id": "dates", "label": "DATES", "h": "2027 年 6 月 30 日截止 — istudy.nefu.edu.cn 在线申请，17 个学院 62 个专业", "body": [
+            ("table", {"head": ["项目", "2027 年"], "rows": [
+                ["**申请截止**", "**2027 年 6 月 30 日**"],
+                ["**申请系统**", "东北林业大学留学生招生系统（**istudy.nefu.edu.cn**）"],
+                ["**招生规模**", "**17 个学院 · 62 个本科专业**（中文 61 · 中文·英文双语 1）"],
+                ["**学期**", "秋季学期 9 月—次年 1 月 · 春季学期 3 月—7 月"],
+                ["**护照有效期**", "须晚于 **2027 年 9 月**（英文版页面：2027 年 12 月）"],
+                ["**申请费**", "**400 元/人**"],
+                ["**保险费**", "**800 元/年**"],
+            ]}),
+            ("note", "中文版招生页面把截止日期误写为「2076 年 6 月 30 日」，英文版页面为 June 30th, 2027；以 2027 年 6 月 30 日为准。"),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "非中国籍 · 高中毕业或同等学力 · HSK 4 级 180（文学·法学 HSK 5 级 180）· IELTS 6.0·TOEFL 80 · 全体 CSCA", "body": [
+            ("table", {"head": ["项目", "要求"], "rows": [
+                ["**国籍与健康**", "**非中国籍公民**，身心健康"],
+                ["**学历**", "**高中毕业或具有同等学力**（公告未列年龄限制）"],
+                ["**中文授课（理工农医经管艺）**", "原则上 **HSK 四级 180 分及以上**"],
+                ["**中文授课（文学·法学）**", "原则上 **HSK 五级 180 分及以上**"],
+                ["**英文授课**", "**IELTS 6.0 及以上**或 **TOEFL 80 分以上**成绩单，或者其他语言水平证明"],
+                ["**CSCA**", "**所有申请人均须参加** · 专业中文、数学、物理、化学 4 科 · 全英文授课本科**无需专业中文** · 物理、化学依专业与学校确认后参加 · 数学·物理·化学有中英文试卷 · 每年 1·3·4·6·12 月考试"],
+            ]}),
+            ("note", "中文版页面护照有效期写「2027 年 9 月」，英文版页面写「2027 年 12 月」；建议提前更新护照。"),
+        ]},
+        {"id": "programmes", "label": "PROGRAMMES", "h": "17 个学院 62 个本科专业 — 中文 61 · 中文·英文双语 1（国际经济与贸易）", "body": [
+            ("table", {"head": ["学院", "本科专业", "授课语言"], "rows": [
+                ["**林学院**", "森林保护 · 环境科学 · 地理信息科学 · 生物育种科学 · 智慧林业", "中文"],
+                ["**材料科学与工程学院**", "木材科学与工程 · 轻化工程 · 林产化工 · 材料化学 · 高分子材料与工程", "中文"],
+                ["**化学化工与资源利用学院**", "化学工程与工艺 · 化学 · 应用化学", "中文"],
+                ["**野生动物与自然保护地学院**", "野生动物与自然保护区管理 · 动物科学 · 动物医学 · 国家公园建设与管理", "中文"],
+                ["**机电工程学院**", "机械设计制造及其自动化 · 机械电子工程 · 智能制造工程 · 农林智能装备工程 · 车辆工程", "中文"],
+                ["**计算机与人工智能学院**", "人工智能 · 计算机科学与技术 · 软件工程 · 数据科学与大数据技术", "中文"],
+                ["**控制与信息工程学院**", "电子信息工程 · 通信工程 · 电气工程及其自动化 · 机器人工程 · 自动化", "中文"],
+                ["**生命科学学院**", "生物科学 · 生物技术 · 合成生物学", "中文"],
+                ["**食品与健康学院**", "食品科学与工程 · 食品营养与健康", "中文"],
+                ["**园林学院**", "园林 · 风景园林 · 城乡规划 · 智慧景观营造", "中文"],
+                ["**土木与交通学院**", "土木工程 · 建筑环境与能源应用工程 · 交通运输 · 交通工程 · 工程管理 · 智能建造与智慧交通", "中文"],
+                ["**理学院**", "数学与应用数学 · 信息与计算科学 · 物理学", "中文"],
+                ["**经济管理学院**", "国际经济与贸易", "**中/英**"],
+                ["**文法学院**", "法学 · 社会工作 · 广告学 · 政治学与行政学", "中文"],
+                ["**外国语学院**", "英语 · 俄语 · 日语", "中文"],
+                ["**马克思主义学院**", "马克思主义理论", "中文"],
+                ["**家居与艺术设计学院**", "家具设计与工程 · 环境设计 · 产品设计 · 工业设计", "中文"],
+            ]}),
+            ("note", "以上为学校 2027 年国际学生本科招生页面列出的专业；学院与专业设置以学校最终公布为准。"),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "学费中文 16,500·英文 21,500 元/学年 · 住宿 500·1,000 元/人/月 · 申请费 400 元 · 保险 800 元/年", "body": [
+            ("table", {"head": ["项目", "金额（元）", "备注"], "rows": [
+                ["**学费（中文授课）**", "**16,500 / 学年**", "—"],
+                ["**学费（英文授课）**", "**21,500 / 学年**", "—"],
+                ["**住宿（双人间）**", "500 / 人 / 月", "不含水、电、网费"],
+                ["**住宿（单人间）**", "1,000 / 人 / 月", "不含水、电、网费"],
+                ["**申请费**", "**400 / 人**", "—"],
+                ["**保险费**", "**800 / 年**", "留学生保险"],
+            ]}),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "istudy.nefu.edu.cn 在线申请 → 8 项材料（含 CSCA 成绩单·体格检查表·经济担保）", "body": [
+            ("ol", [
+                "**① 在线申请**：在东北林业大学留学生招生系统（**istudy.nefu.edu.cn**）提交申请材料",
+                "**② 材料上传**：按下列 8 项准备；非中英文文件须附经公证的翻译件",
+                "**③ 参加 CSCA**：所有申请人须在申请前参加来华留学本科入学学业水平测试并取得成绩报告（每年 1·3·4·6·12 月）",
+                "**④ 录取与入学**：录取后按学校通知办理签证与注册；秋季学期 9 月—次年 1 月，春季学期 3 月—7 月",
+            ]),
+            ("table", {"head": ["材料", "要求"], "rows": [
+                ["1 护照", "有效期须晚于 **2027 年 9 月**（英文版：2027 年 12 月）"],
+                ["2 高中阶段成绩单", "非中英文须附经公证的英文翻译件"],
+                ["3 高中毕业证书", "非中英文须附经公证的中/英文翻译件"],
+                ["4 语言成绩证明", "中文授课 HSK 4 级 180（文学·法学 HSK 5 级 180）；英文授课 IELTS 6.0 / TOEFL 80 或其它证明"],
+                ["5 来华留学本科入学学业水平测试成绩单", "CSCA · 专业中文·数学·物理·化学"],
+                ["6 《外国人体格检查表》", "中国卫生检疫部门统一印制，须用英文填写；缺项·无照片·无骑缝章·无签字盖章无效"],
+                ["7 无犯罪记录证明", "所在地公安机关出具，有效期内"],
+                ["8 经济担保证明", "按学校文件下载页（siee.nefu.edu.cn/sqjlq1/wjxz.htm）表格填写"],
+            ]}),
+            ("note", "申请材料及表格可在东北林业大学国际交流学院网站「文件下载」栏目下载。"),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "1952 年东北林学院，教育部直属、211·双一流，帽儿山·凉水实验林场，总面积 3.3 万公顷", "body": [
+            ("p", "东北林业大学是一所以林学、林业工程等林科为特色和优势的研究型大学，**教育部直属**。学校创建于 **1952 年 7 月**，原名东北林学院；1985 年 8 月更名东北林业大学；2000 年 2 月划归教育部直属管理；2005 年 10 月成为国家「211 工程」重点建设高校；2017 年 9 月列为「双一流」建设高校，2022 年 2 月入选第二轮「双一流」。"),
+            ("p", "学校地处哈尔滨市，校园占地 136 公顷，并拥有帽儿山实验林场（帽儿山森林公园）和凉水实验林场（凉水国家级自然保护区）等教学科研实习基地，总面积 3.3 万公顷。学校简介：22 个学院、1 个教学部、海南国际学院；80 个本科专业，26 个国家级一流本科专业建设点；9 个一级学科博士点、2 个专业学位博士点、19 个一级学科硕士点、19 个类别的专业学位硕士点、9 个博士后科研流动站；林业工程、林学 2 个世界一流建设学科；研究生、全日制本科生 31,000 余人；教职员工 2,600 余人；中国政府奖学金来华留学生接收院校，生源来自五大洲 100 余个国家。"),
+            ("note", "学校简介为全校口径（22 个学院、80 个本科专业）；2027 年国际学生本科招生页面列出 17 个学院 62 个招生专业。"),
+        ]},
+    ],
+    "secs_en": [
+        {"id": "dates", "label": "DATES", "h": "Closes 30 June 2027 — apply online at istudy.nefu.edu.cn, 17 schools and 62 majors", "body": [
+            ("table", {"head": ["Item", "2027"], "rows": [
+                ["**Application deadline**", "**30 June 2027**"],
+                ["**Application system**", "NEFU international student admission system (**istudy.nefu.edu.cn**)"],
+                ["**Programmes**", "**17 schools · 62 undergraduate majors** (61 Chinese-taught · 1 bilingual in Chinese and English)"],
+                ["**Semesters**", "Autumn semester September to January · spring semester March to July"],
+                ["**Passport validity**", "Beyond **September 2027** (English page: December 2027)"],
+                ["**Application fee**", "**400 RMB per person**"],
+                ["**Insurance**", "**800 RMB a year**"],
+            ]}),
+            ("note", "The Chinese admission page prints the deadline as 30 June 2076 by mistake; the English page states June 30th, 2027. Use 30 June 2027."),
+        ]},
+        {"id": "eligibility", "label": "ELIGIBILITY", "h": "Non-Chinese national · high school diploma or equivalent · HSK 4 at 180 (literature and law HSK 5 at 180) · IELTS 6.0, TOEFL 80 · CSCA for all", "body": [
+            ("table", {"head": ["Item", "Requirement"], "rows": [
+                ["**Nationality and health**", "**A non-Chinese citizen**, in good physical and mental health"],
+                ["**Education**", "**High school diploma or equivalent** (the notice states no age limit)"],
+                ["**Chinese-taught (science, engineering, agriculture, medicine, economics, management, art)**", "In principle **HSK Level 4 at 180 or above**"],
+                ["**Chinese-taught (literature and law)**", "In principle **HSK Level 5 at 180 or above**"],
+                ["**English-taught**", "**IELTS 6.0 or above** or **TOEFL 80 or above**, or other proof of English proficiency"],
+                ["**CSCA**", "**Required for all applicants** · professional Chinese, mathematics, physics, chemistry · fully English-taught bachelor's applicants **do not take professional Chinese** · physics and chemistry after confirming with the university according to the major · mathematics, physics and chemistry papers in Chinese and English · tests in January, March, April, June and December each year"],
+            ]}),
+            ("note", "The Chinese page gives passport validity as September 2027 and the English page as December 2027; renew the passport early."),
+        ]},
+        {"id": "programmes", "label": "PROGRAMMES", "h": "17 schools, 62 undergraduate majors — 61 Chinese-taught · 1 bilingual in Chinese and English (International Economics and Trade)", "body": [
+            ("table", {"head": ["School", "Undergraduate majors", "Language"], "rows": [
+                ["**School of Forestry**", "Forest Protection · Environmental Science · Geographic Information Science · Biological Breeding Science · Smart Forestry", "Chinese"],
+                ["**College of Material Science and Engineering**", "Wood Science and Engineering · Light Chemical Engineering · Forest Products Chemical Engineering · Materials Chemistry · Polymer Materials and Engineering", "Chinese"],
+                ["**College of Chemistry, Chemical Engineering and Resource Utilisation**", "Chemical Engineering and Technology · Chemistry · Applied Chemistry", "Chinese"],
+                ["**College of Wildlife and Protected Areas**", "Wildlife and Nature Reserve Management · Animal Science · Animal Medicine · National Park Construction and Management", "Chinese"],
+                ["**College of Mechanical and Electrical Engineering**", "Mechanical Design, Manufacturing and Automation · Mechatronic Engineering · Intelligent Manufacturing Engineering · Agricultural and Forestry Intelligent Equipment Engineering · Vehicle Engineering", "Chinese"],
+                ["**College of Computer Science and Artificial Intelligence**", "Artificial Intelligence · Computer Science and Technology · Software Engineering · Data Science and Big Data Technology", "Chinese"],
+                ["**College of Control and Information Engineering**", "Electronic Information Engineering · Communication Engineering · Electrical Engineering and Automation · Robotics Engineering · Automation", "Chinese"],
+                ["**College of Life Sciences**", "Biological Science · Biotechnology · Synthetic Biology", "Chinese"],
+                ["**College of Food and Health**", "Food Science and Engineering · Food Nutrition and Health", "Chinese"],
+                ["**College of Landscape Architecture**", "Landscape Horticulture · Landscape Architecture · Urban and Rural Planning · Smart Landscape Construction", "Chinese"],
+                ["**School of Civil Engineering and Transportation**", "Civil Engineering · Building Environment and Energy Application Engineering · Transportation · Traffic Engineering · Engineering Management · Intelligent Construction and Smart Transportation", "Chinese"],
+                ["**College of Science**", "Mathematics and Applied Mathematics · Information and Computing Science · Physics", "Chinese"],
+                ["**College of Economics and Management**", "International Economics and Trade", "**Chinese/English**"],
+                ["**School of Humanities and Law**", "Law · Social Work · Advertising · Politics and Administration", "Chinese"],
+                ["**College of Foreign Languages**", "English · Russian · Japanese", "Chinese"],
+                ["**School of Marxism**", "Marxist Theory", "Chinese"],
+                ["**College of Home and Art Design**", "Furniture Design and Engineering · Environmental Design · Product Design · Industrial Design", "Chinese"],
+            ]}),
+            ("note", "These are the majors listed on the university's 2027 international bachelor's admission page; schools and programmes are subject to the university's final announcement."),
+        ]},
+        {"id": "fees", "label": "FEES", "h": "Tuition 16,500 (Chinese) / 21,500 (English) RMB a year · accommodation 500 / 1,000 RMB a month · application fee 400 RMB · insurance 800 RMB a year", "body": [
+            ("table", {"head": ["Item", "Amount (RMB)", "Remarks"], "rows": [
+                ["**Tuition (Chinese-taught)**", "**16,500 / academic year**", "—"],
+                ["**Tuition (English-taught)**", "**21,500 / academic year**", "—"],
+                ["**Accommodation (twin)**", "500 / person / month", "Water, electricity and internet excluded"],
+                ["**Accommodation (single)**", "1,000 / person / month", "Water, electricity and internet excluded"],
+                ["**Application fee**", "**400 / person**", "—"],
+                ["**Insurance**", "**800 / year**", "International student insurance"],
+            ]}),
+        ]},
+        {"id": "apply", "label": "APPLY", "h": "Apply online at istudy.nefu.edu.cn → 8 documents (including CSCA report, physical examination form and financial guarantee)", "body": [
+            ("ol", [
+                "**① Apply online**: submit application materials in the NEFU international student admission system (**istudy.nefu.edu.cn**)",
+                "**② Upload documents**: prepare the 8 items below; notarised translations are required for documents not in Chinese or English",
+                "**③ Take the CSCA**: all applicants must take the China Scholastic Competency Assessment before applying and obtain the score report (tests in January, March, April, June and December each year)",
+                "**④ Admission and entry**: after admission, follow the university's notice for visa and registration; autumn semester September to January, spring semester March to July",
+            ]),
+            ("table", {"head": ["Document", "Requirement"], "rows": [
+                ["1 Passport", "Valid beyond **September 2027** (English page: December 2027)"],
+                ["2 High school transcripts", "Notarised English translation for languages other than Chinese or English"],
+                ["3 High school graduation certificate", "Notarised Chinese or English translation for other languages"],
+                ["4 Language certificate", "Chinese-taught HSK 4 at 180 (literature and law HSK 5 at 180); English-taught IELTS 6.0 / TOEFL 80 or other proof"],
+                ["5 China Scholastic Competency Assessment report", "CSCA · professional Chinese, mathematics, physics, chemistry"],
+                ["6 Foreigner Physical Examination Form", "Printed by the Chinese health and quarantine authority, completed in English; invalid if items are missing, without photo, without a sealed photograph, or without signatures and stamp"],
+                ["7 Non-criminal record", "Issued by the local public security authority, within validity"],
+                ["8 Financial guarantee", "Use the template on the university download page (siee.nefu.edu.cn/sqjlq1/wjxz.htm)"],
+            ]}),
+            ("note", "Application forms and templates can be downloaded from the Documents Download section of the NEFU College of International Education and Exchange website."),
+        ]},
+        {"id": "school", "label": "SCHOOL", "h": "Northeast Forestry College 1952 · directly under the Ministry of Education · 211 and Double First-Class · Maoershan and Liangshui experimental forests, 33,000 hectares in total", "body": [
+            ("p", "Northeast Forestry University is a research university with distinctive strengths in forestry and forestry engineering, **directly under the Ministry of Education**. It was founded in **July 1952** as Northeast Forestry College, renamed Northeast Forestry University in August 1985, placed under the Ministry of Education in February 2000, became a national **Project 211** university in October 2005, a **Double First-Class** university in September 2017 and again in the second round in February 2022."),
+            ("p", "Located in Harbin, the university has a 136-hectare campus and the Maoershan Experimental Forest Farm (Maoershan Forest Park) and Liangshui Experimental Forest Farm (Liangshui National Nature Reserve), a total teaching, research and practice area of 33,000 hectares. University profile: 22 schools, 1 teaching department and the Hainan International College; 80 undergraduate majors with 26 national first-class undergraduate programme sites; 9 first-level doctoral, 2 professional doctoral, 19 first-level master's and 19 categories of professional master's authorisation points and 9 postdoctoral research stations; Forestry Engineering and Forestry are world-class disciplines; 31,000-plus graduate and full-time undergraduate students; 2,600-plus staff; a host institution for Chinese Government Scholarship students, with students from more than 100 countries on five continents."),
+            ("note", "The university profile covers the whole university (22 schools, 80 undergraduate majors); the 2027 international bachelor's admission page lists 17 schools and 62 admitting majors."),
+        ]},
+    ],
+    "sources": [
+        {"url": "https://siee.nefu.edu.cn/jjy/bksxm.htm", "label_zh": "东北林业大学国际交流学院 — 本科生项目（2027 年国际学生本科招生）", "label_en": "NEFU College of International Education and Exchange — Bachelor's Programmes (2027 international bachelor's admission)"},
+        {"url": "https://siee.nefu.edu.cn/English/Programs/Bachelor.htm", "label_zh": "东北林业大学国际交流学院 — Bachelor（英文版，确认 2027 年 6 月 30 日截止）", "label_en": "NEFU College of International Education and Exchange — Bachelor (English version, confirming the 30 June 2027 deadline)"},
+        {"url": "https://www.nefu.edu.cn/xxgk/xxjj.htm", "label_zh": "东北林业大学 — 学校简介", "label_en": "Northeast Forestry University — university profile"},
+        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1056", "label_zh": "다음 카페 요강 글 (Oul3/1056)", "label_en": "Cafe post (Oul3/1056)", "kind": "cafe"},
+    ],
+},
+
+]

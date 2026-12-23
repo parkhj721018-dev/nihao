@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23a",
+ "version": "2026-12-23b",
  "updated": "2026-12-23",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -346,6 +346,14 @@
    "ko": "해남사범대 2027-2028 CSC 고수평",
    "zh": "海南师范大学 CSC 高水平研究生",
    "en": "Hainan Normal University CSC High-Level"
+  },
+  {
+   "date": "2027-01-15",
+   "slug": "cqmu-foundation-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/169",
+   "ko": "중경의과대 2027 봄 의대 예비과정(예과)",
+   "zh": "重庆医科大学 2027 春季预科（医预科）",
+   "en": "Chongqing Medical University 2027 spring pre-medical foundation"
   },
   {
    "date": "2027-01-15",
