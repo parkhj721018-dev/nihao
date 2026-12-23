@@ -228,6 +228,8 @@ def render_inline(s):
     """**강조** 와 [텍스트](url) 정도만 허용."""
     s = esc(s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
+    # 같은 사이트 안의 상대 링크(예: sdnu-csc-2027.html)도 허용
+    s = re.sub(r"\[([^\]]+)\]\(([A-Za-z0-9._/-]+\.html)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
     return s
 
