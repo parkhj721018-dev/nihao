@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24b",
+ "version": "2026-12-24c",
  "updated": "2026-12-24",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -482,6 +482,38 @@
    "ko": "상해재경대 CSC 고수평",
    "zh": "上海财经大学 CSC 高水平",
    "en": "SUFE CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "seu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/64",
+   "ko": "동남대 CSC 고수평",
+   "zh": "东南大学 CSC 高水平",
+   "en": "Southeast University CSC High-Level"
+  },
+  {
+   "date": "2027-03-01",
+   "slug": "tjutcm-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
+   "ko": "천진중의약대 CSC 고수평",
+   "zh": "天津中医药大学 CSC 高水平",
+   "en": "Tianjin University of Traditional Chinese Medicine CSC High-Level"
+  },
+  {
+   "date": "2027-03-01",
+   "slug": "ecnu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/65",
+   "ko": "화동사범대 CSC 고수평",
+   "zh": "华东师范大学 CSC 高水平",
+   "en": "East China Normal University CSC High-Level"
+  },
+  {
+   "date": "2027-03-05",
+   "slug": "usst-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/66",
+   "ko": "상하이이공대 CSC 고수평",
+   "zh": "上海理工大学 CSC 高水平",
+   "en": "University of Shanghai for Science and Technology CSC High-Level"
   },
   {
    "date": "2027-03-10",
