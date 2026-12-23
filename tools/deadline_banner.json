@@ -1,6 +1,6 @@
 {
- "version": "2026-12-23b",
- "updated": "2026-12-23",
+ "version": "2026-12-24a",
+ "updated": "2026-12-24",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -284,6 +284,14 @@
    "en": "SWJTU 2027 spring Chinese programme"
   },
   {
+   "date": "2027-01-01",
+   "slug": "ysu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/55",
+   "ko": "연산대 CSC 고수평",
+   "zh": "燕山大学 CSC 高水平",
+   "en": "Yanshan CSC High-Level"
+  },
+  {
    "date": "2027-01-03",
    "slug": "jsnu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/155",
@@ -306,6 +314,14 @@
    "ko": "복건성 5개 대학 CSC 고수평 (복건사범 1월 8일)",
    "zh": "福建 5 校 CSC 高水平（福建师范 1 月 8 日）",
    "en": "Fujian five universities CSC High-Level"
+  },
+  {
+   "date": "2027-01-08",
+   "slug": "wmu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/59",
+   "ko": "온주의과대 CSC 고수평",
+   "zh": "温州医科大学 CSC 高水平",
+   "en": "WMU CSC High-Level"
   },
   {
    "date": "2027-01-09",
@@ -418,6 +434,30 @@
    "ko": "북경공업대 2027 학부 1차",
    "zh": "北京工业大学 2027 本科第一批",
    "en": "BJUT 2027 bachelor's round 1"
+  },
+  {
+   "date": "2027-02-18",
+   "slug": "neepu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/56",
+   "ko": "동북전력대 CSC 고수평",
+   "zh": "东北电力大学 CSC 高水平",
+   "en": "NEEPU CSC High-Level"
+  },
+  {
+   "date": "2027-02-20",
+   "slug": "ynufe-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/58",
+   "ko": "운남재경대 CSC 고수평",
+   "zh": "云南财经大学 CSC 高水平",
+   "en": "YNUFE CSC High-Level"
+  },
+  {
+   "date": "2027-03-10",
+   "slug": "hactcm-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/57",
+   "ko": "하남중의약대 CSC 고수평",
+   "zh": "河南中医药大学 CSC 高水平",
+   "en": "Henan TCM University CSC High-Level"
   }
  ]
 }
