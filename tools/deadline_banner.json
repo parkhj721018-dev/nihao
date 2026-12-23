@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24a",
+ "version": "2026-12-24b",
  "updated": "2026-12-24",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -276,6 +276,14 @@
    "en": "Zhejiang four universities CSC High-Level"
   },
   {
+   "date": "2026-12-31",
+   "slug": "zjgsu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/7jVm/170",
+   "ko": "절강공상대 봄 어학연수",
+   "zh": "浙江工商大学 春季汉语",
+   "en": "Zhejiang Gongshang University spring Chinese"
+  },
+  {
    "date": "2027-01-01",
    "slug": "swjtu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/167",
@@ -421,6 +429,14 @@
   },
   {
    "date": "2027-01-15",
+   "slug": "xsyu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/61",
+   "ko": "서안석유대 CSC 고수평",
+   "zh": "西安石油大学 CSC 高水平",
+   "en": "XSYU CSC High-Level"
+  },
+  {
+   "date": "2027-01-15",
    "slug": "zjut-language",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/138",
    "ko": "저장공업대 3월 중국어 연수",
@@ -434,6 +450,14 @@
    "ko": "북경공업대 2027 학부 1차",
    "zh": "北京工业大学 2027 本科第一批",
    "en": "BJUT 2027 bachelor's round 1"
+  },
+  {
+   "date": "2027-02-10",
+   "slug": "ahmu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/60",
+   "ko": "안후이의과대 CSC 고수평",
+   "zh": "安徽医科大学 CSC 高水平",
+   "en": "Anhui Medical University CSC High-Level"
   },
   {
    "date": "2027-02-18",
@@ -450,6 +474,14 @@
    "ko": "운남재경대 CSC 고수평",
    "zh": "云南财经大学 CSC 高水平",
    "en": "YNUFE CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "sufe-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/62",
+   "ko": "상해재경대 CSC 고수평",
+   "zh": "上海财经大学 CSC 高水平",
+   "en": "SUFE CSC High-Level"
   },
   {
    "date": "2027-03-10",
