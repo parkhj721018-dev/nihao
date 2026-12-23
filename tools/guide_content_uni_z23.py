@@ -2,6 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 2026-12-17 09시 동기화분 추가 1편
 
 - 重庆大学 2027 국제학생 학부 — 카페 Oul3/990 (2026. 12. 17 09:10 공개 발행)
+  2026-12-23 13시 갱신: 확장판 Oul3/1055 (12-23 09:35 공개 발행)로 링크 교체·HSK 5급 해당 전공 명시·A류 파견 부문 보강
 
 근거
 重庆大学 留学生事务管理中心 「留学重大」
@@ -20,8 +21,8 @@ PAGES = [
     "slug": "cqu-undergrad-2027",
     "cat": "undergrad",
     "order": 66,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/990",
-    "checked": "2026. 12. 17",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1055",
+    "checked": "2026. 12. 23",
     "title_zh": "重庆大学 2027 国际学生本科 — 59 个专业（中文 53·英文 6），2027 年 5 月 31 日截止",
     "title_en": "Chongqing University 2027 international bachelor's — 59 majors (53 in Chinese, six in English), closing 31 May 2027",
     "crumb_zh": "重庆大学 本科（2027 年）",
@@ -43,7 +44,7 @@ PAGES = [
         ("申请截止", "**2027 年 5 月 31 日**（北京时间，自费）· 奖学金申请按各奖学金项目简章另行公布"),
         ("招生专业", "招生目录共 **59 个专业**：**中文授课 53 个**（文学·教育·历史·哲学 / 理学·工学·经济·管理·法学 / 艺术）· **英文授课 6 个**（工商管理·机械设计制造及其自动化·土木工程·电气工程及其自动化·材料工程·重庆大学—新加坡理工大学土木工程联合培养）"),
         ("申请资格", "非中国国籍、持有效普通护照 · **高中或以上学历** · **自费 18~30 周岁**、**奖学金 18~25 周岁** · 原中国国籍或父母一方为中国公民者按教育部**教外函〔2020〕12 号**"),
-        ("语言 · 中文授课", "**HSK 4 级 210 分以上** · 部分专业要求 **HSK 5 级**（详见招生专业目录）"),
+        ("语言 · 中文授课", "**HSK 4 级 210 分以上** · 部分专业要求 **HSK 5 级**（英语·日语·德语·材料科学与工程·冶金工程：**HSK 5 级 180 分以上**，详见招生专业目录）"),
         ("语言 · 英文授课", "母语非英语者须提供 **IELTS 6.0 / TOEFL 80 以上**，或前一学历为全英文授课的证明，或曾在英语国家学习 1 年以上的证明"),
         ("CSCA", "**全部本科申请人须提交有效 CSCA 成绩单** · 科目见招生专业目录，**测试语言须与授课语言一致** · 简章未设最低分 · 人文类多为文科中文+数学，理工类多为理科中文+数学（+物理·化学）"),
         ("学费", "中文授课 **18,000~22,000 元/年**（文学·教育·历史·哲学 18,000 / 理学·工学·经济·管理·法学 20,000 / 艺术 22,000，按目录）· 英文授课 **25,000~30,000 元/年** · **重庆大学—新加坡理工大学土木工程联合培养 65,000 元/年**（在重庆大学 2.5 年，之后 1.5 年由新加坡理工大学按新币收取）"),
@@ -58,7 +59,7 @@ PAGES = [
         ("Deadline", "**31 May 2027**, Beijing time, for self-funded applicants; scholarship deadlines follow each scholarship's own guide"),
         ("Majors", "**59 in the catalogue**: **53 taught in Chinese** (literature, education, history and philosophy; science, engineering, economics, management and law; art) and **six in English** (business administration, mechanical design manufacturing and automation, civil engineering, electrical engineering and automation, materials engineering, and the CQU–Singapore Institute of Technology civil engineering joint programme)"),
         ("Eligibility", "A non-Chinese citizen with a valid ordinary passport and **a high-school diploma or above**, **aged 18 to 30 when self-funded** and **18 to 25 for scholarships**; former Chinese nationals and applicants with a Chinese parent follow Ministry of Education document **JW〔2020〕12**"),
-        ("Chinese-taught language", "**HSK 4 at 210 or above**; some majors ask for **HSK 5**, as listed in the catalogue"),
+        ("Chinese-taught language", "**HSK 4 at 210 or above**; some majors ask for **HSK 5** — English, Japanese, German, Materials Science and Engineering and Metallurgical Engineering need **HSK 5 at 180 or above**, as listed in the catalogue"),
         ("English-taught language", "Non-native speakers need **IELTS 6.0 or TOEFL 80 or above**, or proof that the previous degree was taught entirely in English, or proof of a year or more studying in an English-speaking country"),
         ("CSCA", "**Every undergraduate applicant submits a valid CSCA report**; subjects are set per major in the catalogue and **the test language must match the teaching language**. The guide states no minimum score; humanities routes usually take humanities Chinese and mathematics, science and engineering routes science Chinese with mathematics, physics or chemistry"),
         ("Tuition", "Chinese-taught **18,000 to 22,000 RMB a year** (18,000 for literature, education, history and philosophy; 20,000 for science, engineering, economics, management and law; 22,000 for art), English-taught **25,000 to 30,000**, and **65,000 for the CQU–SIT civil engineering joint programme** for 2.5 years at Chongqing, after which 1.5 years are billed by SIT in Singapore dollars"),
@@ -97,12 +98,12 @@ PAGES = [
         {"id": "eligibility", "label": "ELIGIBILITY", "h": "HSK 4 级 210，部分专业 5 级", "body": [
             ("p", "申请人须为**非中国国籍**、持有效普通护照，身心健康、品学兼优，具有**高中或以上学历**。年龄：**自费 18~30 周岁**、**奖学金 18~25 周岁**。"),
             ("table", {"head": ["项目", "要求"], "rows": [
-                ["中文授课", "**HSK 4 级 210**（部分专业 **HSK 5 级**，见目录）"],
+                ["中文授课", "**HSK 4 级 210**（部分专业 **HSK 5 级 180**：英语·日语·德语·材料科学与工程·冶金工程，见目录）"],
                 ["英文授课", "**IELTS 6.0 / TOEFL 80**，或全英文授课证明，或英语国家学习 1 年以上证明"],
                 ["CSCA", "**全部申请人**，科目按专业，**考试语言与授课语言一致**"],
                 ["年龄", "自费 **18~30** / 奖学金 **18~25**"],
             ]}),
-            ("note", "英文授课的 CQU—SIT 土木联合培养还要求 **HSK 4 级 210** —— 英文项目里唯一带汉语门槛的一个。"),
+            ("note", "英文授课的 CQU—SIT 土木联合培养还要求 **HSK 4 级 210** —— 英文项目里唯一带汉语门槛的一个。中文授课中英语·日语·德语·材料科学与工程·冶金工程 5 个专业要求 **HSK 5 级 180 分以上**。"),
         ]},
         {"id": "apply", "label": "HOW TO APPLY", "h": "材料 12 项，个人陈述 800 字", "body": [
             ("p", "申请全部在线完成：在**重庆大学国际学生在线服务系统**注册、填表、上传原件彩色扫描件，并在截止前**在线支付 600 元报名费**。"),
@@ -204,7 +205,7 @@ PAGES = [
         {"label_zh": "重庆大学留学生事务管理中心「留学重大」— 2027 年重庆大学来华留学本科生招生简章", "label_en": "Chongqing University international students office — 2027 undergraduate prospectus for international students", "url": "https://study.cqu.edu.cn/lxsq/zsxx/xlxm/zqbkszsjz.htm"},
         {"label_zh": "重庆大学「留学重大」— 费用标准", "label_en": "Chongqing University — fee standards", "url": "http://study.cqu.edu.cn/lxsq/fybz.htm"},
         {"label_zh": "2027—2028 学年重庆大学来华留学本科招生专业目录（学校附件 xlsx，英文授课 6 行·中文授课 53 行）", "label_en": "Chongqing University 2027-2028 undergraduate major catalogue (school attachment, six English-taught and 53 Chinese-taught rows)", "url": "https://study.cqu.edu.cn/lxsq/zsxx/xlxm/zqbkszsjz.htm"},
-        {"kind": "cafe", "label_zh": "韩语原版简章 — 重庆大学 2027 本科", "label_en": "Daum cafe — Chongqing University 2027 bachelor's (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/990"},
+        {"kind": "cafe", "label_zh": "韩语原版简章 — 重庆大学 2027 本科（扩展版）", "label_en": "Daum cafe — Chongqing University 2027 bachelor's (expanded edition, Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/1055"},
     ],
 },
 
