@@ -87,7 +87,7 @@ PAGES = [
             ("table", {"head": ["大学", "机构代码", "截止", "中文 / 英文语言要求", "申请费"], "rows": [
                 ["**西南财经大学**", "**10651**", "**02-20**", "中文 HSK 4 级 180（HSK 5 级 180 直入；4 级须 1 年中文补习）/ 英文 IELTS 6.5·TOEFL 90·Duolingo 120", "**600 元**（不退）"],
                 ["**成都中医药大学**", "**10633**", "**02-21**（CSC 系统 03-10）", "中文 HSK 4 级 180（中文授课只）", "简章未列"],
-                ["**西南石油大学**", "**10615**", "**02-26**", "英文授课只：IELTS 6.0·TOEFL 80·Duolingo 120", "注册费 600 元 + 保险 1,000 元/年（200 元自付）"],
+                ["**西南石油大学**", "**10615**", "**02-26**", "英文授课只：IELTS 6.0·TOEFL 80·Duolingo 120", "注册费 600 元 + 保险 1,000 元/年（200 元自付） · [专页](swpu-csc-2027.html)"],
                 ["**四川大学**", "**10610**", "**02-28**（第二批）", "中文 文科 HSK 5 级 180 · 理工医农 HSK 4 级 180 / 英文 IELTS 6.0·TOEFL 80", "600 元（学校年度指南）"],
                 ["**电子科技大学**", "**10614**", "**03-01**", "中文 HSK 6 级 180 / 英文 IELTS 5.5·TOEFL 80", "**420 元**（不退）"],
                 ["**西南交通大学**", "**10613**", "**03-08**（第二批 5 月中旬）", "中文 HSK 4 级 180 / 英文 IELTS 6.0·TOEFL 80", "**400 元**（不退）"],
@@ -163,7 +163,7 @@ PAGES = [
             ("table", {"head": ["University", "Agency", "Deadline", "Chinese / English requirement", "Fee"], "rows": [
                 ["**Southwestern University of Finance and Economics (SWUFE)**", "**10651**", "**20 February**", "Chinese: HSK 4 at 180 (HSK 5 at 180 enters the degree directly; HSK 4 at 180 takes one year of Chinese preparation) / English: IELTS 6.5, TOEFL 90, Duolingo 120", "**600 RMB** (non-refundable)"],
                 ["**Chengdu University of Traditional Chinese Medicine (CDUTCM)**", "**10633**", "**21 February** (CSC system 10 March)", "Chinese: HSK 4 at 180 (Chinese-taught only)", "not stated"],
-                ["**Southwest Petroleum University (SWPU)**", "**10615**", "**26 February**", "English-taught only: IELTS 6.0, TOEFL 80, Duolingo 120", "registration 600 RMB + insurance 1,000 RMB a year (200 self-paid)"],
+                ["**Southwest Petroleum University (SWPU)**", "**10615**", "**26 February**", "English-taught only: IELTS 6.0, TOEFL 80, Duolingo 120", "registration 600 RMB + insurance 1,000 RMB a year (200 self-paid) · [page](swpu-csc-2027.html)"],
                 ["**Sichuan University (SCU)**", "**10610**", "**28 February** (second round)", "Chinese: humanities HSK 5 at 180, science, engineering, medicine and agriculture HSK 4 at 180 / English: IELTS 6.0, TOEFL 80", "600 RMB (university annual guide)"],
                 ["**UESTC**", "**10614**", "**1 March**", "Chinese: HSK 6 at 180 / English: IELTS 5.5, TOEFL 80", "**420 RMB** (non-refundable)"],
                 ["**Southwest Jiaotong University (SWJTU)**", "**10613**", "**8 March** (second round mid-May)", "Chinese: HSK 4 at 180 / English: IELTS 6.0, TOEFL 80", "**400 RMB** (non-refundable)"],
