@@ -1,5 +1,5 @@
 {
- "version": "2026-12-24c",
+ "version": "2026-12-24d",
  "updated": "2026-12-24",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
@@ -468,6 +468,14 @@
    "en": "NEEPU CSC High-Level"
   },
   {
+   "date": "2027-02-19",
+   "slug": "hohai-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/67",
+   "ko": "하해대 CSC 고수평",
+   "zh": "河海大学 CSC 高水平",
+   "en": "Hohai University CSC High-Level"
+  },
+  {
    "date": "2027-02-20",
    "slug": "ynufe-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/58",
@@ -490,6 +498,14 @@
    "ko": "동남대 CSC 고수평",
    "zh": "东南大学 CSC 高水平",
    "en": "Southeast University CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "nwafu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/Oul2/894",
+   "ko": "서북농림과기대 석·박사",
+   "zh": "西北农林科技大学 硕士·博士",
+   "en": "Northwest A&F University Master's and PhD"
   },
   {
    "date": "2027-03-01",

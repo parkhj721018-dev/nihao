@@ -938,6 +938,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hnnu-grad-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/hohai-csc-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/hohai-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/hohai-undergrad.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -1460,6 +1469,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuist-undergrad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/nuist-undergrad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/nuist-undergrad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/nwafu-grad-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nwafu-grad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/nwafu-grad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/nwafu-grad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nwafu-undergrad.html</loc>
@@ -3919,6 +3937,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hnnu-grad-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/hohai-csc-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/hohai-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/hohai-undergrad.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -4441,6 +4468,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuist-undergrad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/nuist-undergrad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/nuist-undergrad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/nwafu-grad-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nwafu-grad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/nwafu-grad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/nwafu-grad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nwafu-undergrad.html</loc>
