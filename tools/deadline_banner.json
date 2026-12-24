@@ -1,6 +1,6 @@
 {
- "version": "2026-12-24f",
- "updated": "2026-12-24 17:00",
+ "version": "2026-12-24g",
+ "updated": "2026-12-24 21:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -484,6 +484,22 @@
    "en": "NUIST CSC High-Level"
   },
   {
+   "date": "2027-02-15",
+   "slug": "yzu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/83",
+   "ko": "양주대 CSC 고수평",
+   "zh": "扬州大学 CSC 高水平",
+   "en": "Yangzhou University CSC High-Level"
+  },
+  {
+   "date": "2027-02-15",
+   "slug": "swu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/85",
+   "ko": "서남대 CSC 고수평",
+   "zh": "西南大学 CSC 高水平",
+   "en": "Southwest University CSC High-Level"
+  },
+  {
    "date": "2027-02-18",
    "slug": "neepu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/56",
@@ -522,6 +538,14 @@
    "ko": "서남재경대 CSC 고수평",
    "zh": "西南财经大学 CSC 高水平",
    "en": "SWUFE CSC High-Level"
+  },
+  {
+   "date": "2027-02-25",
+   "slug": "nuaa-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/82",
+   "ko": "남경항공항천대 CSC 고수평",
+   "zh": "南京航空航天大学 CSC 高水平",
+   "en": "NUAA CSC High-Level"
   },
   {
    "date": "2027-02-26",
@@ -572,6 +596,22 @@
    "en": "ZUEL CSC High-Level"
   },
   {
+   "date": "2027-02-28",
+   "slug": "cug-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/78",
+   "ko": "중국지질대(무한) CSC 고수평",
+   "zh": "中国地质大学（武汉） CSC 高水平",
+   "en": "China University of Geosciences (Wuhan) CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "chd-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/81",
+   "ko": "장안대 CSC 고수평",
+   "zh": "长安大学 CSC 高水平",
+   "en": "Chang'an University CSC High-Level"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -596,6 +636,22 @@
    "en": "Yanbian CSC High-Level"
   },
   {
+   "date": "2027-03-01",
+   "slug": "ytu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/79",
+   "ko": "연태대 CSC 고수평",
+   "zh": "烟台大学 CSC 高水平",
+   "en": "Yantai University CSC High-Level"
+  },
+  {
+   "date": "2027-03-01",
+   "slug": "dpu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/80",
+   "ko": "대련공업대 CSC 고수평",
+   "zh": "大连工业大学 CSC 高水平",
+   "en": "Dalian Polytechnic University CSC High-Level"
+  },
+  {
    "date": "2027-03-05",
    "slug": "usst-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/66",
@@ -618,6 +674,14 @@
    "ko": "하남중의약대 CSC 고수평",
    "zh": "河南中医药大学 CSC 高水平",
    "en": "Henan TCM University CSC High-Level"
+  },
+  {
+   "date": "2027-03-10",
+   "slug": "dlufl-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/84",
+   "ko": "대련외대 CSC 고수평",
+   "zh": "大连外国语大学 CSC 高水平",
+   "en": "Dalian University of Foreign Languages CSC High-Level"
   }
  ]
 }
