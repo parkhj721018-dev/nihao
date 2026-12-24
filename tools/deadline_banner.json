@@ -1,6 +1,6 @@
 {
- "version": "2026-12-24e",
- "updated": "2026-12-24",
+ "version": "2026-12-24f",
+ "updated": "2026-12-24 17:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -308,6 +308,14 @@
    "en": "Jiangsu Normal University spring Chinese"
   },
   {
+   "date": "2027-01-03",
+   "slug": "kmmu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/74",
+   "ko": "곤명의과대 CSC 고수평",
+   "zh": "昆明医科大学 CSC 高水平",
+   "en": "Kunming Medical University CSC High-Level"
+  },
+  {
    "date": "2027-01-05",
    "slug": "ybu-language-2027",
    "url": "https://cafe.daum.net/nihaoabroad/7jVm/154",
@@ -460,6 +468,22 @@
    "en": "Anhui Medical University CSC High-Level"
   },
   {
+   "date": "2027-02-14",
+   "slug": "jiangnan-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/73",
+   "ko": "강남대 CSC 고수평",
+   "zh": "江南大学 CSC 高水平",
+   "en": "Jiangnan University CSC High-Level"
+  },
+  {
+   "date": "2027-02-15",
+   "slug": "nuist-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/72",
+   "ko": "남경정보공정대 CSC 고수평",
+   "zh": "南京信息工程大学 CSC 高水平",
+   "en": "NUIST CSC High-Level"
+  },
+  {
    "date": "2027-02-18",
    "slug": "neepu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/56",
@@ -492,6 +516,14 @@
    "en": "Dalian Jiaotong CSC High-Level"
   },
   {
+   "date": "2027-02-20",
+   "slug": "swufe-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/76",
+   "ko": "서남재경대 CSC 고수평",
+   "zh": "西南财经大学 CSC 高水平",
+   "en": "SWUFE CSC High-Level"
+  },
+  {
    "date": "2027-02-26",
    "slug": "swpu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/71",
@@ -522,6 +554,22 @@
    "ko": "서북농림과기대 석·박사",
    "zh": "西北农林科技大学 硕士·博士",
    "en": "Northwest A&F University Master's and PhD"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "lzu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/75",
+   "ko": "란주대 CSC 고수평",
+   "zh": "兰州大学 CSC 高水平",
+   "en": "Lanzhou University CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "zuel-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/77",
+   "ko": "중남재경정법대 CSC 고수평",
+   "zh": "中南财经政法大学 CSC 高水平",
+   "en": "ZUEL CSC High-Level"
   },
   {
    "date": "2027-03-01",
