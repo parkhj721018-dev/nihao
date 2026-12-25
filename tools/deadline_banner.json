@@ -1,6 +1,6 @@
 {
- "version": "2026-12-25b",
- "updated": "2026-12-25 13:00",
+ "version": "2026-12-25c",
+ "updated": "2026-12-25 17:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -492,6 +492,14 @@
    "en": "USTC CSC High-Level"
   },
   {
+   "date": "2027-01-30",
+   "slug": "fzu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/109",
+   "ko": "푸저우대 CSC 고수평",
+   "zh": "福州大学 CSC 高水平",
+   "en": "Fuzhou University CSC High-Level"
+  },
+  {
    "date": "2027-01-31",
    "slug": "neu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/87",
@@ -514,6 +522,14 @@
    "ko": "칭다오과기대 CSC 고수평",
    "zh": "青岛科技大学 CSC 高水平",
    "en": "Qingdao University of Science and Technology CSC High-Level"
+  },
+  {
+   "date": "2027-02-01",
+   "slug": "shou-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/108",
+   "ko": "상하이해양대 CSC 고수평",
+   "zh": "上海海洋大学 CSC 高水平",
+   "en": "Shanghai Ocean University CSC High-Level"
   },
   {
    "date": "2027-02-10",
@@ -716,6 +732,14 @@
    "en": "BUCT CSC High-Level"
   },
   {
+   "date": "2027-02-28",
+   "slug": "bjut-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/110",
+   "ko": "북경공업대 CSC 고수평",
+   "zh": "北京工业大学 CSC 高水平",
+   "en": "Beijing University of Technology CSC High-Level"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -850,6 +874,22 @@
    "ko": "남경중의약대 CSC 고수평",
    "zh": "南京中医药大学 CSC 高水平",
    "en": "Nanjing University of Chinese Medicine CSC High-Level"
+  },
+  {
+   "date": "2027-03-15",
+   "slug": "cugb-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/111",
+   "ko": "중국지질대(베이징) CSC 고수평",
+   "zh": "中国地质大学（北京） CSC 高水平",
+   "en": "China University of Geosciences (Beijing) CSC High-Level"
+  },
+  {
+   "date": "2027-03-20",
+   "slug": "ahnu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/107",
+   "ko": "안후이사범대 CSC 고수평",
+   "zh": "安徽师范大学 CSC 高水平",
+   "en": "Anhui Normal University CSC High-Level"
   }
  ]
 }
