@@ -305,10 +305,9 @@ PAGES = [
                     ["**国籍·健康**", "非中国籍公民，持有效护照，身心健康，无犯罪记录"],
                     ["**硕士**", "**18 周岁以上 35 周岁以下**，学士学位以上"],
                     ["**博士**", "**40 周岁以下**，硕士学位以上"],
-                    ["**中文授课**", "HSK 4 级（180 分）以上，或高中以上学历以中文完成；未达标者建议先读本校 1 年自费预科"],
+                    ["**中文授课**", "HSK 4 级或以上，或高中以上学历以中文完成；未达标者建议先读本校 1 年自费预科"],
                     ["**英文授课**", "**TOEFL 85 分以上 / IELTS 6.5 分以上 / TOEIC 750 分以上 / Duolingo English Test 110 分以上**，或本科以上学习阶段以英文授课"],
-                    ["**导师**", "**北京工业大学导师接收函（Supervisor Acceptance Letter）** — 申请材料之一，申请前须先联系导师"],
-                    ["**其他**", "不得以本人母语的英语、法语或其他第三语言或文化作为研究方向"]
+                    ["**导师**", "**北京工业大学导师接收函（Supervisor Acceptance Letter）** — 申请材料之一，申请前须先联系导师"]
                 ]}],
                 ["note", "中文授课的硕士·博士专业与英文授课的部分硕士·博士专业见学校在线申请系统公布的专业目录；最终招生专业以学校官网公布为准。"]
             ]
@@ -386,8 +385,7 @@ PAGES = [
                     ["**PhD**", "**Under 40**, master's degree or above"],
                     ["**Chinese-taught**", "HSK Level 4 (180) or above, or a high-school-or-above diploma completed in Chinese; below that, a one-year self-funded BJUT preparatory course is advised"],
                     ["**English-taught**", "**TOEFL 85+, IELTS 6.5+, TOEIC 750+ or Duolingo English Test 110+**, or a bachelor's-level programme taught in English"],
-                    ["**Supervisor**", "**BJUT Supervisor Acceptance Letter** — one of the required documents; contact the supervisor before applying"],
-                    ["**Other**", "May not choose English, French or another third language or culture that is the applicant's mother tongue as the research direction"]
+                    ["**Supervisor**", "**BJUT Supervisor Acceptance Letter** — one of the required documents; contact the supervisor before applying"]
                 ]}],
                 ["note", "Chinese-taught master's and doctoral programmes and the English-taught programmes are listed in the online application system; the final programme list follows the university website."]
             ]
