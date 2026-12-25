@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nihaouhak.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ahmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ahmu-csc-2027.html"/>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/anhui-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/anhui-csc-b-2027.html"/>
@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/beijing-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/beijing-csc-b-2027.html"/>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/beijing-municipal-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/beijing-municipal-scholarship-2027.html"/>
@@ -240,6 +240,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bucm-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/buct-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buct-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buct-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buct-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/buct-grad-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -277,7 +286,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cas-anso.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cas-anso.html"/>
@@ -322,7 +331,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ccnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ccnu-csc-2027.html"/>
@@ -331,7 +340,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cdutcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cdutcm-csc-2027.html"/>
@@ -340,7 +349,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/chd-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/chd-csc-2027.html"/>
@@ -373,6 +382,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cmu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/cnu-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cnu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cnu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cnu-csc-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cnu-spring-2027.html</loc>
@@ -430,7 +448,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csc-excellence.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csc-excellence.html"/>
@@ -439,7 +457,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csc-high-level.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-high-level.html"/>
@@ -449,7 +467,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csc-korea-type-a.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-korea-type-a.html"/>
@@ -486,7 +504,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csust-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csust-cgs-2027.html"/>
@@ -540,7 +558,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cug-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cug-csc-2027.html"/>
@@ -620,6 +638,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cupb-csc-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/cupl-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cupl-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cupl-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cupl-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/dcb-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -657,7 +684,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/djtu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/djtu-csc-2027.html"/>
@@ -666,7 +693,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/dlufl-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dlufl-csc-2027.html"/>
@@ -693,7 +720,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/dpu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dpu-csc-2027.html"/>
@@ -702,7 +729,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/dufe-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dufe-cgs-2027.html"/>
@@ -739,7 +766,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ecnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ecnu-csc-2027.html"/>
@@ -784,6 +811,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ecupl-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/fafu-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fafu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/fafu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/fafu-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/fjmu-undergrad-2027.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -822,7 +858,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/fujian-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fujian-csc-b-2027.html"/>
@@ -831,7 +867,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/fujian-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fujian-scholarship-2027.html"/>
@@ -876,7 +912,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/gxu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gxu-csc-2027.html"/>
@@ -894,7 +930,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hactcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hactcm-csc-2027.html"/>
@@ -903,7 +939,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hainanu-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainanu-csc-b-2027.html"/>
@@ -921,7 +957,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hainnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainnu-csc-2027.html"/>
@@ -930,7 +966,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hebmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hebmu-csc-2027.html"/>
@@ -957,7 +993,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/henu-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/henu-cgs-2027.html"/>
@@ -1020,7 +1056,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hohai-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
@@ -1056,7 +1092,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hubei-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hubei-csc-b-2027.html"/>
@@ -1084,7 +1120,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hunan-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hunan-csc-b-2027.html"/>
@@ -1129,7 +1165,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hzau-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hzau-csc-2027.html"/>
@@ -1138,7 +1174,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/imu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/imu-csc-2027.html"/>
@@ -1156,7 +1192,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jiangnan-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-csc-2027.html"/>
@@ -1183,7 +1219,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jiangsu-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangsu-csc-b-2027.html"/>
@@ -1210,7 +1246,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jisu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jisu-csc-2027.html"/>
@@ -1219,7 +1255,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jlu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jlu-csc-2027.html"/>
@@ -1264,7 +1300,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/kmmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/kmmu-csc-2027.html"/>
@@ -1273,7 +1309,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/kust-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/kust-cgs-2027.html"/>
@@ -1282,7 +1318,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/liaoning-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/liaoning-csc-b-2027.html"/>
@@ -1300,7 +1336,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/lnu-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lnu-cgs-2027.html"/>
@@ -1308,8 +1344,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/lnu-cgs-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/lnutcm-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lnutcm-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/lnutcm-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/lnutcm-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/lzu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lzu-csc-2027.html"/>
@@ -1381,7 +1426,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ncu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ncu-csc-2027.html"/>
@@ -1390,7 +1435,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/neepu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/neepu-csc-2027.html"/>
@@ -1435,7 +1480,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/neu-liaoning-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/neu-liaoning-scholarship-2027.html"/>
@@ -1498,7 +1543,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nju-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nju-csc-2027.html"/>
@@ -1553,7 +1598,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njupt-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njupt-csc-2027.html"/>
@@ -1562,7 +1607,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/njust-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njust-csc-2027.html"/>
@@ -1598,7 +1643,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nuaa-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuaa-csc-2027.html"/>
@@ -1625,7 +1670,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/nuist-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuist-csc-2027.html"/>
@@ -1661,7 +1706,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ouc-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ouc-csc-2027.html"/>
@@ -1817,7 +1862,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/scholarships-local.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/scholarships-local.html"/>
@@ -1908,7 +1953,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sdnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sdnu-csc-2027.html"/>
@@ -1962,7 +2007,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/seu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/seu-csc-2027.html"/>
@@ -1980,7 +2025,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shaanxi-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shaanxi-csc-b-2027.html"/>
@@ -1989,7 +2034,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shandong-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shandong-csc-b-2027.html"/>
@@ -1998,7 +2043,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shanghai-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shanghai-csc-b-2027.html"/>
@@ -2007,7 +2052,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shanghai-sgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shanghai-sgs-2027.html"/>
@@ -2100,7 +2145,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shu-scholarships.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shu-scholarships.html"/>
@@ -2136,7 +2181,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sichuan-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sichuan-csc-b-2027.html"/>
@@ -2191,7 +2236,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/snnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/snnu-csc-2027.html"/>
@@ -2209,7 +2254,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sufe-csc-2027.html"/>
@@ -2245,7 +2290,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sus-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sus-scholarship-2027.html"/>
@@ -2263,7 +2308,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swfu-ynsch-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swfu-ynsch-2027.html"/>
@@ -2308,7 +2353,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swpu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swpu-csc-2027.html"/>
@@ -2326,7 +2371,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swu-csc-2027.html"/>
@@ -2344,7 +2389,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swufe-csc-2027.html"/>
@@ -2390,7 +2435,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tianjin-municipal-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tianjin-municipal-scholarship-2027.html"/>
@@ -2471,7 +2516,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tjutcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tjutcm-csc-2027.html"/>
@@ -2617,7 +2662,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/usst-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/usst-csc-2027.html"/>
@@ -2689,7 +2734,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/whut-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/whut-csc-2027.html"/>
@@ -2698,7 +2743,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/wmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/wmu-csc-2027.html"/>
@@ -2771,7 +2816,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xju-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xju-csc-2027.html"/>
@@ -2780,7 +2825,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xmu-csc-2027.html"/>
@@ -2825,7 +2870,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/xsyu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xsyu-csc-2027.html"/>
@@ -2843,7 +2888,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ybu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ybu-csc-2027.html"/>
@@ -2870,7 +2915,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ymu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ymu-csc-2027.html"/>
@@ -2888,7 +2933,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ynu-yunnan-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ynu-yunnan-scholarship-2027.html"/>
@@ -2897,7 +2942,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ynufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ynufe-csc-2027.html"/>
@@ -2906,7 +2951,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ysu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ysu-csc-2027.html"/>
@@ -2915,7 +2960,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ytu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ytu-csc-2027.html"/>
@@ -2924,7 +2969,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/yzu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/yzu-csc-2027.html"/>
@@ -2933,7 +2978,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zhejiang-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zhejiang-csc-b-2027.html"/>
@@ -2969,7 +3014,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zju-zhejiang-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zju-zhejiang-scholarship-2027.html"/>
@@ -3024,7 +3069,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zuel-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zuel-csc-2027.html"/>
@@ -3042,7 +3087,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zust-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zust-csc-2027.html"/>
@@ -3318,7 +3363,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -3328,7 +3373,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/"/>
@@ -3338,7 +3383,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ahmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ahmu-csc-2027.html"/>
@@ -3356,7 +3401,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/anhui-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/anhui-csc-b-2027.html"/>
@@ -3374,7 +3419,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/beijing-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/beijing-csc-b-2027.html"/>
@@ -3383,7 +3428,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/beijing-municipal-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/beijing-municipal-scholarship-2027.html"/>
@@ -3545,6 +3590,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/bucm-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/buct-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buct-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buct-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buct-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/buct-grad-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -3582,7 +3636,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cas-anso.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cas-anso.html"/>
@@ -3627,7 +3681,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ccnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ccnu-csc-2027.html"/>
@@ -3636,7 +3690,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cdutcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cdutcm-csc-2027.html"/>
@@ -3645,7 +3699,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/chd-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/chd-csc-2027.html"/>
@@ -3678,6 +3732,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cmu-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cmu-undergrad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/cnu-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cnu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cnu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cnu-csc-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cnu-spring-2027.html</loc>
@@ -3735,7 +3798,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csc-excellence.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csc-excellence.html"/>
@@ -3744,7 +3807,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csc-high-level.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-high-level.html"/>
@@ -3754,7 +3817,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csc-korea-type-a.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/csc-korea-type-a.html"/>
@@ -3791,7 +3854,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csust-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csust-cgs-2027.html"/>
@@ -3845,7 +3908,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cug-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cug-csc-2027.html"/>
@@ -3925,6 +3988,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cupb-csc-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/cupl-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cupl-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/cupl-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/cupl-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/dcb-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
@@ -3962,7 +4034,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/djtu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/djtu-csc-2027.html"/>
@@ -3971,7 +4043,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/dlufl-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dlufl-csc-2027.html"/>
@@ -3998,7 +4070,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/dpu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dpu-csc-2027.html"/>
@@ -4007,7 +4079,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/dufe-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/dufe-cgs-2027.html"/>
@@ -4044,7 +4116,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ecnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ecnu-csc-2027.html"/>
@@ -4089,6 +4161,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ecupl-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/fafu-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fafu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/fafu-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/fafu-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/fjmu-undergrad-2027.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -4127,7 +4208,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/fujian-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fujian-csc-b-2027.html"/>
@@ -4136,7 +4217,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/fujian-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/fujian-scholarship-2027.html"/>
@@ -4181,7 +4262,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/gxu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gxu-csc-2027.html"/>
@@ -4199,7 +4280,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hactcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hactcm-csc-2027.html"/>
@@ -4208,7 +4289,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hainanu-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainanu-csc-b-2027.html"/>
@@ -4226,7 +4307,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hainnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainnu-csc-2027.html"/>
@@ -4235,7 +4316,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hebmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hebmu-csc-2027.html"/>
@@ -4262,7 +4343,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/henu-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/henu-cgs-2027.html"/>
@@ -4325,7 +4406,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hohai-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hohai-csc-2027.html"/>
@@ -4361,7 +4442,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hubei-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hubei-csc-b-2027.html"/>
@@ -4389,7 +4470,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hunan-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hunan-csc-b-2027.html"/>
@@ -4434,7 +4515,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hzau-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hzau-csc-2027.html"/>
@@ -4443,7 +4524,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/imu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/imu-csc-2027.html"/>
@@ -4461,7 +4542,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jiangnan-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-csc-2027.html"/>
@@ -4488,7 +4569,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jiangsu-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangsu-csc-b-2027.html"/>
@@ -4515,7 +4596,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jisu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jisu-csc-2027.html"/>
@@ -4524,7 +4605,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jlu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jlu-csc-2027.html"/>
@@ -4569,7 +4650,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/kmmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/kmmu-csc-2027.html"/>
@@ -4578,7 +4659,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/kust-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/kust-cgs-2027.html"/>
@@ -4587,7 +4668,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/liaoning-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/liaoning-csc-b-2027.html"/>
@@ -4605,7 +4686,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/lnu-cgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lnu-cgs-2027.html"/>
@@ -4613,8 +4694,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/lnu-cgs-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/lnutcm-csc-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lnutcm-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/lnutcm-csc-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/lnutcm-csc-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/lzu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/lzu-csc-2027.html"/>
@@ -4686,7 +4776,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ncu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ncu-csc-2027.html"/>
@@ -4695,7 +4785,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/neepu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/neepu-csc-2027.html"/>
@@ -4740,7 +4830,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/neu-liaoning-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/neu-liaoning-scholarship-2027.html"/>
@@ -4803,7 +4893,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nju-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nju-csc-2027.html"/>
@@ -4858,7 +4948,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njupt-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njupt-csc-2027.html"/>
@@ -4867,7 +4957,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/njust-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/njust-csc-2027.html"/>
@@ -4903,7 +4993,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nuaa-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuaa-csc-2027.html"/>
@@ -4930,7 +5020,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/nuist-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/nuist-csc-2027.html"/>
@@ -4966,7 +5056,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ouc-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ouc-csc-2027.html"/>
@@ -5122,7 +5212,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/scholarships-local.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/scholarships-local.html"/>
@@ -5213,7 +5303,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sdnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sdnu-csc-2027.html"/>
@@ -5267,7 +5357,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/seu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/seu-csc-2027.html"/>
@@ -5285,7 +5375,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shaanxi-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shaanxi-csc-b-2027.html"/>
@@ -5294,7 +5384,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shandong-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shandong-csc-b-2027.html"/>
@@ -5303,7 +5393,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shanghai-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shanghai-csc-b-2027.html"/>
@@ -5312,7 +5402,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shanghai-sgs-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shanghai-sgs-2027.html"/>
@@ -5405,7 +5495,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shu-scholarships.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shu-scholarships.html"/>
@@ -5441,7 +5531,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sichuan-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sichuan-csc-b-2027.html"/>
@@ -5496,7 +5586,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/snnu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/snnu-csc-2027.html"/>
@@ -5514,7 +5604,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sufe-csc-2027.html"/>
@@ -5550,7 +5640,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sus-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sus-scholarship-2027.html"/>
@@ -5568,7 +5658,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swfu-ynsch-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swfu-ynsch-2027.html"/>
@@ -5613,7 +5703,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swpu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swpu-csc-2027.html"/>
@@ -5631,7 +5721,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swu-csc-2027.html"/>
@@ -5649,7 +5739,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swufe-csc-2027.html"/>
@@ -5695,7 +5785,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tianjin-municipal-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tianjin-municipal-scholarship-2027.html"/>
@@ -5776,7 +5866,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tjutcm-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tjutcm-csc-2027.html"/>
@@ -5922,7 +6012,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/usst-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/usst-csc-2027.html"/>
@@ -5994,7 +6084,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/whut-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/whut-csc-2027.html"/>
@@ -6003,7 +6093,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/wmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/wmu-csc-2027.html"/>
@@ -6076,7 +6166,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xju-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xju-csc-2027.html"/>
@@ -6085,7 +6175,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xmu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xmu-csc-2027.html"/>
@@ -6130,7 +6220,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/xsyu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/xsyu-csc-2027.html"/>
@@ -6148,7 +6238,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ybu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ybu-csc-2027.html"/>
@@ -6175,7 +6265,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ymu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ymu-csc-2027.html"/>
@@ -6193,7 +6283,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ynu-yunnan-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ynu-yunnan-scholarship-2027.html"/>
@@ -6202,7 +6292,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ynufe-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ynufe-csc-2027.html"/>
@@ -6211,7 +6301,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ysu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ysu-csc-2027.html"/>
@@ -6220,7 +6310,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ytu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ytu-csc-2027.html"/>
@@ -6229,7 +6319,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/yzu-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/yzu-csc-2027.html"/>
@@ -6238,7 +6328,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zhejiang-csc-b-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zhejiang-csc-b-2027.html"/>
@@ -6274,7 +6364,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zju-zhejiang-scholarship-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zju-zhejiang-scholarship-2027.html"/>
@@ -6329,7 +6419,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zuel-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zuel-csc-2027.html"/>
@@ -6347,7 +6437,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zust-csc-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zust-csc-2027.html"/>

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-25a",
- "updated": "2026-12-25 09:00",
+ "version": "2026-12-25b",
+ "updated": "2026-12-25 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -468,6 +468,14 @@
    "en": "ZJUT March Chinese course"
   },
   {
+   "date": "2027-01-15",
+   "slug": "cupl-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/105",
+   "ko": "중국정법대 CSC 고수평",
+   "zh": "中国政法大学 CSC 高水平",
+   "en": "China University of Political Science and Law CSC High-Level"
+  },
+  {
    "date": "2027-01-16",
    "slug": "bjut-undergrad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/Oul3/1033",
@@ -548,6 +556,14 @@
    "en": "Southwest University CSC High-Level"
   },
   {
+   "date": "2027-02-15",
+   "slug": "fafu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/106",
+   "ko": "복건농림대 CSC 고수평",
+   "zh": "福建农林大学 CSC 高水平",
+   "en": "Fujian Agriculture and Forestry University CSC High-Level"
+  },
+  {
    "date": "2027-02-18",
    "slug": "neepu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/56",
@@ -602,6 +618,14 @@
    "ko": "천진외국어대 CSC 고수평",
    "zh": "天津外国语大学 CSC 高水平",
    "en": "Tianjin Foreign Studies University CSC High-Level"
+  },
+  {
+   "date": "2027-02-21",
+   "slug": "cnu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/103",
+   "ko": "수도사범대 CSC 고수평",
+   "zh": "首都师范大学 CSC 高水平",
+   "en": "Capital Normal University CSC High-Level"
   },
   {
    "date": "2027-02-25",
@@ -684,6 +708,14 @@
    "en": "CUMTB CSC High-Level"
   },
   {
+   "date": "2027-02-28",
+   "slug": "buct-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/104",
+   "ko": "베이징화공대 CSC 고수평",
+   "zh": "北京化工大学 CSC 高水平",
+   "en": "BUCT CSC High-Level"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -746,6 +778,14 @@
    "ko": "중국석유대(베이징) CSC 고수평",
    "zh": "中国石油大学（北京）CSC 高水平",
    "en": "China University of Petroleum (Beijing) CSC High-Level"
+  },
+  {
+   "date": "2027-03-01",
+   "slug": "lnutcm-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/102",
+   "ko": "요녕중의약대 CSC 고수평",
+   "zh": "辽宁中医药大学 CSC 高水平",
+   "en": "Liaoning TCM University CSC High-Level"
   },
   {
    "date": "2027-03-05",
