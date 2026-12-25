@@ -386,9 +386,9 @@ PAGES = [
                     ["**国际中文教师奖学金**（仅限国际中文教育专业）", "全额", "≤35 周岁", "HSK 5 级 ≥210 及 HSKK 5 级 ≥60"],
                     ["**广东省政府来粤留学生奖学金**（仅限已被录取的自费生）", "20,000 元一次性资助", "≤35 周岁", "HSK 5 级 ≥180"]
                 ]}],
-                ["p", "华南师范大学是国家「**双一流**」建设高校、「**211 工程**」重点建设大学、广东省高水平大学重点建设高校。学校设有 **4 个学部、35 个学院、9 个研究院（中心）**；有硕博士授权一级学科，物理学为国家「双一流」建设学科。校区分布为「三校区四校园」：广州校区（石牌、大学城）、佛山校区（南海）、汕尾校区（滨海），总占地面积 **5,328 亩**。"],
+                ["p", "华南师范大学是国家「**双一流**」建设高校、「**211 工程**」重点建设大学、广东省高水平大学重点建设高校。学校设有 **4 个学部、35 个学院**；物理学为国家「双一流」建设学科。校区分布为「三校区四校园」：广州校区（石牌、大学城）、佛山校区（南海）、汕尾校区（滨海），总占地面积 **5,328 亩**。"],
                 ["p", "**中外合作办学**：**数字经济（025800）**和**大数据技术与工程（085411）**由华南师范大学与法国雷恩高等商学院合办，学生在两校均注册学籍：中方颁发华南师范大学硕士研究生毕业证书、硕士学位证书；法方按专业颁发金融数据智能理学硕士或商务数据分析理学硕士学位证书。获得外方学位证书不以出国学习一段时间为必要条件；毕业前须提供托业（TOEIC）785 分、托福（TOEFL）80 分或雅思 6.0 分以上任一成绩证明。每年招生专业将有所调整，以学校国际交流合作处官网当年公布为准。"],
-                ["note", "学校与费用数字来自学校国际交流合作处 2026-12-16 发布的 2027 年国际学生（硕士生）招生简章（PDF）；中文版院系简介来自学校官方简介（2026 年 9 月更新）。"]
+                ["note", "学校与费用数字来自学校国际交流合作处 2026-12-16 发布的 2027 年国际学生（硕士生）招生简章（PDF）；院系及校区数字来自学校公开简介。"]
             ]
         }
     ],
@@ -479,9 +479,9 @@ PAGES = [
                     ["**International Chinese Language Teachers Scholarship** (International Chinese Education only)", "full", "≤35", "HSK Level 5 ≥210 and HSKK Level 5 ≥60"],
                     ["**Guangdong Provincial Government Scholarship** (admitted self-funded students only)", "20,000 RMB one-time", "≤35", "HSK Level 5 ≥180"]
                 ]}],
-                ["p", "South China Normal University is a national **Double First-Class** university, a **211 Project** key university and a key high-level university of Guangdong Province. It has **4 faculties, 35 schools and 9 research institutes (centres)**; Physics is a national Double First-Class discipline. Its **four campuses in three cities** are Guangzhou (Shipai and University Town), Foshan (Nanhai) and Shanwei (Binhai), covering **5,328 mu**."],
+                ["p", "South China Normal University is a national **Double First-Class** university, a **211 Project** key university and a key high-level university of Guangdong Province. It has **4 faculties and 35 schools**; Physics is a national Double First-Class discipline. Its **four campuses in three cities** are Guangzhou (Shipai and University Town), Foshan (Nanhai) and Shanwei (Binhai), covering **5,328 mu**."],
                 ["p", "**Cooperative programmes**: **Digital Economy (025800)** and **Big Data Technology and Engineering (085411)** are run with Rennes School of Business (France), with students registered at both institutions. SCNU awards the master's graduation certificate and master's degree; Rennes awards a Master of Science in Financial Data Intelligence or in Data and Business Analytics. A period of study abroad is not required for the foreign degree, but before graduation students must provide TOEIC 785, TOEFL 80 or IELTS 6.0 or above. Programmes are adjusted each year; check the International Office website for the current list."],
-                ["note", "University and fee figures come from the 2027 Admission Brochure for International Master's Students (PDF, 16 December 2026) of the SCNU International Office; the school profile comes from the official university profile (updated September 2026)."]
+                ["note", "University and fee figures come from the 2027 Admission Brochure for International Master's Students (PDF, 16 December 2026) of the SCNU International Office; faculty and campus figures come from the university's public profile."]
             ]
         }
     ],
