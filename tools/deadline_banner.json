@@ -1,6 +1,6 @@
 {
- "version": "2026-12-25c",
- "updated": "2026-12-25 17:00",
+ "version": "2026-12-25d",
+ "updated": "2026-12-25 21:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -580,6 +580,14 @@
    "en": "Fujian Agriculture and Forestry University CSC High-Level"
   },
   {
+   "date": "2027-02-15",
+   "slug": "bit-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/112",
+   "ko": "북경이공대 CSC 고수평",
+   "zh": "北京理工大学 CSC 高水平",
+   "en": "Beijing Institute of Technology CSC High-Level"
+  },
+  {
    "date": "2027-02-18",
    "slug": "neepu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/56",
@@ -652,12 +660,28 @@
    "en": "NUAA CSC High-Level"
   },
   {
+   "date": "2027-02-25",
+   "slug": "cmu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/115",
+   "ko": "중국의과대 CSC 고수평",
+   "zh": "中国医科大学 CSC 高水平",
+   "en": "China Medical University CSC High-Level"
+  },
+  {
    "date": "2027-02-26",
    "slug": "swpu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/71",
    "ko": "서남석유대 CSC 고수평",
    "zh": "西南石油大学 CSC 高水平",
    "en": "Southwest Petroleum CSC High-Level"
+  },
+  {
+   "date": "2027-02-26",
+   "slug": "cufe-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/116",
+   "ko": "중앙재경대 CSC 고수평",
+   "zh": "中央财经大学 CSC 高水平",
+   "en": "Central University of Finance and Economics CSC High-Level"
   },
   {
    "date": "2027-02-28",
@@ -738,6 +762,22 @@
    "ko": "북경공업대 CSC 고수평",
    "zh": "北京工业大学 CSC 高水平",
    "en": "Beijing University of Technology CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "ynnu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/113",
+   "ko": "윈난사범대 CSC 고수평",
+   "zh": "云南师范大学 CSC 高水平",
+   "en": "Yunnan Normal University CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "synu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/114",
+   "ko": "선양사범대 CSC 고수평",
+   "zh": "沈阳师范大学 CSC 高水平",
+   "en": "Shenyang Normal University CSC High-Level"
   },
   {
    "date": "2027-03-01",
@@ -890,6 +930,14 @@
    "ko": "안후이사범대 CSC 고수평",
    "zh": "安徽师范大学 CSC 高水平",
    "en": "Anhui Normal University CSC High-Level"
+  },
+  {
+   "date": "2027-06-10",
+   "slug": "scnu-master-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/117",
+   "ko": "화남사범대 국제학생 석사",
+   "zh": "华南师范大学 国际学生硕士",
+   "en": "South China Normal University International Master's"
   }
  ]
 }
