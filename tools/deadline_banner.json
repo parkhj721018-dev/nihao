@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26c",
- "updated": "2026-12-26 17:00",
+ "version": "2026-12-26d",
+ "updated": "2026-12-26 21:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -498,6 +498,14 @@
    "ko": "산둥제2의과대 임상의학",
    "zh": "山东第二医科大学 临床医学",
    "en": "Shandong Second Medical University Clinical Medicine"
+  },
+  {
+   "date": "2027-01-15",
+   "slug": "cupl-language-2027-spring",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/145",
+   "ko": "중국정법대 중국어 연수",
+   "zh": "中国政法大学 汉语进修",
+   "en": "China University of Political Science and Law Chinese Language"
   },
   {
    "date": "2027-01-16",
@@ -1084,6 +1092,14 @@
    "en": "Anhui Normal University CSC High-Level"
   },
   {
+   "date": "2027-04-01",
+   "slug": "caa-phd-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/146",
+   "ko": "중국미술학원 박사",
+   "zh": "中国美术学院 博士",
+   "en": "China Academy of Art PhD"
+  },
+  {
    "date": "2027-04-30",
    "slug": "cafa-undergrad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/144",
@@ -1146,6 +1162,22 @@
    "ko": "남경재경대 국제학생 학부",
    "zh": "南京财经大学 国际学生本科",
    "en": "Nanjing University of Finance and Economics International Undergraduate"
+  },
+  {
+   "date": "2027-06-15",
+   "slug": "nufe-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/147",
+   "ko": "남경재경대 석·박사",
+   "zh": "南京财经大学 硕博",
+   "en": "Nanjing University of Finance and Economics Master and PhD"
+  },
+  {
+   "date": "2027-06-15",
+   "slug": "hnucm-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/148",
+   "ko": "호남중의약대 국제학생",
+   "zh": "湖南中医药大学 国际学生",
+   "en": "Hunan University of Chinese Medicine International Students"
   },
   {
    "date": "2027-07-15",
