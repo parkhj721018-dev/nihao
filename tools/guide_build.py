@@ -18,6 +18,11 @@ import importlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://nihaouhak.com"
+# 2026-12-27: 중국 베이징 현지 법인(영업집조 원문) — 푸터 맨 아래에 표기
+LEGAL_LINE = {
+    "zh": "北京当地注册法人: 北京思达递安教育咨询有限公司 (统一社会信用代码: 91110108329576152L)",
+    "en": "Beijing Registered Entity: 北京思达递安教育咨询有限公司 (USCC: 91110108329576152L)",
+}
 
 OG_IMAGE = SITE + "/assets/og-default.jpg"
 LOGO_IMAGE = SITE + "/assets/logo-512.png"
@@ -212,6 +217,9 @@ FOOT = """
     <p>© 2026 {brand_name} · 1999 {city}</p>
     <p>{note}</p>
     <p><a href="../">{home}</a> · <a href="../#consult">{consult}</a> · <a href="../#deadlines">{admissions}</a></p>
+  </div>
+  <div class="wrap g-foot-bottom">
+    <p>{legal}</p>
   </div>
 </footer>
 
@@ -456,6 +464,7 @@ def build_page(p, lang, all_pages, komap=None):
         home=L["home"],
         consult=L["consult"],
         admissions=L["admissions"],
+        legal=LEGAL_LINE[lang],
     )
     return head + hero + foot
 
@@ -549,6 +558,7 @@ def build_hub(pages, lang):
         brand_name="你好留学" if lang == "zh" else "Nihao Study Abroad",
         city="北京" if lang == "zh" else "Beijing",
         note=esc(L["foot_note"]), home=L["home"], consult=L["consult"], admissions=L["admissions"],
+        legal=LEGAL_LINE[lang],
     )
     page_html = head + hero + foot
     try:

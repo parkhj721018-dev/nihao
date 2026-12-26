@@ -707,6 +707,7 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   border-top: 1px solid rgba(255, 255, 255, .09);
   font-size: 11.5px; color: rgba(201, 196, 184, .46);
 }
+.foot-bottom .foot-legal { display: inline-block; margin-top: 3px; color: rgba(201, 196, 184, .52); }
 
 /* ---------------------------------------------------------------- 모바일 하단 버튼 · 토스트 */
 .m-bar { display: none; }
