@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26b",
- "updated": "2026-12-26 13:00",
+ "version": "2026-12-26c",
+ "updated": "2026-12-26 17:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -492,6 +492,14 @@
    "en": "China University of Political Science and Law CSC High-Level"
   },
   {
+   "date": "2027-01-15",
+   "slug": "sdsmu-clinical-2027-spring",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/140",
+   "ko": "산둥제2의과대 임상의학",
+   "zh": "山东第二医科大学 临床医学",
+   "en": "Shandong Second Medical University Clinical Medicine"
+  },
+  {
    "date": "2027-01-16",
    "slug": "bjut-undergrad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/Oul3/1033",
@@ -860,6 +868,14 @@
    "en": "Changchun University of Science and Technology CSC High-Level"
   },
   {
+   "date": "2027-02-28",
+   "slug": "seu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/143",
+   "ko": "동남대 국제학생 연구생",
+   "zh": "东南大学 国际学生研究生",
+   "en": "Southeast University International Graduate"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -946,6 +962,14 @@
    "ko": "광주중의약대 CSC 고수평",
    "zh": "广州中医药大学 CSC 高水平",
    "en": "Guangzhou University of Chinese Medicine CSC High-Level"
+  },
+  {
+   "date": "2027-03-01",
+   "slug": "bisu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/141",
+   "ko": "북경제2외대 CSC 고수평",
+   "zh": "北京第二外国语学院 CSC 高水平",
+   "en": "Beijing International Studies University CSC High-Level"
   },
   {
    "date": "2027-03-05",
@@ -1060,6 +1084,14 @@
    "en": "Anhui Normal University CSC High-Level"
   },
   {
+   "date": "2027-04-30",
+   "slug": "cafa-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/144",
+   "ko": "중앙미술학원 학부",
+   "zh": "中央美术学院 本科",
+   "en": "Central Academy of Fine Arts Undergraduate"
+  },
+  {
    "date": "2027-05-01",
    "slug": "nnu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/123",
@@ -1082,6 +1114,14 @@
    "ko": "남경임업대 국제학생 석사",
    "zh": "南京林业大学 国际学生硕士",
    "en": "Nanjing Forestry University International Master's"
+  },
+  {
+   "date": "2027-06-01",
+   "slug": "bsu-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/142",
+   "ko": "북경체육대 국제학생",
+   "zh": "北京体育大学 国际学生",
+   "en": "Beijing Sport University International Students"
   },
   {
    "date": "2027-06-10",
