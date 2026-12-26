@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26a",
- "updated": "2026-12-26 09:00",
+ "version": "2026-12-26b",
+ "updated": "2026-12-26 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -668,6 +668,14 @@
    "en": "Nanjing Normal University CSC High-Level"
   },
   {
+   "date": "2027-02-20",
+   "slug": "tufe-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/139",
+   "ko": "천진재경대 CSC 고수평",
+   "zh": "天津财经大学 CSC 高水平",
+   "en": "Tianjin University of Finance and Economics CSC High-Level"
+  },
+  {
    "date": "2027-02-21",
    "slug": "tjfsu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/86",
@@ -844,6 +852,14 @@
    "en": "Beijing Technology and Business University CSC High-Level"
   },
   {
+   "date": "2027-02-28",
+   "slug": "cust-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/137",
+   "ko": "장춘리공대 CSC 고수평",
+   "zh": "长春理工大学 CSC 高水平",
+   "en": "Changchun University of Science and Technology CSC High-Level"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -996,6 +1012,14 @@
    "en": "Nanjing University of Chinese Medicine CSC High-Level"
   },
   {
+   "date": "2027-03-10",
+   "slug": "cupes-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/136",
+   "ko": "수도체육학원 CSC 고수평",
+   "zh": "首都体育学院 CSC 高水平",
+   "en": "Capital University of Physical Education and Sports CSC High-Level"
+  },
+  {
    "date": "2027-03-12",
    "slug": "jxnu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/128",
@@ -1018,6 +1042,14 @@
    "ko": "광동외대 신한학계획 번역석사",
    "zh": "广东外语外贸大学 新汉学计划翻译硕士",
    "en": "GDUFS New Sinology Translation Master"
+  },
+  {
+   "date": "2027-03-15",
+   "slug": "neau-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/138",
+   "ko": "동북농업대 CSC 고수평",
+   "zh": "东北农业大学 CSC 高水平",
+   "en": "Northeast Agricultural University CSC High-Level"
   },
   {
    "date": "2027-03-20",
