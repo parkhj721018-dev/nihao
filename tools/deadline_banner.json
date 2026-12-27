@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27a",
- "updated": "2026-12-27 09:00",
+ "version": "2026-12-27b",
+ "updated": "2026-12-27 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -1292,12 +1292,44 @@
    "en": "Beijing Institute of Graphic Communication Bachelor's"
   },
   {
+   "date": "2027-06-30",
+   "slug": "ntu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/168",
+   "ko": "남통대 학부",
+   "zh": "南通大学 本科",
+   "en": "Nantong University Bachelor's"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "bistu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/170",
+   "ko": "북경정보과기대 학부",
+   "zh": "北京信息科技大学 本科",
+   "en": "Beijing Information Science and Technology University Bachelor's"
+  },
+  {
+   "date": "2027-07-01",
+   "slug": "hljucm-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/169",
+   "ko": "흑룡강중의약대 학부",
+   "zh": "黑龙江中医药大学 本科",
+   "en": "Heilongjiang University of Chinese Medicine Bachelor's"
+  },
+  {
    "date": "2027-07-15",
    "slug": "htu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/129",
    "ko": "하남사범대 국제학생",
    "zh": "河南师范大学 国际学生",
    "en": "Henan Normal University International Students"
+  },
+  {
+   "date": "2027-07-31",
+   "slug": "sxtcm-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/171",
+   "ko": "산서중의약대 학부",
+   "zh": "山西中医药大学 本科",
+   "en": "Shanxi University of Chinese Medicine Bachelor's"
   }
  ]
 }
