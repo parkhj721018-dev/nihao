@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26d",
- "updated": "2026-12-26 21:00",
+ "version": "2026-12-27a",
+ "updated": "2026-12-27 09:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -106,6 +106,14 @@
    "ko": "장쑤대 봄학기 본과",
    "zh": "江苏大学 春季本科",
    "en": "Jiangsu University spring bachelor's"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "buaa-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/156",
+   "ko": "북경항공항천대 CSC 고수평",
+   "zh": "北京航空航天大学 CSC 高水平",
+   "en": "Beihang CSC High-Level"
   },
   {
    "date": "2026-12-30",
@@ -564,6 +572,14 @@
    "en": "Shanghai Ocean University CSC High-Level"
   },
   {
+   "date": "2027-02-01",
+   "slug": "shmtu-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/150",
+   "ko": "상하이해사대 학부·석·박사",
+   "zh": "上海海事大学 本科·硕博",
+   "en": "Shanghai Maritime University Bachelor's, Master's and PhD"
+  },
+  {
    "date": "2027-02-10",
    "slug": "ahmu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/60",
@@ -626,6 +642,22 @@
    "ko": "북경이공대 CSC 고수평",
    "zh": "北京理工大学 CSC 高水平",
    "en": "Beijing Institute of Technology CSC High-Level"
+  },
+  {
+   "date": "2027-02-15",
+   "slug": "gmu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/152",
+   "ko": "귀주의과대 학부·어학",
+   "zh": "贵州医科大学 本科·语言",
+   "en": "Guizhou Medical University Bachelor's and Language"
+  },
+  {
+   "date": "2027-02-15",
+   "slug": "sut-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/157",
+   "ko": "심양공업대 CSC 고수평",
+   "zh": "沈阳工业大学 CSC 高水平",
+   "en": "Shenyang University of Technology CSC High-Level"
   },
   {
    "date": "2027-02-18",
@@ -1108,12 +1140,44 @@
    "en": "Central Academy of Fine Arts Undergraduate"
   },
   {
+   "date": "2027-04-30",
+   "slug": "xtu-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/166",
+   "ko": "샹탄대 국제학생",
+   "zh": "湘潭大学 国际学生",
+   "en": "Xiangtan University International Students"
+  },
+  {
    "date": "2027-05-01",
    "slug": "nnu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/123",
    "ko": "남경사범대 국제학생 석·박사",
    "zh": "南京师范大学 国际学生硕博",
    "en": "Nanjing Normal University International Master's and PhD"
+  },
+  {
+   "date": "2027-05-15",
+   "slug": "cupl-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/158",
+   "ko": "중국정법대 외국인 학부",
+   "zh": "中国政法大学 外国留学生本科",
+   "en": "CUPL International Bachelor's"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "zjut-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/153",
+   "ko": "저장공업대 석·박사",
+   "zh": "浙江工业大学 硕博",
+   "en": "Zhejiang University of Technology Master's and PhD"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "cdutcm-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/155",
+   "ko": "성도중의약대 학부",
+   "zh": "成都中医药大学 本科",
+   "en": "Chengdu University of TCM Bachelor's"
   },
   {
    "date": "2027-05-31",
@@ -1132,12 +1196,36 @@
    "en": "Nanjing Forestry University International Master's"
   },
   {
+   "date": "2027-05-31",
+   "slug": "yangtzeu-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/160",
+   "ko": "장강대 국제학생",
+   "zh": "长江大学 国际学生",
+   "en": "Yangtze University International Students"
+  },
+  {
    "date": "2027-06-01",
    "slug": "bsu-intl-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/142",
    "ko": "북경체육대 국제학생",
    "zh": "北京体育大学 国际学生",
    "en": "Beijing Sport University International Students"
+  },
+  {
+   "date": "2027-06-01",
+   "slug": "btbu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/165",
+   "ko": "북경공상대 학부",
+   "zh": "北京工商大学 本科",
+   "en": "Beijing Technology and Business University Bachelor's"
+  },
+  {
+   "date": "2027-06-06",
+   "slug": "jsnu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/163",
+   "ko": "강소사범대 학부",
+   "zh": "江苏师范大学 本科",
+   "en": "Jiangsu Normal University Bachelor's"
   },
   {
    "date": "2027-06-10",
@@ -1178,6 +1266,30 @@
    "ko": "호남중의약대 국제학생",
    "zh": "湖南中医药大学 国际学生",
    "en": "Hunan University of Chinese Medicine International Students"
+  },
+  {
+   "date": "2027-06-15",
+   "slug": "swufe-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/154",
+   "ko": "서남재경대 석·박사",
+   "zh": "西南财经大学 硕博",
+   "en": "SWUFE Master's and PhD"
+  },
+  {
+   "date": "2027-06-20",
+   "slug": "ahtcm-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/159",
+   "ko": "안후이중의약대 학부·대학원",
+   "zh": "安徽中医药大学 本科·研究生",
+   "en": "Anhui University of Chinese Medicine Bachelor's and Graduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "bigc-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/162",
+   "ko": "북경인쇄학원 학부",
+   "zh": "北京印刷学院 本科",
+   "en": "Beijing Institute of Graphic Communication Bachelor's"
   },
   {
    "date": "2027-07-15",
