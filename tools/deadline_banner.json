@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27c",
- "updated": "2026-12-27 17:00",
+ "version": "2026-12-27d",
+ "updated": "2026-12-27 21:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -1052,6 +1052,14 @@
    "en": "Huaqiao University CSC High-Level"
   },
   {
+   "date": "2027-03-05",
+   "slug": "xidian-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/180",
+   "ko": "서안전자과기대 대학원",
+   "zh": "西安电子科技大学 研究生",
+   "en": "Xidian University Graduate"
+  },
+  {
    "date": "2027-03-08",
    "slug": "swjtu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/90",
@@ -1308,6 +1316,14 @@
    "en": "Shandong University of Technology Bachelor's"
   },
   {
+   "date": "2027-06-15",
+   "slug": "swu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/181",
+   "ko": "서남대 대학원",
+   "zh": "西南大学 研究生",
+   "en": "Southwest University Graduate"
+  },
+  {
    "date": "2027-06-20",
    "slug": "ahtcm-intl-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/159",
@@ -1338,6 +1354,14 @@
    "ko": "북경정보과기대 학부",
    "zh": "北京信息科技大学 本科",
    "en": "Beijing Information Science and Technology University Bachelor's"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "hainanu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/177",
+   "ko": "하이난대 대학원",
+   "zh": "海南大学 研究生",
+   "en": "Hainan University Graduate"
   },
   {
    "date": "2027-07-01",
