@@ -1,0 +1,558 @@
+# -*- coding: utf-8 -*-
+"""요강 상세 페이지 콘텐츠 — 2026-12-28 09:00 동기화분 (1/7)
+
+- 福州大学 2027 国际学生硕士·博士 — 카페 V6Iw/182
+- 湘潭大学 2027 国际学生硕士·博士 — 카페 V6Iw/183
+
+원문(카페 공개 글)에 있는 값만 실었고, 학교 직통 연락처(전화·메일·지원 URL)는 넣지 않았다.
+"""
+
+PAGES = [
+
+# ────────────────────────────────────────────────────────────── 福州大学 2027 硕·博
+{
+    "slug": "fzu-grad-2027",
+    "cat": "grad",
+    "order": 182,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/182",
+    "checked": "2026. 12. 28",
+    "title_zh": "福州大学 2027 年国际学生硕士·博士招生 — 硕士 75 个中文授课专业 + 1 个英文授课专业，博士 32 个中文授课专业，4 月 30 日截止，学费 20,000~30,000 元/年，HSK 5 级 180",
+    "title_en": "Fuzhou University 2027 International Master's and PhD Admission — 75 Chinese-taught and 1 English-taught master's major, 32 Chinese-taught PhD majors, deadline 30 April, tuition 20,000–30,000 RMB a year, HSK Level 5 180",
+    "crumb_zh": "福州大学 国际学生硕士·博士（2027）",
+    "crumb_en": "Fuzhou University — International Master's and PhD (2027)",
+    "eyebrow_zh": "福建·福州 · 国家「双一流」·「211 工程」· 部省合建 · 1958 年 · 学生 6 万余 / 2027 年硕士·博士 — 硕士 中文授课 75 个专业（21 个学院·研究院）+ 英文授课 1 个（土木工程）· 博士 中文授课 32 个专业 + 英文授课 5 个学院（领域） / 申请 公告日起 ~ 2027-04-30 · CSC 2027-01-30 · 2027 年 9 月入学 · 硕士 3 年·博士 4 年 / 学费 硕士 20,000 元（艺术 30,000 元）· 博士 25,000 元/年 · 申请费 无 · 宿舍 2 人间 3,500 元/年 / 中文授课 HSK 5 级 180 · 英文授课 TOEFL iBT 80 或 IELTS Academic 6.0 / 硕士 30 周岁以下·博士 35 周岁以下（2027-09-01 基准） / 中国政府奖学金（机构代码 10386）· 福建省政府外国留学生奖学金·福州大学奖学金",
+    "eyebrow_en": "FUZHOU, FUJIAN · DOUBLE FIRST-CLASS · 211 PROJECT · BUILT BY PROVINCE AND MINISTRY · 1958 / 2027 MASTER'S AND PHD — MASTER'S: 75 CHINESE-TAUGHT MAJORS (21 SCHOOLS/INSTITUTES) + 1 ENGLISH-TAUGHT (CIVIL ENGINEERING) · PHD: 32 CHINESE-TAUGHT MAJORS + 5 ENGLISH-TAUGHT SCHOOLS / APPLY FROM ANNOUNCEMENT TO 30 APRIL 2027 · CSC 30 JANUARY 2027 · ENTRY SEPTEMBER 2027 · MASTER'S 3 YEARS, PHD 4 YEARS / TUITION MASTER'S 20,000 RMB (ART 30,000), PHD 25,000 RMB A YEAR · NO APPLICATION FEE · DORMITORY DOUBLE ROOM 3,500 RMB A YEAR / CHINESE-TAUGHT HSK LEVEL 5 180 · ENGLISH-TAUGHT TOEFL iBT 80 OR IELTS ACADEMIC 6.0 / MASTER'S 30 OR UNDER, PHD 35 OR UNDER (AS OF 1 SEPTEMBER 2027) / CHINESE GOVERNMENT SCHOLARSHIP (INSTITUTION CODE 10386) · FUJIAN PROVINCIAL SCHOLARSHIP · FUZHOU UNIVERSITY SCHOLARSHIP",
+    "h1_zh": "福州大学 2027 年国际学生硕士·博士招生",
+    "h1_en": "Fuzhou University: 2027 International Master's and PhD Admission",
+    "sub_zh": "福州 · 硕士 中文 75 + 英文 1 个专业 · 博士 中文 32 + 英文 5 个学院 · 2027-04-30 截止 · 2027 年 9 月入学 · 硕士 3 年·博士 4 年 · 学费 20,000~30,000 元/年 · 无申请费 · HSK 5 级 180 / TOEFL 80·IELTS 6.0",
+    "sub_en": "Fuzhou · master's 75 Chinese-taught + 1 English-taught major · PhD 32 Chinese-taught + 5 English-taught schools · deadline 30 April 2027 · entry September 2027 · master's 3 years, PhD 4 years · tuition 20,000–30,000 RMB a year · no application fee · HSK Level 5 180 / TOEFL 80, IELTS 6.0",
+    "desc_zh": "福州大学 2027 年国际学生硕士·博士：申请至 2027 年 4 月 30 日（中国政府奖学金 1 月 30 日），9 月入学。硕士中文授课 75 个专业、英文授课 1 个（土木工程）；博士中文授课 32 个专业、英文授课 5 个学院。学费硕士 20,000 元（艺术 30,000 元）、博士 25,000 元/年，无申请费。中文 HSK 5 级 180，英文 TOEFL iBT 80 或 IELTS 6.0。",
+    "desc_en": "Fuzhou University 2027 international master's and PhD: apply by 30 April 2027 (Chinese Government Scholarship 30 January), entry September. 75 Chinese-taught and 1 English-taught master's majors; 32 Chinese-taught PhD majors and 5 English-taught schools. Tuition master's 20,000 RMB (art 30,000), PhD 25,000 RMB a year, no application fee. Chinese HSK Level 5 180; English TOEFL iBT 80 or IELTS 6.0.",
+    "lead_zh": "**福州大学（Fuzhou University）2027 年国际学生硕士·博士招生简章**由学校对外合作交流处于 2026 年 11 月 18 日公布。学校位于**福建省福州市**，是**国家「双一流」建设高校、「211 工程」重点建设大学、福建省人民政府与教育部共建高校**，1958 年创办。**申请自公告日起，到 2027 年 4 月 30 日截止**（中国政府奖学金申请者须在 **2027 年 1 月 30 日**前寄达纸质原件并完成 CSC 系统网上申请），**2027 年 9 月秋季入学**；硕士一般 **3 年**、博士一般 **4 年**。**招生规模**：硕士中文授课 **75 个专业（21 个学院·研究院）**、英文授课 **1 个（土木工程学院 土木工程）**；博士中文授课 **32 个专业**、英文授课 **5 个学院（领域）**另文公布——土木工程学院（岩土·结构·桥梁与隧道）、电气工程与自动化学院（电工理论与新技术·电气工程及其自动化）、生物科学与工程学院（生物医药）、建筑与城市规划学院（乡村规划）、法学院（法学）。**申请资格**：持有效外国普通护照的非中国籍公民，无犯罪记录、身体健康；**以 2027 年 9 月 1 日为基准，硕士 30 周岁以下、博士 35 周岁以下**；硕士须有学士学位（或应届毕业），博士须有硕士学位（或应届毕业）；原中国籍或华人后裔取得外国国籍者，须通过入学阶段的国籍预审和入学后公安机关的国籍审查。**语言**：中文授课 **HSK 5 级 180 分以上**（此前学历为中文授课者可用学校授课语言证明代替，马来西亚华文独立中学毕业生免中文成绩）；英文授课 **TOEFL iBT 80 以上或 IELTS Academic 6.0 以上**（此前学历为英文授课者用学校证明代替，英语为官方语言国家者免英文成绩）。外语类硕士专业另考外国语学院语言测试。**材料 13 项**（A4 纸一式 2 份、按顺序一次**邮寄**，不接受邮件·传真·电话申请，材料不退还）：① 入学申请表·奖学金申请表（本人亲笔签名）② 护照信息页复印件（有效期至 2027 年 12 月 30 日以后）③ 近照 3 张（2 寸白底，电子版另发邮件）④ 经公证的最高学历毕业证·学位证（应届生交学校盖章的预毕业证明）⑤ 经公证的此前全部学历成绩单 ⑥ 推荐信 2 封（副教授以上，含姓名·单位·职称·联系方式与签名）⑦ 语言成绩 ⑧ 学习·研究计划书（中文或英文，1,000 字以上）⑨ 个人介绍（学历·经历与留学理由）⑩ 《外国人体格检查记录》（6 个月以内，照片·印章·医生签名齐全）⑪ 无犯罪记录证明（提交前 6 个月以内）⑫ 论文·获奖·研究成果·资格证及文体交流活动证明（如有）⑬ 未获奖学金者在录取后补交经济担保及中国境内担保人材料。**流程**：邮寄材料 → 入学资格与材料完整性审查 → 学院学术评估（专业基础·学习能力·语言能力·交流能力，必要时远程视频面试或专业能力测试）→ **2027 年 7 月底**邮件通知录取 → 领录取通知书和 JW202 表申请 X 签证 → 报到时核验原件。**费用**：**无申请费**（教材费自付）；**学费 硕士 20,000 元/年（艺术 30,000 元）· 博士 25,000 元/年**（人文·经管·法学与理工同价）；**宿舍 2 人间 3,500 元/年**（学校分配）；保险 800 元/年；体检与居留许可约 2,000 元。**奖学金**：**中国政府奖学金（B 类·机构代码 10386）**须在 2027-01-30 前寄到原件并在 CSC 系统申请；**福建省政府外国留学生奖学金**与**福州大学外国留学生奖学金**支持内容相同（学费·住宿·保险与生活费），按学年逐年申请、每年评审；CSC 申请者可同时申请，无需另交材料，从录取者中选拔。学校有 27 个学院及 1 所附属省立医院，**ESI 世界前 1% 学科 13 个（化学·工程·材料科学前 1‰）**，在校本科生 4 万余人、硕博研究生 2 万余人。",
+    "lead_en": "**Fuzhou University's 2027 International Master's and PhD Admission Guide** was published by the university's Office of International Cooperation and Exchange on 18 November 2026. The university is in **Fuzhou, Fujian**, and is a **Double First-Class university, a 211 Project key university and a university jointly built by the Fujian Provincial Government and the Ministry of Education**, founded in 1958. **Applications run from the announcement date until 30 April 2027** (Chinese Government Scholarship applicants must have the paper originals delivered by **30 January 2027** and complete the online CSC application), with **entry in September 2027** for the autumn semester; the master's normally takes **3 years** and the PhD **4 years**. **Places**: master's — **75 Chinese-taught majors (21 schools and institutes)** and **1 English-taught major (Civil Engineering, School of Civil Engineering)**; PhD — **32 Chinese-taught majors** and **5 English-taught schools (fields)** announced separately: Civil Engineering (geotechnical, structural, bridge and tunnel), Electrical Engineering and Automation (electrical theory and new technology, electrical engineering and automation), Biological Science and Engineering (biomedicine), Architecture and Urban Planning (rural planning) and Law (law). **Eligibility**: non-Chinese nationals with a valid ordinary foreign passport, no criminal record and good health; **as of 1 September 2027, master's applicants 30 or under and PhD applicants 35 or under**; a bachelor's degree for the master's (or final-year status) and a master's degree for the PhD; former Chinese nationals or descendants who acquired foreign nationality must pass a nationality pre-review at admission and a public security nationality review after entry. **Language**: Chinese-taught — **HSK Level 5 180 or above** (a school certificate of Chinese-medium study replaces it; Malaysian Chinese independent secondary school graduates are exempt); English-taught — **TOEFL iBT 80 or above, or IELTS Academic 6.0 or above** (a school certificate replaces it for English-medium study; applicants from countries where English is an official language are exempt). Foreign-language master's majors also sit a test at the School of Foreign Languages. **13 documents** (A4, two copies, sent in order **by post only** — no email, fax or phone applications; documents are not returned): ① application form and scholarship form (signed in person) ② passport information page (valid until after 30 December 2027) ③ three recent 2-inch colour photos on a white background (electronic copy by email) ④ notarised highest diploma and degree certificate (stamped pre-graduation certificate for final-year students) ⑤ notarised transcripts of all previous study ⑥ two recommendation letters (associate professor or above, with name, employer, title, contact details and signature) ⑦ language scores ⑧ study and research plan (Chinese or English, 1,000+ characters) ⑨ personal statement (education, experience and reason for studying in China) ⑩ Foreigner Physical Examination Record (within 6 months, with photo, stamp and doctor's signature) ⑪ non-criminal record (issued within 6 months) ⑫ papers, awards, research results, certificates and cultural or sports exchange evidence (if any) ⑬ applicants without a scholarship submit financial guarantee documents and a guarantor in China after admission. **Process**: post documents → admission eligibility and completeness review → school academic assessment (subject foundation, learning ability, language and exchange ability; online video interview or subject test if needed) → result by email in **late July 2027** → admission notice and JW202 form for the X visa → originals checked at registration. **Fees**: **no application fee** (textbooks at own cost); **tuition master's 20,000 RMB a year (art 30,000), PhD 25,000 RMB a year** (humanities, business and law at the same rate as science and engineering); **dormitory double room 3,500 RMB a year** (assigned by the university); insurance 800 RMB a year; medical check and residence permit about 2,000 RMB. **Scholarships**: **Chinese Government Scholarship (Type B, institution code 10386)** — originals by 30 January 2027 and application in the CSC system; the **Fujian Provincial Government Scholarship for International Students** and the **Fuzhou University Scholarship** carry the same benefits (tuition, accommodation, insurance and living allowance), are applied for year by year and reviewed annually; CSC applicants may apply for them at the same time without extra documents and are selected from admitted students. The university has 27 schools and one affiliated provincial hospital, with **13 ESI top 1% disciplines (chemistry, engineering and materials science in the top 1‰)** and more than 40,000 undergraduates and 20,000 master's and doctoral students.",
+    "tags_zh": [
+        "2027 年硕士·博士 · 硕士 中文授课 75 个专业（21 个学院·研究院）+ 英文授课 1 个（土木工程）· 博士 中文授课 32 个专业 + 英文授课 5 个学院 · 申请 公告日~2027-04-30（CSC 2027-01-30）· 2027 年 9 月入学 · 硕士 3 年·博士 4 年",
+        "硕士 30 周岁以下·博士 35 周岁以下（2027-09-01 基准）· 学士·硕士学位 · 中文授课 HSK 5 级 180 · 英文授课 TOEFL iBT 80 或 IELTS Academic 6.0",
+        "材料 13 项（A4 2 份·邮寄 · 推荐信 2 封·学习研究计划 1,000 字以上·体检 6 个月·无犯罪记录 6 个月·护照有效期至 2027-12-30 以后）· 7 月底录取通知 · 报到时核验原件",
+        "无申请费 · 学费 硕士 20,000 元（艺术 30,000 元）· 博士 25,000 元/年 · 宿舍 2 人间 3,500 元/年 · 保险 800 元/年 · 体检与居留许可约 2,000 元 · 中国政府奖学金（B 类 10386）· 福建省政府奖学金·福州大学奖学金",
+    ],
+    "tags_en": [
+        "2027 master's and PhD · master's 75 Chinese-taught majors (21 schools/institutes) + 1 English-taught (Civil Engineering) · PhD 32 Chinese-taught majors + 5 English-taught schools · apply announcement – 30 April 2027 (CSC 30 January 2027) · entry September 2027 · master's 3 years, PhD 4 years",
+        "Master's 30 or under, PhD 35 or under (as of 1 September 2027) · bachelor's and master's degrees · Chinese-taught HSK Level 5 180 · English-taught TOEFL iBT 80 or IELTS Academic 6.0",
+        "13 documents (A4, two copies by post · 2 recommendation letters · study and research plan 1,000+ characters · medical record 6 months · non-criminal record 6 months · passport valid after 30 December 2027) · result late July · originals checked at registration",
+        "No application fee · tuition master's 20,000 RMB (art 30,000), PhD 25,000 RMB a year · dormitory double room 3,500 RMB a year · insurance 800 RMB a year · medical check and residence permit about 2,000 RMB · Chinese Government Scholarship (Type B 10386) · Fujian Provincial Government Scholarship · Fuzhou University Scholarship",
+    ],
+    "facts_zh": [
+        ["学校", "**福州大学（Fuzhou University）** · 福建省福州市 · 1958 年创办 · 国家「双一流」建设高校·「211 工程」重点建设大学·福建省人民政府与教育部共建 · 27 个学院及 1 所附属省立医院 · ESI 世界前 1% 学科 13 个（化学·工程·材料科学前 1‰）· 本科生 4 万余人·硕博研究生 2 万余人"],
+        ["项目", "**2027 年国际学生硕士·博士** — 硕士：中文授课 75 个专业（21 个学院·研究院）· 英文授课 1 个（土木工程学院 土木工程）· 博士：中文授课 32 个专业 · 英文授课 5 个学院（领域）：土木工程（岩土·结构·桥梁与隧道）· 电气工程与自动化（电工理论与新技术·电气工程及其自动化）· 生物科学与工程（生物医药）· 建筑与城市规划（乡村规划）· 法学（法学）· 学制 硕士 3 年·博士 4 年·中文·英文授课"],
+        ["申请时间", "**公告日起 ~ 2027 年 4 月 30 日**（期外不受理）· **中国政府奖学金：2027 年 1 月 30 日前纸质原件寄达 + CSC 系统网上申请** · **2027 年 9 月秋季入学** · 结果 2027 年 7 月底邮件通知"],
+        ["申请资格", "持有效外国普通护照的非中国籍公民 · 无犯罪记录·身体健康 · **2027 年 9 月 1 日基准：硕士 30 周岁以下·博士 35 周岁以下** · 硕士：学士学位或预毕业 · 博士：硕士学位或预毕业 · 原中国籍或华人后裔取得外国国籍者须通过国籍预审及入学后公安国籍审查"],
+        ["语言", "中文授课：**HSK 5 级 180 分以上**（此前学历中文授课可用学校证明代替；马来西亚华文独立中学毕业生免中文成绩）· 英文授课：**TOEFL iBT 80 以上 或 IELTS Academic 6.0 以上**（英文授课学历可用证明代替；英语为官方语言国家免英文成绩）· 外语类硕士另考外国语学院语言测试"],
+        ["申请材料", "**13 项**（A4 纸一式 2 份·按顺序一次邮寄·不退）：① 入学申请表·奖学金申请表（亲笔签名）② 护照信息页复印件（有效期至 2027-12-30 以后）③ 近照 3 张 2 寸白底（电子版另发）④ 公证最高学历毕业证·学位证 ⑤ 公证全部成绩单 ⑥ 推荐信 2 封（副教授以上）⑦ 语言成绩 ⑧ 学习·研究计划书 1,000 字以上 ⑨ 个人介绍 ⑩ 《外国人体格检查记录》6 个月以内 ⑪ 无犯罪记录证明 6 个月以内 ⑫ 论文·获奖·研究成果等（如有）⑬ 未获奖学金者录取后交经济担保·中国境内担保人材料（按福建省奖学金年额 硕士 4 万元·博士 5 万元 基准）"],
+        ["申请流程", "邮寄纸质材料（不接受邮件·传真·电话）→ 入学资格与材料完整性审查 → 学院学术评估（必要时远程视频面试或专业测试）→ 2027 年 7 月底邮件通知 → 录取通知书·JW202 → X 签证 → 报到时核验毕业证·成绩单·体检表原件"],
+        ["费用", "**申请费：无**（教材费自付）· **学费 硕士 20,000 元/年（艺术 30,000 元）· 博士 25,000 元/年** · **宿舍 2 人间 3,500 元/年**（学校分配）· 保险 800 元/年（留学生团体综合保险）· 体检·居留许可约 2,000 元"],
+        ["奖学金", "**中国政府奖学金 B 类（机构代码 10386）** — 2027-01-30 前原件寄达 + CSC 系统申请 · **福建省政府外国留学生奖学金·福州大学外国留学生奖学金** — 内容相同（学费·住宿·保险+生活费），按学年申请、每年评审 · CSC 申请者可同时申请，无需另交材料，从录取者中选拔"],
+    ],
+    "facts_en": [
+        ["University", "**Fuzhou University** · Fuzhou, Fujian · founded 1958 · Double First-Class · 211 Project key university · jointly built by the Fujian Provincial Government and the Ministry of Education · 27 schools and one affiliated provincial hospital · 13 ESI top 1% disciplines (chemistry, engineering and materials science in the top 1‰) · 40,000+ undergraduates and 20,000+ master's and doctoral students"],
+        ["Programmes", "**2027 international master's and PhD** — master's: 75 Chinese-taught majors (21 schools and institutes) and 1 English-taught major (Civil Engineering, School of Civil Engineering) · PhD: 32 Chinese-taught majors and 5 English-taught schools (fields): Civil Engineering (geotechnical, structural, bridge and tunnel), Electrical Engineering and Automation (electrical theory and new technology, electrical engineering and automation), Biological Science and Engineering (biomedicine), Architecture and Urban Planning (rural planning), Law (law) · master's 3 years, PhD 4 years · Chinese and English taught"],
+        ["Application period", "**Announcement date to 30 April 2027** (late applications not accepted) · **Chinese Government Scholarship: originals delivered by 30 January 2027 + online CSC application** · **entry September 2027** · result by email in late July 2027"],
+        ["Eligibility", "Non-Chinese national with a valid ordinary foreign passport · no criminal record, good health · **as of 1 September 2027: master's 30 or under, PhD 35 or under** · master's: bachelor's degree or final-year status · PhD: master's degree or final-year status · former Chinese nationals or descendants with foreign nationality must pass a nationality pre-review and a post-entry public security nationality review"],
+        ["Language", "Chinese-taught: **HSK Level 5 180 or above** (a school certificate replaces it for previous Chinese-medium study; Malaysian Chinese independent secondary school graduates are exempt) · English-taught: **TOEFL iBT 80 or above, or IELTS Academic 6.0 or above** (English-medium study certificate accepted; applicants from countries where English is an official language are exempt) · foreign-language master's majors sit a School of Foreign Languages test"],
+        ["Documents", "**13 items** (A4, two copies, sent in order once by post, not returned): ① application form and scholarship form (handwritten signature) ② passport information page (valid after 30 December 2027) ③ three recent 2-inch white-background photos (electronic copy separately) ④ notarised highest diploma and degree certificate ⑤ notarised transcripts of all study ⑥ two recommendation letters (associate professor or above) ⑦ language scores ⑧ study and research plan 1,000+ characters ⑨ personal statement ⑩ Foreigner Physical Examination Record within 6 months ⑪ non-criminal record within 6 months ⑫ papers, awards, research results, certificates (if any) ⑬ applicants without a scholarship submit a financial guarantee and a guarantor in China after admission (benchmark: Fujian scholarship annual amount — master's 40,000, PhD 50,000 RMB)"],
+        ["Process", "Post paper documents (no email, fax or phone) → eligibility and completeness review → school academic assessment (online video interview or subject test if needed) → result by email late July 2027 → admission notice and JW202 form → X visa → originals of diploma, transcripts and medical form checked at registration"],
+        ["Fees", "**Application fee: none** (textbooks at own cost) · **tuition master's 20,000 RMB a year (art 30,000), PhD 25,000 RMB a year** · **dormitory double room 3,500 RMB a year** (assigned by the university) · insurance 800 RMB a year (group comprehensive insurance for international students) · medical check and residence permit about 2,000 RMB"],
+        ["Scholarships", "**Chinese Government Scholarship Type B (institution code 10386)** — originals by 30 January 2027 + CSC system application · **Fujian Provincial Government Scholarship for International Students and Fuzhou University Scholarship** — same benefits (tuition, accommodation, insurance and living allowance), applied for by academic year and reviewed annually · CSC applicants may apply at the same time without extra documents and are selected from admitted students"],
+    ],
+    "secs_zh": [
+        {
+            "id": "programs", "label": "PROGRAMMES",
+            "h": "2027 年硕士·博士 · 硕士 中文 75 + 英文 1 个专业 · 博士 中文 32 个专业 + 英文 5 个学院 · 4 月 30 日截止 · 9 月入学",
+            "body": [
+                ["table", {"head": ["项目", "2027 年标准"], "rows": [
+                    ["**招生类别**", "国际学生硕士·博士"],
+                    ["**硕士专业**", "中文授课 75 个专业（21 个学院·研究院）· 英文授课 1 个（土木工程学院 土木工程）"],
+                    ["**博士专业**", "中文授课 32 个专业 · 英文授课 5 个学院（领域）另文公布 — 土木工程（岩土·结构·桥梁与隧道）· 电气工程与自动化（电工理论与新技术·电气工程及其自动化）· 生物科学与工程（生物医药）· 建筑与城市规划（乡村规划）· 法学（法学）"],
+                    ["**申请期间**", "公告日起 ~ 2027 年 4 月 30 日（中国政府奖学金 2027-01-30）"],
+                    ["**入学时间**", "2027 年 9 月秋季"],
+                    ["**学制**", "硕士一般 3 年 · 博士一般 4 年"],
+                    ["**授课语言**", "中文 · 英文"],
+                    ["**申请费**", "**无**（教材费自付）"],
+                    ["**学费**", "硕士 20,000 元/年（艺术 30,000 元）· 博士 25,000 元/年"],
+                    ["**宿舍·保险**", "宿舍 2 人间 3,500 元/年 · 保险 800 元/年 · 体检·居留许可约 2,000 元"],
+                ]}],
+                ["p", "硕士中文授课 75 个专业分布在电气工程、机械、数学、化学工程、土木、环境、经济、生物、外语、计算机、物理、化学、建筑、地质、矿业、医药、艺术、法学、马克思主义、人文社科等 21 个学院·研究院；外语类硕士专业须参加外国语学院语言测试。"],
+                ["note", "英文授课博士的 5 个学院（领域）为学校另行公布，未逐一列出专业名称，以上按公告所列学院与方向整理。"],
+            ],
+        },
+        {
+            "id": "eligibility", "label": "ELIGIBILITY",
+            "h": "硕士 30 周岁以下·博士 35 周岁以下 · 中文 HSK 5 级 180 · 英文 TOEFL iBT 80 / IELTS 6.0",
+            "body": [
+                ["p", "申请者须持有效外国普通护照、为非中国籍公民，无犯罪记录且身体健康。原中国国籍或华人后裔取得外国国籍者，须通过入学阶段的国籍预审和入学后公安机关的国籍审查。"],
+                ["table", {"head": ["项目", "2027 年标准"], "rows": [
+                    ["**国籍·健康**", "有效外国普通护照 · 非中国籍 · 无犯罪记录 · 身体健康"],
+                    ["**年龄**", "硕士 30 周岁以下 · 博士 35 周岁以下（2027 年 9 月 1 日基准）"],
+                    ["**学历 — 硕士**", "学士学位持有者或应届毕业（预毕业）"],
+                    ["**学历 — 博士**", "硕士学位持有者或应届毕业（预毕业）"],
+                    ["**国籍审查**", "原中国籍或华人后裔取得外国国籍者须通过国籍预审及入学后公安国籍审查"],
+                    ["**中文授课**", "HSK 5 级 180 分以上（此前学历中文授课者以学校证明代替）"],
+                    ["**英文授课**", "TOEFL iBT 80 分以上 或 IELTS Academic 6.0 分以上"],
+                    ["**语言免试**", "英语为官方语言国家者免英文成绩 · 马来西亚华文独立中学毕业生免中文成绩 · 外语类硕士另考外国语学院语言测试"],
+                    ["**学历公证**", "毕业证·学位证·成绩单须经出身国公证机关公证"],
+                ]}],
+            ],
+        },
+        {
+            "id": "documents", "label": "DOCUMENTS",
+            "h": "13 项材料 — A4 一式 2 份邮寄 · 推荐信 2 封 · 学习·研究计划 1,000 字以上 · 护照有效期至 2027-12-30 以后",
+            "body": [
+                ["p", "正式申请只接受邮寄：用 A4 纸按顺序一式 2 份一次寄出，不接受电子邮件、传真、电话申请，材料不退还，请自留副本。毕业证、学位证、成绩单须经出身国公证机关公证；非中·英文件须附公证的中文或英文译文。推荐信 2 封须由副教授以上撰写，含推荐人姓名·单位·职称·联系方式与签名。"],
+                ["table", {"head": ["序号", "提交材料（A4·2 份）"], "rows": [
+                    ["1", "福州大学国际学生入学申请表·奖学金申请表（本人亲笔签名，无签名无效）"],
+                    ["2", "护照信息页复印件（普通护照有效期至 2027-12-30 以后）"],
+                    ["3", "近照 3 张（2 寸·白底）— 电子版另发邮件"],
+                    ["4", "经公证的最高学历毕业证·学位证复印件（应届生交学校盖章的预毕业证明）"],
+                    ["5", "经公证的此前全部学历成绩单（学校盖章）"],
+                    ["6", "推荐信 2 封 — 副教授以上，含推荐人姓名·单位·职称·联系方式与签名"],
+                    ["7", "语言成绩 — HSK 5 级 180 或 TOEFL iBT 80·IELTS 6.0"],
+                    ["8", "学习·研究计划书 — 中文或英文，1,000 字以上"],
+                    ["9", "个人介绍 — 学历·经历与留学理由（中文或英文）"],
+                    ["10", "《外国人体格检查记录》— 6 个月以内，照片缺失·无印章无效"],
+                    ["11", "无犯罪记录证明 — 提交前 6 个月以内"],
+                    ["12", "论文·获奖·研究成果·资格证及文体交流活动证明（如有）"],
+                    ["13", "未获奖学金者录取后补交经济担保及中国境内担保人材料"],
+                ]}],
+            ],
+        },
+        {
+            "id": "apply", "label": "APPLY",
+            "h": "邮寄 → 资格·材料审查 → 学院学术评估 → 7 月底录取通知 → X 签证 → 报到核验原件",
+            "body": [
+                ["p", "寄出材料后，学校先审查入学资格和材料完整性——缺件或未公证即无效。通过后由学院组织专家评估专业基础、学习能力、语言能力与交流能力，必要时进行远程视频面试或专业能力测试。录取结果于 2027 年 7 月底邮件通知；被录取者领取录取通知书与 JW202 表申请 X 签证，报到时核验毕业证、成绩单、体检表原件。"],
+                ["table", {"head": ["阶段", "内容"], "rows": [
+                    ["**材料准备**", "A4 一式 2 份，邮寄（原件不寄）"],
+                    ["**邮寄申请**", "2027-04-30 前寄达指定地址（中国政府奖学金 2027-01-30）"],
+                    ["**资格审查**", "材料完整性与有效性审查 — 缺件或未公证无效"],
+                    ["**学院学术评估**", "专业基础·学习·语言·交流能力，必要时远程面试或专业测试"],
+                    ["**录取通知**", "2027 年 7 月底邮件通知"],
+                    ["**签证·报到**", "录取通知书·JW202 表 → X 签证 → 报到时核验原件"],
+                ]}],
+            ],
+        },
+        {
+            "id": "fees", "label": "FEES",
+            "h": "无申请费 · 学费 硕士 20,000 元（艺术 30,000 元）· 博士 25,000 元/年 · 宿舍 3,500 元/年 · 保险 800 元/年",
+            "body": [
+                ["table", {"head": ["项目", "金额"], "rows": [
+                    ["**申请费**", "无"],
+                    ["**硕士 — 人文·经管·法学**", "20,000 元/年"],
+                    ["**硕士 — 理工**", "20,000 元/年"],
+                    ["**硕士 — 艺术**", "30,000 元/年"],
+                    ["**博士 — 人文·经管·法学**", "25,000 元/年"],
+                    ["**博士 — 理工**", "25,000 元/年"],
+                    ["**宿舍**", "2 人间 3,500 元/年（学校分配）"],
+                    ["**保险**", "800 元/年（留学生团体综合保险）"],
+                    ["**其他**", "教材费自付 · 体检·居留许可约 2,000 元 · 留学期间经济担保（以硕士 4 万元·博士 5 万元 为基准）"],
+                ]}],
+            ],
+        },
+        {
+            "id": "scholarship", "label": "SCHOLARSHIP",
+            "h": "中国政府奖学金（B 类·10386·2027-01-30）· 福建省政府外国留学生奖学金 · 福州大学外国留学生奖学金",
+            "body": [
+                ["p", "中国政府奖学金按 B 类申请，机构代码 10386，须在 2027 年 1 月 30 日前寄达纸质原件并完成 CSC 系统网上申请。福建省政府奖学金与福州大学奖学金支持内容相同，按学年申请、每年评审；奖学金用于学费·住宿费·保险并发放生活费。CSC 申请者可同时申请这两种奖学金，无需另交材料，从录取者中选拔。"],
+            ],
+        },
+        {
+            "id": "school", "label": "SCHOOL",
+            "h": "1958 年 · 国家「双一流」·「211 工程」· 27 个学院 · ESI 前 1% 学科 13 个",
+            "body": [
+                ["table", {"head": ["项目", "福州大学"], "rows": [
+                    ["**地址**", "福建省福州市闽侯上街学园路 2 号 福州大学东门楼 203 室"],
+                    ["**建校·性质**", "1958 年 · 国家「双一流」建设高校 ·「211 工程」重点建设大学 · 福建省与教育部共建"],
+                    ["**学院·学科**", "27 个学院及 1 所附属省立医院 · ESI 世界前 1% 学科 13 个（化学·工程·材料科学前 1‰）"],
+                    ["**学生**", "本科生 4 万余人 · 硕博研究生 2 万余人"],
+                    ["**国际交流**", "与 50 个国家·地区 140 余所高校·研究机构交流 · 招收 30 余国留学生"],
+                ]}],
+            ],
+        },
+    ],
+    "secs_en": [
+        {
+            "id": "programs", "label": "PROGRAMMES",
+            "h": "2027 master's and PhD · master's 75 Chinese-taught + 1 English-taught major · PhD 32 Chinese-taught majors + 5 English-taught schools · deadline 30 April · entry September",
+            "body": [
+                ["table", {"head": ["Item", "2027"], "rows": [
+                    ["**Levels**", "International master's and PhD"],
+                    ["**Master's majors**", "75 Chinese-taught majors (21 schools and institutes) · 1 English-taught (Civil Engineering, School of Civil Engineering)"],
+                    ["**PhD majors**", "32 Chinese-taught majors · 5 English-taught schools (fields) announced separately — Civil Engineering (geotechnical, structural, bridge and tunnel) · Electrical Engineering and Automation (electrical theory and new technology, electrical engineering and automation) · Biological Science and Engineering (biomedicine) · Architecture and Urban Planning (rural planning) · Law (law)"],
+                    ["**Application period**", "Announcement date to 30 April 2027 (Chinese Government Scholarship 30 January 2027)"],
+                    ["**Entry**", "September 2027 (autumn)"],
+                    ["**Duration**", "Master's normally 3 years · PhD normally 4 years"],
+                    ["**Teaching language**", "Chinese · English"],
+                    ["**Application fee**", "**None** (textbooks at own cost)"],
+                    ["**Tuition**", "Master's 20,000 RMB a year (art 30,000) · PhD 25,000 RMB a year"],
+                    ["**Dormitory and insurance**", "Double room 3,500 RMB a year · insurance 800 RMB a year · medical check and residence permit about 2,000 RMB"],
+                ]}],
+                ["p", "The 75 Chinese-taught master's majors sit in 21 schools and institutes covering electrical engineering, mechanical engineering, mathematics, chemical engineering, civil engineering, environment, economics, biology, foreign languages, computer science, physics, chemistry, architecture, geology, mining, medicine and pharmacy, art, law, Marxism and humanities. Foreign-language master's majors sit a language test at the School of Foreign Languages."],
+                ["note", "The 5 English-taught PhD schools are announced by the university with fields only; the table lists the schools and directions given in the announcement."],
+            ],
+        },
+        {
+            "id": "eligibility", "label": "ELIGIBILITY",
+            "h": "Master's 30 or under, PhD 35 or under · Chinese HSK Level 5 180 · English TOEFL iBT 80 / IELTS 6.0",
+            "body": [
+                ["p", "Applicants must be non-Chinese nationals holding a valid ordinary foreign passport, with no criminal record and good health. Former Chinese nationals or descendants who acquired foreign nationality must pass a nationality pre-review at admission and a public security nationality review after entry."],
+                ["table", {"head": ["Item", "2027 standard"], "rows": [
+                    ["**Nationality and health**", "Valid ordinary foreign passport · non-Chinese national · no criminal record · good health"],
+                    ["**Age**", "Master's 30 or under · PhD 35 or under (as of 1 September 2027)"],
+                    ["**Education — master's**", "Bachelor's degree holder or final-year student"],
+                    ["**Education — PhD**", "Master's degree holder or final-year student"],
+                    ["**Nationality review**", "Former Chinese nationals or descendants with foreign nationality pass a nationality pre-review and a post-entry public security review"],
+                    ["**Chinese-taught**", "HSK Level 5 180 or above (a school certificate replaces it for previous Chinese-medium study)"],
+                    ["**English-taught**", "TOEFL iBT 80 or above, or IELTS Academic 6.0 or above"],
+                    ["**Exemptions**", "Applicants from countries where English is an official language are exempt from English scores · Malaysian Chinese independent secondary school graduates are exempt from Chinese scores · foreign-language master's majors sit a School of Foreign Languages test"],
+                    ["**Notarisation**", "Diploma, degree certificate and transcripts notarised by the issuing country's notary"],
+                ]}],
+            ],
+        },
+        {
+            "id": "documents", "label": "DOCUMENTS",
+            "h": "13 documents — A4, two copies by post · 2 recommendation letters · study and research plan 1,000+ characters · passport valid after 30 December 2027",
+            "body": [
+                ["p", "Formal applications are accepted by post only: A4, two copies in order in one mailing; email, fax and phone applications are not accepted, and documents are not returned, so keep copies. Diplomas, degree certificates and transcripts must be notarised by the issuing country's notary; documents in other languages need notarised Chinese or English translations. The two recommendation letters must be written by an associate professor or above with name, employer, title, contact details and signature."],
+                ["table", {"head": ["No.", "Documents (A4, two copies)"], "rows": [
+                    ["1", "Fuzhou University international student application form and scholarship form (handwritten signature; invalid without)"],
+                    ["2", "Passport information page (ordinary passport valid after 30 December 2027)"],
+                    ["3", "Three recent 2-inch white-background photos — electronic copy separately by email"],
+                    ["4", "Notarised highest diploma and degree certificate (stamped pre-graduation certificate for final-year students)"],
+                    ["5", "Notarised transcripts of all previous study (with school seal)"],
+                    ["6", "2 recommendation letters — associate professor or above, with name, employer, title, contact details and signature"],
+                    ["7", "Language scores — HSK Level 5 180, or TOEFL iBT 80 / IELTS 6.0"],
+                    ["8", "Study and research plan — Chinese or English, 1,000+ characters"],
+                    ["9", "Personal statement — education, experience and reason for studying in China (Chinese or English)"],
+                    ["10", "Foreigner Physical Examination Record — within 6 months; invalid without photo or stamp"],
+                    ["11", "Non-criminal record — issued within 6 months before submission"],
+                    ["12", "Papers, awards, research results, certificates and cultural or sports exchange evidence (if any)"],
+                    ["13", "After admission, applicants without a scholarship submit financial guarantee and guarantor documents in China"],
+                ]}],
+            ],
+        },
+        {
+            "id": "apply", "label": "APPLY",
+            "h": "Post → eligibility and completeness review → school academic assessment → result late July → X visa → originals checked at registration",
+            "body": [
+                ["p", "After posting, the university first reviews admission eligibility and completeness — missing documents or missing notarisation mean the application is invalid. Passing applicants are assessed by school experts on subject foundation, learning ability, language and exchange ability, with an online video interview or subject test if needed. Results are sent by email in late July 2027; admitted students receive the admission notice and JW202 form for the X visa and present the originals of diploma, transcripts and medical form at registration."],
+                ["table", {"head": ["Stage", "Details"], "rows": [
+                    ["**Prepare documents**", "A4, two copies, by post (originals not sent)"],
+                    ["**Post application**", "Delivered by 30 April 2027 (Chinese Government Scholarship 30 January 2027)"],
+                    ["**Eligibility review**", "Completeness and validity review — missing documents or notarisation invalid"],
+                    ["**School academic assessment**", "Subject foundation, learning, language and exchange ability; online interview or subject test if needed"],
+                    ["**Result**", "By email in late July 2027"],
+                    ["**Visa and registration**", "Admission notice and JW202 form → X visa → originals checked at registration"],
+                ]}],
+            ],
+        },
+        {
+            "id": "fees", "label": "FEES",
+            "h": "No application fee · tuition master's 20,000 RMB (art 30,000), PhD 25,000 RMB a year · dormitory 3,500 RMB a year · insurance 800 RMB a year",
+            "body": [
+                ["table", {"head": ["Item", "Amount"], "rows": [
+                    ["**Application fee**", "None"],
+                    ["**Master's — humanities, business, law**", "20,000 RMB a year"],
+                    ["**Master's — science and engineering**", "20,000 RMB a year"],
+                    ["**Master's — art**", "30,000 RMB a year"],
+                    ["**PhD — humanities, business, law**", "25,000 RMB a year"],
+                    ["**PhD — science and engineering**", "25,000 RMB a year"],
+                    ["**Dormitory**", "Double room 3,500 RMB a year (assigned by the university)"],
+                    ["**Insurance**", "800 RMB a year (group comprehensive insurance for international students)"],
+                    ["**Other**", "Textbooks at own cost · medical check and residence permit about 2,000 RMB · financial guarantee during study (benchmark master's 40,000, PhD 50,000 RMB)"],
+                ]}],
+            ],
+        },
+        {
+            "id": "scholarship", "label": "SCHOLARSHIP",
+            "h": "Chinese Government Scholarship (Type B, 10386, 30 January 2027) · Fujian Provincial Government Scholarship · Fuzhou University Scholarship",
+            "body": [
+                ["p", "The Chinese Government Scholarship is applied for as Type B with institution code 10386; paper originals must arrive by 30 January 2027 and the CSC online application must be completed. The Fujian Provincial Government Scholarship and the Fuzhou University Scholarship carry the same benefits, applied for by academic year and reviewed annually; they cover tuition, accommodation and insurance and pay a living allowance. CSC applicants may apply for both at the same time without extra documents and are selected from admitted students."],
+            ],
+        },
+        {
+            "id": "school", "label": "SCHOOL",
+            "h": "1958 · Double First-Class · 211 Project · 27 schools · 13 ESI top 1% disciplines",
+            "body": [
+                ["table", {"head": ["Item", "Fuzhou University"], "rows": [
+                    ["**Address**", "Room 203, Dongmen Building, Fuzhou University, 2 Xueyuan Road, Shangjie, Minhou, Fuzhou, Fujian"],
+                    ["**Founded and status**", "1958 · Double First-Class university · 211 Project key university · jointly built by Fujian Province and the Ministry of Education"],
+                    ["**Schools and disciplines**", "27 schools and one affiliated provincial hospital · 13 ESI top 1% disciplines (chemistry, engineering and materials science in the top 1‰)"],
+                    ["**Students**", "40,000+ undergraduates · 20,000+ master's and doctoral students"],
+                    ["**International links**", "Exchanges with 140+ universities and research institutions in 50 countries and regions · students from 30+ countries"],
+                ]}],
+            ],
+        },
+    ],
+    "sources": [
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/182", "label_zh": "다음 카페 요강 글 (V6Iw/182)", "label_en": "Cafe post (V6Iw/182)", "kind": "cafe"},
+    ],
+},
+
+# ────────────────────────────────────────────────────────────── 湘潭大学 2027 硕·博
+{
+    "slug": "xtu-grad-2027",
+    "cat": "grad",
+    "order": 183,
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/183",
+    "checked": "2026. 12. 28",
+    "title_zh": "湘潭大学 2027 年国际学生硕士·博士招生 — 自费学位 4 月 30 日截止，硕士 18,000 元·博士 23,000 元/年，HSK 4 级以上或 IELTS 6.0",
+    "title_en": "Xiangtan University 2027 International Master's and PhD Admission — self-funded degree deadline 30 April, tuition master's 18,000 and PhD 23,000 RMB a year, HSK Level 4 or IELTS 6.0",
+    "crumb_zh": "湘潭大学 国际学生硕士·博士（2027）",
+    "crumb_en": "Xiangtan University — International Master's and PhD (2027)",
+    "eyebrow_zh": "湖南·湘潭市雨湖区 · 1958 年 · 国家「双一流」· 湖南省与教育部共建 / 2027 年硕士·博士 — 学制 3~4 年 · 自费学位 2027-04-30 截止（语言进修 05-31 · 奖学金按各项简章）· 2027 年 9 月入学 / 学费 硕士 18,000 元·博士 23,000 元/年（本科·语言进修 14,000 元）· 学生保险 学期 400 元·学年 800 元 · 宿舍 1 人间 900 元/月·2 人间 600 元/月 / 中文授课 HSK 4 级以上 · 英文授课 IELTS 6.0 或 TOEFL 80 以上 / 18 周岁以上 · 硕士 35 周岁以下·博士 40 周岁以下 / 中国政府奖学金（机构编号 10530）· 国际中文教师奖学金·湖南省「一带一路」语言进修·湘潭大学国际学生奖学金",
+    "eyebrow_en": "YUHUA DISTRICT, XIANGTAN, HUNAN · 1958 · DOUBLE FIRST-CLASS · BUILT BY HUNAN PROVINCE AND THE MINISTRY OF EDUCATION / 2027 MASTER'S AND PHD — 3–4 YEARS · SELF-FUNDED DEGREE DEADLINE 30 APRIL 2027 (LANGUAGE STUDY 31 MAY · SCHOLARSHIPS PER EACH GUIDE) · ENTRY SEPTEMBER 2027 / TUITION MASTER'S 18,000 RMB, PHD 23,000 RMB A YEAR (BACHELOR'S AND LANGUAGE STUDY 14,000 RMB) · STUDENT INSURANCE 400 RMB A SEMESTER, 800 A YEAR · DORMITORY SINGLE 900 RMB, DOUBLE 600 RMB A MONTH / CHINESE-TAUGHT HSK LEVEL 4 OR ABOVE · ENGLISH-TAUGHT IELTS 6.0 OR TOEFL 80 OR ABOVE / AGED 18 OR OVER · MASTER'S 35 OR UNDER, PHD 40 OR UNDER / CHINESE GOVERNMENT SCHOLARSHIP (INSTITUTION CODE 10530) · INTERNATIONAL CHINESE LANGUAGE TEACHER SCHOLARSHIP · HUNAN BELT AND ROAD LANGUAGE STUDY SCHOLARSHIP · XTU INTERNATIONAL STUDENT SCHOLARSHIP",
+    "h1_zh": "湘潭大学 2027 年国际学生硕士·博士招生",
+    "h1_en": "Xiangtan University: 2027 International Master's and PhD Admission",
+    "sub_zh": "湘潭 · 1958 年毛泽东倡办 · 国家「双一流」· 数学世界一流建设学科 · ESI 前 1% 学科 7 个 · 18 个一级学科博士点·33 个硕士点 · 自费学位 2027-04-30 截止 · 9 月入学 · 学制 3~4 年 · 学费 18,000·23,000 元/年 · HSK 4 级 / IELTS 6.0",
+    "sub_en": "Xiangtan, Hunan · founded in 1958 on Mao Zedong's initiative · Double First-Class · mathematics a world-class discipline · 7 ESI top 1% disciplines · 18 doctoral and 33 master's first-level points · self-funded degree deadline 30 April 2027 · entry September · 3–4 years · tuition 18,000 / 23,000 RMB a year · HSK Level 4 / IELTS 6.0",
+    "desc_zh": "湘潭大学 2027 年国际学生硕士·博士：自费学位 2027 年 4 月 30 日截止（语言进修 5 月 31 日），9 月入学。学制 3~4 年。学费硕士 18,000 元、博士 23,000 元/年。中文授课 HSK 4 级以上，英文授课 IELTS 6.0 或 TOEFL 80。年龄 18 周岁以上，硕士 35 周岁以下、博士 40 周岁以下。",
+    "desc_en": "Xiangtan University 2027 international master's and PhD: self-funded degree applications close 30 April 2027 (language study 31 May), entry September. Programmes last 3–4 years. Tuition master's 18,000, PhD 23,000 RMB a year. Chinese-taught HSK Level 4 or above; English-taught IELTS 6.0 or TOEFL 80. Aged 18 or over, master's 35 or under, PhD 40 or under.",
+    "lead_zh": "**湘潭大学（Xiangtan University）2027 年国际学生硕士·博士招生简章**由学校国际交流处于 2026 年 11 月 23 日公布，简章同时覆盖本科、硕士、博士与语言进修，本页整理其中硕士·博士部分。学校位于**湖南省湘潭市雨湖区**，是**1958 年毛泽东倡办的综合性大学**，**国家「双一流」建设大学、湖南省与教育部共建大学**，**数学**为世界一流建设学科，化学·材料科学·工程学·数学·计算机科学·环境/生态学·物理学 7 个学科进入 ESI 世界前 1%。**自费学位课程 2027 年 4 月 30 日截止**，**语言进修 2027 年 5 月 31 日截止**，奖学金课程按各项奖学金简章所列截止日；**2027 年 9 月入学**，**硕士·博士学制 3~4 年**。**申请资格**：非中国籍、18 周岁以上（2009 年 3 月 1 日以前出生）、身心健康、品行端正、成绩优秀；**硕士：学士学位、35 周岁以下；博士：硕士学位、40 周岁以下；语言进修：高中以上学历、45 周岁以下**。中国内地·香港·澳门·台湾居民取得外国国籍后申请者，须持 4 年以上有效外国护照或国籍证明，且最近 4 年（截至入学年 4 月 30 日）在海外实际居住 2 年以上（一年中住满 9 个月按一年计）。**语言**：中文授课 **HSK 4 级以上**，英文授课 **IELTS 6.0 以上或 TOEFL 80 以上**；中文或英语为母语·官方语言、或此前学历为该语言授课者免交语言证明。**材料 12 种**（上传至湘潭大学国际学生服务平台，非中英文材料附公证译文，超过 2 页须盖骑缝章或逐页盖章）：① 护照首页（有效期至 2027 年 9 月以后）② 公证最高学历证明（博士须交学士·硕士两级学历证明，在校生交预毕业或在读证明）③ 成绩单（校级教务处·研究生院盖章）④ 语言能力证明 ⑤ 留学学习计划（中文或英文，含教育背景·专业理解·留学目标）⑥ 《外国人体格检查表》及血液检查报告（2026 年 10 月 1 日以后检查，录取后交原件）⑦ 无犯罪记录证明（公安部门签发，2026 年 10 月 1 日以后签发）⑧ 推荐信 2 封（硕士·博士，教授或副教授，2026 年 10 月 1 日以后撰写）⑨ 自我介绍视频（50MB 以内，介绍教育·专业背景与能力）⑩ 经济能力证明（自费者，相当于 1 年学费·住宿·生活费的存款证明）⑪ 导师推荐意向书（相关者，湘潭大学格式）⑫ 履历·获奖·资格证·论文等（如有）。**申请方式**：在湘潭大学国际学生服务平台在线申请；申请中国政府奖学金者还须在 CSC 系统以**机构编号 10530** 另行提交；国际中文教师奖学金在专门网站申请。**流程**：在线申请 → 资料审查 → 录取者获录取通知书和 JW202 表 → 2027 年 9 月入学。**费用**：**学费 硕士 18,000 元/年 · 博士 23,000 元/年**（本科 14,000 元、语言进修 14,000 元/年）；学生保险 学期 400 元·学年 800 元；宿舍 1 人间 900 元/月、2 人间 600 元/月（水电另付）。**奖学金**：中国政府奖学金（**CSC 系统·机构编号 10530**，学费·住宿·保险·生活费全额）、国际中文教师奖学金（1 学年或 1 学期语言进修）、湖南省「一带一路」语言进修奖学金、湖南省湘非合作奖学金（部分非洲国家学位课程）、**湘潭大学国际学生奖学金**（学位课程学制内免除学费·住宿·保险，生活补助另行公布，不可与其他全额·部分奖学金兼得）。学校有研究生院和 24 个学院·教学部，**18 个一级学科博士点、33 个一级学科硕士点、22 种硕士专业学位类型、17 个博士后科研流动站**，国家级一流本科专业建设点 41 个、通过国家工程教育认证专业 13 个。",
+    "lead_en": "**Xiangtan University's 2027 International Student Admission Guide** was published by the university's Office of International Exchange on 23 November 2026. The guide covers bachelor's, master's, PhD and language study; this page sets out the master's and PhD parts. The university is in **Yuhua District, Xiangtan, Hunan**, a **comprehensive university founded in 1958 on Mao Zedong's initiative**, a **Double First-Class university jointly built by Hunan Province and the Ministry of Education**. **Mathematics** is a world-class discipline, and chemistry, materials science, engineering, mathematics, computer science, environment/ecology and physics make seven ESI top 1% disciplines. **Self-funded degree programmes close on 30 April 2027**, **language study on 31 May 2027**, and scholarship programmes follow each scholarship guide's deadline; **entry is September 2027** and **master's and PhD programmes last 3–4 years**. **Eligibility**: non-Chinese nationality, aged 18 or over (born before 1 March 2009), healthy in body and mind, good conduct and excellent grades; **master's: bachelor's degree, 35 or under; PhD: master's degree, 40 or under; language study: senior high school or above, 45 or under**. Residents of mainland China, Hong Kong, Macao and Taiwan who apply with foreign nationality must hold a valid foreign passport or nationality certificate for 4+ years and have actually lived abroad for 2+ years in the last 4 years (up to 30 April of the entry year), with 9 months in a year counted as a year. **Language**: Chinese-taught **HSK Level 4 or above**; English-taught **IELTS 6.0 or above, or TOEFL 80 or above**; native speakers of Chinese or English, applicants from countries where the language is official, or those whose previous study was in that language are exempt. **12 documents** (uploaded to the Xiangtan University international student service platform, with notarised translations for documents not in Chinese or English, and a cross-page or page-by-page seal for documents over 2 pages): ① passport front page (valid after September 2027) ② notarised highest education certificate (PhD applicants submit both bachelor's and master's certificates; current students submit pre-graduation or enrolment certificates) ③ transcripts (sealed by the registrar's or graduate school office) ④ language proof ⑤ study plan (Chinese or English, covering education background, understanding of the major and study goals) ⑥ Foreigner Physical Examination Form and blood test report (examined after 1 October 2026; original submitted after admission) ⑦ non-criminal record (issued by public security, after 1 October 2026) ⑧ two recommendation letters (master's and PhD, professor or associate professor, written after 1 October 2026) ⑨ self-introduction video (within 50MB, covering education and major background and abilities) ⑩ financial capability proof (self-funded applicants, deposit equal to one year's tuition, accommodation and living costs) ⑪ supervisor recommendation letter of intent (where applicable, XTU form) ⑫ CV, awards, certificates, papers (if any). **How to apply**: online on the Xiangtan University international student service platform; Chinese Government Scholarship applicants also submit separately in the CSC system with **institution code 10530**; the International Chinese Language Teacher Scholarship is applied for on its own website. **Process**: online application → document review → admitted students receive the admission notice and JW202 form → entry September 2027. **Fees**: **tuition master's 18,000 RMB a year, PhD 23,000 RMB a year** (bachelor's 14,000 and language study 14,000 RMB a year); student insurance 400 RMB a semester, 800 a year; dormitory single 900 RMB, double 600 RMB a month (utilities extra). **Scholarships**: Chinese Government Scholarship (**CSC system, institution code 10530** — full tuition, accommodation, insurance and living allowance), International Chinese Language Teacher Scholarship (one year or one semester of language study), Hunan Province Belt and Road language study scholarship, Hunan–Africa cooperation scholarship (degree programmes in some African countries) and the **Xiangtan University International Student Scholarship** (tuition, accommodation and insurance waived for the programme's duration; living subsidy announced separately; not combinable with other full or partial scholarships). The university has a graduate school and 24 schools and teaching departments, with **18 first-level doctoral points, 33 first-level master's points, 22 professional master's degree types and 17 postdoctoral stations**, 41 national first-class undergraduate programme points and 13 programmes accredited under national engineering education.",
+    "tags_zh": [
+        "2027 年国际学生硕士·博士 · 学制 3~4 年 · 自费学位 2027-04-30 截止（语言进修 05-31 · 奖学金按各项简章）· 2027 年 9 月入学 · 18 个一级学科博士点·33 个硕士点",
+        "18 周岁以上 · 硕士 35 周岁以下·博士 40 周岁以下 · 学士·硕士学位 · 中文授课 HSK 4 级以上 · 英文授课 IELTS 6.0 或 TOEFL 80",
+        "材料 12 种（推荐信 2 封·自荐视频 50MB 以内·体检与血检 2026-10-01 以后·无犯罪记录 2026-10-01 以后·护照有效期至 2027-09 以后）· 在线申请平台 · CSC 系统机构编号 10530",
+        "学费 硕士 18,000 元·博士 23,000 元/年 · 学生保险 学期 400 元·学年 800 元 · 宿舍 1 人间 900 元/月·2 人间 600 元/月 · 中国政府奖学金（10530）· 国际中文教师·湖南省「一带一路」·湘潭大学国际学生奖学金",
+    ],
+    "tags_en": [
+        "2027 international master's and PhD · 3–4 years · self-funded degree deadline 30 April 2027 (language study 31 May · scholarships per each guide) · entry September 2027 · 18 first-level doctoral and 33 master's points",
+        "Aged 18 or over · master's 35 or under, PhD 40 or under · bachelor's and master's degrees · Chinese-taught HSK Level 4 or above · English-taught IELTS 6.0 or TOEFL 80",
+        "12 documents (2 recommendation letters · self-introduction video within 50MB · medical and blood test after 1 October 2026 · non-criminal record after 1 October 2026 · passport valid after September 2027) · online service platform · CSC institution code 10530",
+        "Tuition master's 18,000, PhD 23,000 RMB a year · student insurance 400 RMB a semester, 800 a year · dormitory single 900, double 600 RMB a month · Chinese Government Scholarship (10530) · International Chinese Language Teacher · Hunan Belt and Road · XTU International Student Scholarship",
+    ],
+    "facts_zh": [
+        ["学校", "**湘潭大学（Xiangtan University）** · 湖南省湘潭市雨湖区 · 1958 年毛泽东倡办 · 国家「双一流」建设大学·湖南省与教育部共建 · 数学世界一流建设学科 · ESI 世界前 1% 学科 7 个（化学·材料科学·工程学·数学·计算机科学·环境/生态学·物理学）· 研究生院+24 个学院·教学部 · 18 个一级学科博士点·33 个一级学科硕士点·22 种硕士专业学位类型·17 个博士后科研流动站 · 国家级一流本科专业建设点 41 个·国家工程教育认证专业 13 个"],
+        ["项目", "**2027 年国际学生硕士·博士**（简章同时含本科·语言进修）— 学制 3~4 年 · 中文·英文授课（专业别指定）· 专业目录见简章附件 2《湘潭大学 2027 年国际学生研究生招生专业目录》"],
+        ["申请时间", "**自费学位课程 2027-04-30 截止** · 语言进修 2027-05-31 截止 · 奖学金课程按各项奖学金简章截止日 · **2027 年 9 月入学**"],
+        ["申请资格", "非中国籍 · **18 周岁以上（2009-03-01 以前出生）** · 身心健康·品行端正·成绩优秀 · **硕士：学士学位·35 周岁以下 · 博士：硕士学位·40 周岁以下 · 语言进修：高中以上·45 周岁以下** · 内地·港澳台居民取得外国国籍者：外国护照或国籍证明 4 年以上 + 最近 4 年（截至入学年 4 月 30 日）海外实际居住 2 年以上（一年住满 9 个月计一年）"],
+        ["语言", "中文授课 **HSK 4 级以上** · 英文授课 **IELTS 6.0 以上 或 TOEFL 80 以上** · 中文·英语为母语或官方语言、或此前学历为该语言授课者免交语言证明"],
+        ["申请材料", "**12 种**（在线平台上传；非中英文附公证译文；超过 2 页盖骑缝章或逐页盖章）：① 护照首页（有效期至 2027-09 以后）② 公证最高学历证明（博士交学士·硕士两级；在校生交预毕业或在读证明）③ 成绩单（教务处·研究生院盖章）④ 语言证明 ⑤ 留学学习计划（中文或英文）⑥ 《外国人体格检查表》+血检报告（2026-10-01 以后检查；录取后交原件）⑦ 无犯罪记录证明（2026-10-01 以后签发）⑧ 推荐信 2 封（教授·副教授；2026-10-01 以后撰写）⑨ 自我介绍视频（50MB 以内）⑩ 经济能力证明（自费者，相当于 1 年学费·住宿·生活费）⑪ 导师推荐意向书（相关者，湘潭大学格式）⑫ 履历·获奖·资格证·论文（如有）"],
+        ["申请流程", "湘潭大学国际学生服务平台在线申请 → 资料审查 → 录取者获录取通知书和 JW202 表 → 2027 年 9 月入学 · 中国政府奖学金者另在 CSC 系统以机构编号 10530 提交 · 国际中文教师奖学金在指定网站申请"],
+        ["费用", "**学费 硕士 18,000 元/年 · 博士 23,000 元/年** · 本科 14,000 元 · 语言进修 14,000 元/年 · 学生保险 学期 400 元·学年 800 元 · 宿舍 1 人间 900 元/月·2 人间 600 元/月（水电另付）"],
+        ["奖学金", "**中国政府奖学金**（CSC 系统·**机构编号 10530**；学费·住宿·保险·生活费全额）· **国际中文教师奖学金**（1 学年或 1 学期语言进修）· **湖南省「一带一路」语言进修奖学金**（1 学年，限未在湖南省内就学者）· **湖南省湘非合作奖学金**（部分非洲国家学位课程）· **湘潭大学国际学生奖学金**（学位课程学制内免学费·住宿·保险，生活补助另行公布，不可与其他全额·部分奖学金兼得）"],
+    ],
+    "facts_en": [
+        ["University", "**Xiangtan University** · Yuhua District, Xiangtan, Hunan · founded in 1958 on Mao Zedong's initiative · Double First-Class · jointly built by Hunan Province and the Ministry of Education · mathematics a world-class discipline · 7 ESI top 1% disciplines (chemistry, materials science, engineering, mathematics, computer science, environment/ecology, physics) · graduate school and 24 schools/teaching departments · 18 first-level doctoral points, 33 first-level master's points, 22 professional master's degree types, 17 postdoctoral stations · 41 national first-class undergraduate programme points and 13 nationally accredited engineering programmes"],
+        ["Programmes", "**2027 international master's and PhD** (the guide also covers bachelor's and language study) — 3–4 years · Chinese and English taught (set by major) · the major list is in Appendix 2, the 2027 international graduate programme catalogue"],
+        ["Application period", "**Self-funded degree programmes close 30 April 2027** · language study closes 31 May 2027 · scholarships follow each scholarship guide's deadline · **entry September 2027**"],
+        ["Eligibility", "Non-Chinese nationality · **aged 18 or over (born before 1 March 2009)** · healthy in body and mind, good conduct, excellent grades · **master's: bachelor's degree, 35 or under · PhD: master's degree, 40 or under · language study: senior high school or above, 45 or under** · mainland, Hong Kong, Macao and Taiwan residents with foreign nationality: foreign passport or nationality certificate for 4+ years + 2+ years actually living abroad in the last 4 years (up to 30 April of the entry year; 9 months in a year counts as a year)"],
+        ["Language", "Chinese-taught **HSK Level 4 or above** · English-taught **IELTS 6.0 or above, or TOEFL 80 or above** · native Chinese or English speakers, applicants from countries where the language is official, or those whose previous study was in that language are exempt"],
+        ["Documents", "**12 items** (uploaded to the online platform; notarised translations for documents not in Chinese or English; cross-page or page-by-page seal for documents over 2 pages): ① passport front page (valid after September 2027) ② notarised highest education certificate (PhD: bachelor's and master's; current students: pre-graduation or enrolment certificate) ③ transcripts (sealed by registrar or graduate school) ④ language proof ⑤ study plan (Chinese or English) ⑥ Foreigner Physical Examination Form and blood test report (after 1 October 2026; original after admission) ⑦ non-criminal record (issued after 1 October 2026) ⑧ two recommendation letters (professor or associate professor; written after 1 October 2026) ⑨ self-introduction video (within 50MB) ⑩ financial proof (self-funded: equal to one year's tuition, accommodation and living costs) ⑪ supervisor recommendation letter of intent (where applicable, XTU form) ⑫ CV, awards, certificates, papers (if any)"],
+        ["Process", "Apply online on the XTU international student service platform → document review → admitted students receive the admission notice and JW202 form → entry September 2027 · Chinese Government Scholarship applicants also submit in the CSC system with institution code 10530 · International Chinese Language Teacher Scholarship on its designated website"],
+        ["Fees", "**Tuition master's 18,000 RMB a year · PhD 23,000 RMB a year** · bachelor's 14,000 RMB · language study 14,000 RMB a year · student insurance 400 RMB a semester, 800 a year · dormitory single 900 RMB, double 600 RMB a month (utilities extra)"],
+        ["Scholarships", "**Chinese Government Scholarship** (CSC system, **institution code 10530**; full tuition, accommodation, insurance and living allowance) · **International Chinese Language Teacher Scholarship** (1 year or 1 semester of language study) · **Hunan Belt and Road language study scholarship** (1 year, for applicants not studying in Hunan) · **Hunan–Africa cooperation scholarship** (degree programmes in some African countries) · **XTU International Student Scholarship** (tuition, accommodation and insurance waived for the programme's duration; living subsidy announced separately; not combinable with other full or partial scholarships)"],
+    ],
+    "secs_zh": [
+        {
+            "id": "programs", "label": "PROGRAMMES",
+            "h": "2027 年硕士·博士 · 学制 3~4 年 · 自费学位 4 月 30 日截止 · 9 月入学 · 学费 18,000·23,000 元/年",
+            "body": [
+                ["table", {"head": ["项目", "2027 年标准"], "rows": [
+                    ["**招生类别**", "国际学生硕士·博士（学制 3~4 年）"],
+                    ["**入学时间**", "2027 年 9 月"],
+                    ["**申请截止**", "自费学位课程 **2027-04-30** · 语言进修 2027-05-31 · 奖学金按各项奖学金简章"],
+                    ["**申请方式**", "湘潭大学国际学生服务平台在线申请 · 中国政府奖学金另在 CSC 系统以机构编号 10530 提交"],
+                    ["**授课语言**", "中文 · 英文（专业别指定）"],
+                    ["**语言要求**", "中文授课 HSK 4 级以上 / 英文授课 IELTS 6.0·TOEFL 80 以上"],
+                    ["**学费**", "硕士 18,000 元/年 · 博士 23,000 元/年（本科 14,000 · 语言进修 14,000 元/年）"],
+                    ["**保险·宿舍**", "学生保险 学期 400 元·学年 800 元 · 宿舍 1 人间 900 元/月·2 人间 600 元/月"],
+                ]}],
+                ["p", "2027 年国际学生硕士·博士招生专业列于简章附件 2《湘潭大学 2027 年国际学生研究生招生专业目录》，各专业招生学院与导师信息见研究生院及学院介绍；各专业语言要求可能不同，以专业目录所列标准为准。"],
+                ["note", "湘潭大学另有 2027 年国际学生本科·语言进修简章（V6Iw/166）— 本科 31 个专业，自费学位 4 月 30 日·语言进修 5 月 31 日截止，学费 14,000 元/年。"],
+            ],
+        },
+        {
+            "id": "eligibility", "label": "ELIGIBILITY",
+            "h": "18 周岁以上 · 硕士 35 周岁以下·博士 40 周岁以下 · HSK 4 级以上 / IELTS 6.0·TOEFL 80",
+            "body": [
+                ["p", "申请者须为非中国籍、身心健康、品行端正、成绩优秀，遵守中国法律和学校规章，尊重中国风俗。中国内地·香港·澳门·台湾居民取得外国国籍后申请的，须持 4 年以上有效外国护照或国籍证明，且最近 4 年在海外实际居住 2 年以上。"],
+                ["table", {"head": ["项目", "2027 年标准"], "rows": [
+                    ["**国籍·年龄**", "非中国籍 · 18 周岁以上（2009-03-01 以前出生）· 身心健康·品行端正"],
+                    ["**硕士申请**", "学士学位 · 35 周岁以下"],
+                    ["**博士申请**", "硕士学位 · 40 周岁以下"],
+                    ["**语言进修**", "高中以上学历 · 45 周岁以下"],
+                    ["**国籍变更者**", "外国护照或国籍证明 4 年以上 + 最近 4 年（截至入学年 4 月 30 日）海外实际居住 2 年以上"],
+                    ["**中文授课**", "HSK 4 级以上"],
+                    ["**英文授课**", "IELTS 6.0 以上 或 TOEFL 80 以上"],
+                    ["**语言免试**", "中文·英语为母语或官方语言、或此前学历为该语言授课者免交"],
+                ]}],
+            ],
+        },
+        {
+            "id": "documents", "label": "DOCUMENTS",
+            "h": "12 种材料 — 推荐信 2 封 · 自荐视频 50MB 以内 · 体检·无犯罪记录 2026-10-01 以后",
+            "body": [
+                ["p", "材料在湘潭大学国际学生服务平台在线提交。非中文·英文材料须附公证译文；超过 2 页须盖骑缝章或逐页盖章。《外国人体格检查表》须附血液检查报告，检查日期 2026 年 10 月 1 日以后，录取后携原件入校；无犯罪记录证明与推荐信 2 封也须为 2026 年 10 月 1 日以后出具。"],
+                ["table", {"head": ["序号", "提交材料"], "rows": [
+                    ["1", "护照首页 — 有效期至 2027 年 9 月以后"],
+                    ["2", "公证最高学历证明 — 博士交学士·硕士两级；在校生交预毕业或在读证明"],
+                    ["3", "成绩单 — 校级教务处·研究生院盖章；非中英文附公证译文"],
+                    ["4", "语言能力证明 — HSK 或 IELTS·TOEFL（免试者交免试证明）"],
+                    ["5", "留学学习计划 — 中文或英文，含教育背景·专业理解·留学目标"],
+                    ["6", "《外国人体格检查表》+血检报告 — 2026-10-01 以后检查；录取后交原件"],
+                    ["7", "无犯罪记录证明 — 公安部门签发，2026-10-01 以后签发"],
+                    ["8", "推荐信 2 封 — 硕士·博士，教授或副教授，含联系方式，2026-10-01 以后撰写"],
+                    ["9", "自我介绍视频 — 教育·专业背景与能力介绍，50MB 以内"],
+                    ["10", "经济能力证明 — 自费者，相当于 1 年学费·住宿·生活费的存款证明"],
+                    ["11", "导师推荐意向书 — 相关者，湘潭大学格式"],
+                    ["12", "履历·获奖·资格证·论文等（如有）"],
+                ]}],
+            ],
+        },
+        {
+            "id": "apply", "label": "APPLY",
+            "h": "在线申请 → 资料审查 → 录取通知书·JW202 → 9 月入学 · CSC 机构编号 10530",
+            "body": [
+                ["p", "在湘潭大学国际学生服务平台在线提交申请后，学校审查资料。录取者获录取通知书和 JW202 表，2027 年 9 月入学。"],
+            ],
+        },
+        {
+            "id": "fees", "label": "FEES",
+            "h": "学费 硕士 18,000 元·博士 23,000 元/年 · 学生保险 400/800 元 · 宿舍 600~900 元/月",
+            "body": [
+                ["table", {"head": ["项目", "2027 年标准"], "rows": [
+                    ["**学费 — 硕士**", "18,000 元/年"],
+                    ["**学费 — 博士**", "23,000 元/年"],
+                    ["**学费 — 本科**", "14,000 元/年"],
+                    ["**学费 — 语言进修**", "14,000 元/年"],
+                    ["**学生保险**", "学期 400 元 · 学年 800 元"],
+                    ["**宿舍**", "1 人间 900 元/月 · 2 人间 600 元/月（水电另付）"],
+                ]}],
+            ],
+        },
+        {
+            "id": "scholarship", "label": "SCHOLARSHIP",
+            "h": "中国政府奖学金（10530）· 国际中文教师 · 湖南省「一带一路」· 湘非合作 · 湘潭大学国际学生奖学金",
+            "body": [
+                ["p", "湘潭大学国际学生奖学金面向学位课程（本科·硕士·博士）申请者，学制内免学费·住宿·保险，生活补助另行公布，不可与其他全额·部分奖学金兼得。中国政府奖学金须在 CSC 系统以机构编号 10530 另行提交；国际中文教师奖学金在国际中文教师奖学金网站申请。"],
+            ],
+        },
+        {
+            "id": "school", "label": "SCHOOL",
+            "h": "1958 年 · 国家「双一流」· 数学世界一流建设学科 · 18 个博士点·33 个硕士点",
+            "body": [
+                ["table", {"head": ["项目", "湘潭大学"], "rows": [
+                    ["**位置**", "湖南省湘潭市雨湖区"],
+                    ["**建校·性质**", "1958 年 · 国家「双一流」建设大学 · 湖南省·教育部共建"],
+                    ["**学院·学科**", "研究生院+24 个学院·教学部 · 18 个一级学科博士点·33 个一级学科硕士点·22 种硕士专业学位类型·17 个博士后科研流动站"],
+                    ["**一流学科**", "数学为世界一流建设学科 · 化学·材料科学·工程学·数学·计算机科学·环境/生态学·物理学 7 个学科 ESI 前 1%"],
+                    ["**本科·认证**", "国家级一流本科专业建设点 41 个 · 国家工程教育认证专业 13 个"],
+                ]}],
+            ],
+        },
+    ],
+    "secs_en": [
+        {
+            "id": "programs", "label": "PROGRAMMES",
+            "h": "2027 master's and PhD · 3–4 years · self-funded degree deadline 30 April · entry September · tuition 18,000 / 23,000 RMB a year",
+            "body": [
+                ["table", {"head": ["Item", "2027"], "rows": [
+                    ["**Levels**", "International master's and PhD (3–4 years)"],
+                    ["**Entry**", "September 2027"],
+                    ["**Deadlines**", "Self-funded degree programmes **30 April 2027** · language study 31 May 2027 · scholarships per each scholarship guide"],
+                    ["**How to apply**", "Online on the XTU international student service platform · Chinese Government Scholarship also in the CSC system with institution code 10530"],
+                    ["**Teaching language**", "Chinese · English (set by major)"],
+                    ["**Language requirements**", "Chinese-taught HSK Level 4 or above / English-taught IELTS 6.0, TOEFL 80 or above"],
+                    ["**Tuition**", "Master's 18,000 RMB a year · PhD 23,000 RMB a year (bachelor's 14,000 · language study 14,000 RMB a year)"],
+                    ["**Insurance and dormitory**", "Student insurance 400 RMB a semester, 800 a year · dormitory single 900 RMB, double 600 RMB a month"],
+                ]}],
+                ["p", "The 2027 master's and PhD majors are listed in Appendix 2 of the guide, the 2027 international graduate programme catalogue; schools and supervisors follow the graduate school and school introductions. Language requirements may vary by major and follow the catalogue."],
+                ["note", "Xiangtan University also has a 2027 international bachelor's and language study guide (V6Iw/166) — 31 bachelor's majors, self-funded degree deadline 30 April and language study 31 May, tuition 14,000 RMB a year."],
+            ],
+        },
+        {
+            "id": "eligibility", "label": "ELIGIBILITY",
+            "h": "Aged 18 or over · master's 35 or under, PhD 40 or under · HSK Level 4 or above / IELTS 6.0, TOEFL 80",
+            "body": [
+                ["p", "Applicants must be non-Chinese nationals, healthy in body and mind, of good conduct and excellent grades, obeying Chinese law and university rules and respecting Chinese customs. Residents of mainland China, Hong Kong, Macao and Taiwan applying with foreign nationality must hold a valid foreign passport or nationality certificate for 4+ years and have actually lived abroad for 2+ years in the last 4 years."],
+                ["table", {"head": ["Item", "2027 standard"], "rows": [
+                    ["**Nationality and age**", "Non-Chinese · aged 18 or over (born before 1 March 2009) · healthy, good conduct"],
+                    ["**Master's**", "Bachelor's degree · 35 or under"],
+                    ["**PhD**", "Master's degree · 40 or under"],
+                    ["**Language study**", "Senior high school or above · 45 or under"],
+                    ["**Nationality changed**", "Foreign passport or nationality certificate 4+ years + 2+ years actually living abroad in the last 4 years (up to 30 April of the entry year)"],
+                    ["**Chinese-taught**", "HSK Level 4 or above"],
+                    ["**English-taught**", "IELTS 6.0 or above, or TOEFL 80 or above"],
+                    ["**Exemptions**", "Native Chinese or English speakers, applicants from countries where the language is official, or those whose previous study was in that language are exempt"],
+                ]}],
+            ],
+        },
+        {
+            "id": "documents", "label": "DOCUMENTS",
+            "h": "12 documents — 2 recommendation letters · self-introduction video within 50MB · medical and non-criminal records after 1 October 2026",
+            "body": [
+                ["p", "Documents are submitted online on the XTU international student service platform. Documents not in Chinese or English need notarised translations; documents over 2 pages need a cross-page or page-by-page seal. The Foreigner Physical Examination Form must come with a blood test report examined after 1 October 2026, and the original is brought to campus after admission; the non-criminal record and two recommendation letters must also be dated after 1 October 2026."],
+                ["table", {"head": ["No.", "Documents"], "rows": [
+                    ["1", "Passport front page — valid after September 2027"],
+                    ["2", "Notarised highest education certificate — PhD: bachelor's and master's; current students: pre-graduation or enrolment certificate"],
+                    ["3", "Transcripts — sealed by registrar or graduate school; notarised translation if not in Chinese or English"],
+                    ["4", "Language proof — HSK or IELTS, TOEFL (exemption proof where exempt)"],
+                    ["5", "Study plan — Chinese or English, covering education, understanding of the major and study goals"],
+                    ["6", "Foreigner Physical Examination Form and blood test report — examined after 1 October 2026; original after admission"],
+                    ["7", "Non-criminal record — issued by public security after 1 October 2026"],
+                    ["8", "2 recommendation letters — master's and PhD, professor or associate professor, with contact details, written after 1 October 2026"],
+                    ["9", "Self-introduction video — education and major background and abilities, within 50MB"],
+                    ["10", "Financial proof — self-funded applicants: deposit equal to one year's tuition, accommodation and living costs"],
+                    ["11", "Supervisor recommendation letter of intent — where applicable, XTU form"],
+                    ["12", "CV, awards, certificates, papers (if any)"],
+                ]}],
+            ],
+        },
+        {
+            "id": "apply", "label": "APPLY",
+            "h": "Online application → document review → admission notice and JW202 form → entry September · CSC institution code 10530",
+            "body": [
+                ["p", "After applying online on the XTU international student service platform, the university reviews the documents. Admitted students receive the admission notice and JW202 form and enter in September 2027."],
+            ],
+        },
+        {
+            "id": "fees", "label": "FEES",
+            "h": "Tuition master's 18,000, PhD 23,000 RMB a year · student insurance 400/800 RMB · dormitory 600–900 RMB a month",
+            "body": [
+                ["table", {"head": ["Item", "2027"], "rows": [
+                    ["**Tuition — master's**", "18,000 RMB a year"],
+                    ["**Tuition — PhD**", "23,000 RMB a year"],
+                    ["**Tuition — bachelor's**", "14,000 RMB a year"],
+                    ["**Tuition — language study**", "14,000 RMB a year"],
+                    ["**Student insurance**", "400 RMB a semester · 800 RMB a year"],
+                    ["**Dormitory**", "Single 900 RMB a month · double 600 RMB a month (utilities extra)"],
+                ]}],
+            ],
+        },
+        {
+            "id": "scholarship", "label": "SCHOLARSHIP",
+            "h": "Chinese Government Scholarship (10530) · International Chinese Language Teacher · Hunan Belt and Road · Hunan–Africa · XTU International Student Scholarship",
+            "body": [
+                ["p", "The XTU International Student Scholarship is for degree programme applicants (bachelor's, master's, PhD), waiving tuition, accommodation and insurance for the programme's duration; the living subsidy is announced separately, and it cannot be combined with other full or partial scholarships. The Chinese Government Scholarship is submitted separately in the CSC system with institution code 10530; the International Chinese Language Teacher Scholarship is applied for on its own website."],
+            ],
+        },
+        {
+            "id": "school", "label": "SCHOOL",
+            "h": "1958 · Double First-Class · mathematics a world-class discipline · 18 doctoral and 33 master's points",
+            "body": [
+                ["table", {"head": ["Item", "Xiangtan University"], "rows": [
+                    ["**Location**", "Yuhua District, Xiangtan, Hunan"],
+                    ["**Founded and status**", "1958 · Double First-Class university · jointly built by Hunan Province and the Ministry of Education"],
+                    ["**Schools and disciplines**", "Graduate school and 24 schools/teaching departments · 18 first-level doctoral points, 33 first-level master's points, 22 professional master's degree types, 17 postdoctoral stations"],
+                    ["**Leading disciplines**", "Mathematics is a world-class discipline · chemistry, materials science, engineering, mathematics, computer science, environment/ecology and physics are ESI top 1%"],
+                    ["**Undergraduate and accreditation**", "41 national first-class undergraduate programme points · 13 nationally accredited engineering programmes"],
+                ]}],
+            ],
+        },
+    ],
+    "sources": [
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/183", "label_zh": "다음 카페 요강 글 (V6Iw/183)", "label_en": "Cafe post (V6Iw/183)", "kind": "cafe"},
+    ],
+},
+
+]

@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27d",
- "updated": "2026-12-27 21:00",
+ "version": "2026-12-28a",
+ "updated": "2026-12-28 09:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -1172,6 +1172,30 @@
    "en": "Xiangtan University International Students"
   },
   {
+   "date": "2027-04-30",
+   "slug": "fzu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/182",
+   "ko": "푸저우대 대학원",
+   "zh": "福州大学 研究生",
+   "en": "Fuzhou University Graduate"
+  },
+  {
+   "date": "2027-04-30",
+   "slug": "xtu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/183",
+   "ko": "샹탄대 대학원",
+   "zh": "湘潭大学 研究生",
+   "en": "Xiangtan University Graduate"
+  },
+  {
+   "date": "2027-04-30",
+   "slug": "zstu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/187",
+   "ko": "절강이공대 대학원",
+   "zh": "浙江理工大学 研究生",
+   "en": "Zhejiang Sci-Tech University Graduate"
+  },
+  {
    "date": "2027-05-01",
    "slug": "nnu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/123",
@@ -1212,6 +1236,38 @@
    "en": "Fujian Normal University Bachelor's"
   },
   {
+   "date": "2027-05-30",
+   "slug": "neu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/186",
+   "ko": "동북대 대학원",
+   "zh": "东北大学 研究生",
+   "en": "Northeastern University Graduate"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "fjnu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/188",
+   "ko": "복건사범대 대학원",
+   "zh": "福建师范大学 研究生",
+   "en": "Fujian Normal University Graduate"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "nuaa-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/193",
+   "ko": "남경항공항천대 대학원",
+   "zh": "南京航空航天大学 研究生",
+   "en": "NUAA Graduate"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "cupb-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/194",
+   "ko": "중국석유대(베이징) 대학원",
+   "zh": "中国石油大学（北京） 研究生",
+   "en": "CUP Beijing Graduate"
+  },
+  {
    "date": "2027-05-31",
    "slug": "cqu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/120",
@@ -1236,6 +1292,14 @@
    "en": "Yangtze University International Students"
   },
   {
+   "date": "2027-05-31",
+   "slug": "xmu-phd-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/189",
+   "ko": "하문대 박사",
+   "zh": "厦门大学 博士",
+   "en": "Xiamen University PhD"
+  },
+  {
    "date": "2027-06-01",
    "slug": "bsu-intl-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/142",
@@ -1250,6 +1314,14 @@
    "ko": "북경공상대 학부",
    "zh": "北京工商大学 本科",
    "en": "Beijing Technology and Business University Bachelor's"
+  },
+  {
+   "date": "2027-06-01",
+   "slug": "cug-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/195",
+   "ko": "중국지질대(무한) 대학원",
+   "zh": "中国地质大学（武汉） 研究生",
+   "en": "CUG Wuhan Graduate"
   },
   {
    "date": "2027-06-06",
@@ -1324,6 +1396,14 @@
    "en": "Southwest University Graduate"
   },
   {
+   "date": "2027-06-15",
+   "slug": "njust-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/184",
+   "ko": "남경이공대 대학원",
+   "zh": "南京理工大学 研究生",
+   "en": "NJUST Graduate"
+  },
+  {
    "date": "2027-06-20",
    "slug": "ahtcm-intl-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/159",
@@ -1364,6 +1444,30 @@
    "en": "Hainan University Graduate"
   },
   {
+   "date": "2027-06-30",
+   "slug": "zjnu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/185",
+   "ko": "절강사범대 대학원",
+   "zh": "浙江师范大学 研究生",
+   "en": "Zhejiang Normal University Graduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "lzu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/190",
+   "ko": "란주대 대학원",
+   "zh": "兰州大学 研究生",
+   "en": "Lanzhou University Graduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "cumt-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/191",
+   "ko": "중국광업대 대학원",
+   "zh": "中国矿业大学 研究生",
+   "en": "CUMT Graduate"
+  },
+  {
    "date": "2027-07-01",
    "slug": "hljucm-undergrad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/169",
@@ -1386,6 +1490,14 @@
    "ko": "산서중의약대 학부",
    "zh": "山西中医药大学 本科",
    "en": "Shanxi University of Chinese Medicine Bachelor's"
+  },
+  {
+   "date": "2027-07-31",
+   "slug": "nmu-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/192",
+   "ko": "남경의과대 대학원",
+   "zh": "南京医科大学 研究生",
+   "en": "Nanjing Medical University Graduate"
   }
  ]
 }
