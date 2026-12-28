@@ -20,8 +20,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://nihaouhak.com"
 # 2026-12-27: 중국 베이징 현지 법인(영업집조 원문) — 푸터 맨 아래에 표기
 LEGAL_LINE = {
-    "zh": "北京当地注册法人: 北京思达递安教育咨询有限公司 (统一社会信用代码: 91110108329576152L)",
-    "en": "Beijing Registered Entity: 北京思达递安教育咨询有限公司 (USCC: 91110108329576152L)",
+    "zh": "北京当地注册法人: 北京思达递安教育咨询有限公司",
+    "en": "Beijing Registered Entity: 北京思达递安教育咨询有限公司",
 }
 
 OG_IMAGE = SITE + "/assets/og-default.jpg"
