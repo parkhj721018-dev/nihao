@@ -575,6 +575,8 @@ h2 { font-size: clamp(26px, 2.7vw, 38px); color: var(--navy); }
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .chan-out { margin-left: auto; color: rgba(217, 188, 131, .55); font-size: 12px; flex: none; }
+.chan.is-id { cursor: default; }
+.chan.is-id:hover { background: rgba(255, 255, 255, .035); border-color: rgba(255, 255, 255, .15); transform: none; }
 .chan.is-off { opacity: .48; border-style: dashed; }
 .chan.is-off .chan-ic { border-color: rgba(255, 255, 255, .25); color: rgba(255, 255, 255, .5); }
 

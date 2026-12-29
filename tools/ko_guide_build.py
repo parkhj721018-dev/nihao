@@ -40,9 +40,14 @@ ORG = {
     "sameAs": [
         "https://cafe.daum.net/nihaoabroad",
         "https://cafe.naver.com/nihaouhak01",
+        "https://blog.naver.com/parkhj1018",
+        "https://blog.naver.com/nihao_uhak",
         "https://blog.naver.com/nihaouhak01",
-        "https://www.youtube.com/@%EB%8B%88%ED%95%98%EC%98%A4%EC%9C%A0%ED%95%99",
+        "https://www.youtube.com/channel/UCG9w4H1hdzgDnflJ1P5QCqA",
         "https://clip.naver.com/@nihao_beijing",
+        "https://www.tiktok.com/@nihaouhak",
+        "https://pf.kakao.com/_xoEMkX",
+        "https://king-all.tistory.com",
     ],
 }
 ORG_ID = SITE + "/#organization"
