@@ -5,7 +5,7 @@
 - 中国美术学院 2027 年国际学生博士（中文授课）— 카페 V6Iw/146
 - 南京财经大学 2027 年外国留学生硕士·博士（中文授课）— 카페 V6Iw/147
 - 湖南中医药大学 2027 年国际学生（本科·硕士·博士·语言生）— 카페 V6Iw/148
-- 浙江科技大学 2027 年国际学生硕士 — 카페 V6Iw/149
+- 浙江科技大学 2027 年国际学生硕士 — 카페 V6Iw/219 (V6Iw/149와 같은 요강 재발행)
 
 원문(카페 공개 글)에 있는 값만 실었고, 학교 직통 연락처(전화·메일)는 넣지 않았다.
 """
@@ -1193,8 +1193,8 @@ PAGES = [
     "slug": "zust-master-2027",
     "cat": "grad",
     "order": 149,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/149",
-    "checked": "2026. 12. 26",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/219",
+    "checked": "2026. 12. 29",
     "title_zh": "浙江科技大学 2027 年国际学生硕士招生简章 — 英语授课 13 个·中文授课 5 个专业，学费 25,000 / 21,000 元/年，IELTS 6.0 或 HSK 5 级 180",
     "title_en": "Zhejiang University of Science and Technology 2027 International Master's Programmes — 13 English-taught and 5 Chinese-taught majors, tuition 25,000 / 21,000 RMB a year, IELTS 6.0 or HSK Level 5 with 180",
     "crumb_zh": "浙江科技大学 国际学生硕士（2027）",
@@ -1251,14 +1251,14 @@ PAGES = [
             "h": "简章未列申请截止日期 · 国际教育学院在线申请系统 · 学制 2.5~3 年 · 小和山校区",
             "body": [
                 ["table", {"head": ["项目", "2027 年"], "rows": [
-                    ["**申请截止**", "简章未列 — 按国际教育学院通知"],
+                    ["**申请截止**", "简章未列 · 国际教育学院申请程序页：秋季 7 月 20 日 · 春季 1 月 10 日"],
                     ["**申请方式**", "国际教育学院在线申请系统"],
                     ["**学制**", "2.5 年或 3 年（按专业）"],
                     ["**授课校区**", "杭州小和山校区（两类专业相同）"],
                     ["**英语授课**", "13 个专业 · 学费 25,000 元/年"],
                     ["**中文授课**", "5 个专业 · 学费 21,000 元/年"],
                 ]}],
-                ["note", "招生简章未写具体申请截止日期，申请前请以国际教育学院当年通知为准。"],
+                ["note", "招生简章未写具体申请截止日期；国际教育学院申请程序页列秋季 7 月 20 日、春季 1 月 10 日截止，申请前请以国际教育学院当年通知为准。"],
             ],
         },
         {
@@ -1357,14 +1357,14 @@ PAGES = [
             "h": "No application deadline stated in the guide · College of International Education online system · 2.5–3 years · Xiaoheshan campus",
             "body": [
                 ["table", {"head": ["Item", "2027"], "rows": [
-                    ["**Application deadline**", "Not stated in the guide — follow the College of International Education notices"],
+                    ["**Application deadline**", "Not stated in the guide · College of International Education application procedure page: autumn 20 July, spring 10 January"],
                     ["**How to apply**", "College of International Education online application system"],
                     ["**Length**", "2.5 or 3 years (by major)"],
                     ["**Campus**", "Xiaoheshan campus, Hangzhou (both tracks)"],
                     ["**English-taught**", "13 majors · tuition 25,000 RMB a year"],
                     ["**Chinese-taught**", "5 majors · tuition 21,000 RMB a year"],
                 ]}],
-                ["note", "The guide gives no specific application deadline; confirm the current schedule with the College of International Education before applying."],
+                ["note", "The guide gives no specific application deadline; the College of International Education application procedure page lists 20 July for autumn and 10 January for spring. Confirm the current schedule with the college before applying."],
             ],
         },
         {
@@ -1458,7 +1458,7 @@ PAGES = [
         },
     ],
     "sources": [
-        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/149", "label_zh": "다음 카페 요강 글 (V6Iw/149)", "label_en": "Cafe post (V6Iw/149)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/219", "label_zh": "다음 카페 요강 글 (V6Iw/219)", "label_en": "Cafe post (V6Iw/219)", "kind": "cafe"},
     ],
 },
 
