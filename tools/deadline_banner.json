@@ -1,6 +1,6 @@
 {
- "version": "2026-12-29e",
- "updated": "2026-12-29 23:30",
+ "version": "2026-12-30a",
+ "updated": "2026-12-30 02:30",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -194,6 +194,14 @@
    "ko": "절강공상대 봄 어학연수",
    "zh": "浙江工商大学 春季汉语",
    "en": "Zhejiang Gongshang University spring Chinese"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "sdu-weihai-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/242",
+   "ko": "산동대(웨이하이) 한어 연수",
+   "zh": "山东大学（威海）汉语进修",
+   "en": "Shandong University Weihai Chinese"
   },
   {
    "date": "2027-01-01",
@@ -1692,12 +1700,28 @@
    "en": "Guangxi University autumn Chinese"
   },
   {
+   "date": "2027-07-10",
+   "slug": "hainanu-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/241",
+   "ko": "하이난대 중국어·중국문화 연수",
+   "zh": "海南大学 中国语言文化进修",
+   "en": "Hainan University Chinese language"
+  },
+  {
    "date": "2027-07-15",
    "slug": "htu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/129",
    "ko": "하남사범대 국제학생",
    "zh": "河南师范大学 国际学生",
    "en": "Henan Normal University International Students"
+  },
+  {
+   "date": "2027-07-30",
+   "slug": "tongren-intl-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/243",
+   "ko": "퉁런대 국제학생",
+   "zh": "铜仁学院 国际学生",
+   "en": "Tongren University international"
   },
   {
    "date": "2027-07-31",
