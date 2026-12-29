@@ -3441,6 +3441,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/synu-csc-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/sysu-mia-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sysu-mia-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/sysu-mia-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sysu-mia-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/szu-language-2027.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -3620,6 +3629,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tsinghua-leaders.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/tsinghua-leaders.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/tsinghua-leaders.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/tsinghua-sem-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tsinghua-sem-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/tsinghua-sem-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/tsinghua-sem-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/tsinghua.html</loc>
@@ -4239,7 +4257,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/zjut-grad-2027.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zjut-grad-2027.html"/>
@@ -8033,6 +8051,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/synu-csc-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/sysu-mia-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sysu-mia-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/sysu-mia-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sysu-mia-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/szu-language-2027.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -8212,6 +8239,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tsinghua-leaders.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/tsinghua-leaders.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/tsinghua-leaders.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/tsinghua-sem-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/tsinghua-sem-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/tsinghua-sem-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/tsinghua-sem-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/tsinghua.html</loc>
@@ -8831,7 +8867,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/zjut-grad-2027.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/zjut-grad-2027.html"/>

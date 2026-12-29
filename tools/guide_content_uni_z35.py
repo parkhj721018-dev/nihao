@@ -179,8 +179,8 @@ PAGES = [
     "slug": "xjtu-grad-2027",
     "cat": "grad",
     "order": 81,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/864",
-    "checked": "2026. 12. 18",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/250",
+    "checked": "2026. 12. 30",
     "title_zh": "西安交通大学 2027 国际学生硕士·博士 — 奖学金 3 月 31 日、自费 5 月 15 日",
     "title_en": "Xi'an Jiaotong University 2027 master's and doctoral — scholarship 31 March, self-funded 15 May",
     "crumb_zh": "西安交通大学 研究生（2027）",
@@ -322,7 +322,7 @@ PAGES = [
     "sources": [
         {"url": "https://sie.xjtu.edu.cn/info/1225/5683.htm", "label_zh": "西安交通大学国际教育学院 — 2027 西安交通大学硕博研究生国际学生招生简章（2026-10-30）", "label_en": "XJTU School of International Education — 2027 master's and doctoral guide for international students (30 October 2026)"},
         {"url": "https://sie.xjtu.edu.cn/info/1265/5686.htm", "label_zh": "西安交通大学国际教育学院 — 2027-2028 学年中国政府奖学金「高水平研究生」项目申请通知（2026-11-01）", "label_en": "XJTU School of International Education — 2027-2028 CSC High-Level Graduate Programme notice (1 November 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/864", "label_zh": "다음 카페 요강 글 (Oul2/864)", "label_en": "Cafe post (Oul2/864)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/250", "label_zh": "다음 카페 요강 글 (V6Iw/250)", "label_en": "Cafe post (V6Iw/250)", "kind": "cafe"},
     ],
 },
 

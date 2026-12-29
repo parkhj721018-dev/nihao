@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30b",
- "updated": "2026-12-30 05:30",
+ "version": "2026-12-30c",
+ "updated": "2026-12-30 07:30",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -692,6 +692,14 @@
    "en": "Nanjing Forestry University CSC High-Level"
   },
   {
+   "date": "2027-02-22",
+   "slug": "sysu-mia-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/251",
+   "ko": "중산대 국제사무 석사 MIA",
+   "zh": "中山大学 国际事务硕士 MIA",
+   "en": "Sun Yat-sen University MIA"
+  },
+  {
    "date": "2027-02-25",
    "slug": "nuaa-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/82",
@@ -722,6 +730,14 @@
    "ko": "중앙재경대 CSC 고수평",
    "zh": "中央财经大学 CSC 高水平",
    "en": "Central University of Finance and Economics CSC High-Level"
+  },
+  {
+   "date": "2027-02-26",
+   "slug": "tsinghua-sem-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/252",
+   "ko": "칭화대 경제관리학원 석사",
+   "zh": "清华大学 经济管理学院 硕士",
+   "en": "Tsinghua SEM master's"
   },
   {
    "date": "2027-02-28",
