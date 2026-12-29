@@ -2,7 +2,7 @@
 """요강 상세 페이지 콘텐츠 — 대학 9 (본과) : 同济大学 · 西安交通大学 2027 국제학생 본과
 
 출처:
-- 다음 카페 공개 발행 글 (Oul3/927 同济, 2026-12-09 00:27 · Oul3/928 西安交大, 2026-12-09 08:55)
+- 다음 카페 공개 발행 글 (Oul3/927 同济, 2026-12-09 00:27 · Oul3/928 西安交大, 2026-12-09 08:55) — 西安交大는 같은 내용 재발행 V6Iw/249 (12-30 05:31) 링크 교체(중복 페이지 미생성)
 - 同济大学留学生办公室 「2027年同济大学国际学生本科招生简章（中文授课）」 (2026-10-22)
   https://study.tongji.edu.cn/info/1013/1183.htm
   PDF https://study.tongji.edu.cn/__local/C/27/24/F78CAB18520FA69C9375CE81DC6_C32C4104_6DD9B.pdf
@@ -261,8 +261,8 @@ PAGES = [
     "slug": "xjtu-undergrad",
     "cat": "undergrad",
     "order": 14,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/928",
-    "checked": "2026. 12. 09",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/249",
+    "checked": "2026. 12. 30",
     "title_zh": "西安交通大学 2027 本科国际学生招生简章（C9 · 中文授课 HSK 4 级 · CSCA 必交）",
     "title_en": "Xi'an Jiaotong University 2027 international undergraduate admissions (C9, HSK 4, CSCA required)",
     "crumb_zh": "西安交通大学 本科",
@@ -450,7 +450,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "label_zh": "2027 西安交通大学本科简章（韩语版）", "label_en": "2027 XJTU undergraduate guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/928"},
+        {"kind": "cafe", "label_zh": "다음 카페 요강 글 (V6Iw/249)", "label_en": "Cafe post (V6Iw/249)", "url": "https://cafe.daum.net/nihaoabroad/V6Iw/249"},
         {"kind": "official", "label_zh": "西安交大国际教育学院 本科国际学生招生简章（2027）", "label_en": "XJTU School of International Education — 2027 undergraduate brochure", "url": "https://sie.xjtu.edu.cn/info/1223/5671.htm"},
         {"kind": "official", "label_zh": "本科国际学生新生奖学金（2027 非医学）", "label_en": "Undergraduate freshman scholarship (2027, non-medical)", "url": "https://sie.xjtu.edu.cn/info/1376/5723.htm"},
         {"kind": "official", "label_zh": "西安市“一带一路”外国留学生奖学金", "label_en": "Xi'an Belt and Road scholarship", "url": "https://sie.xjtu.edu.cn/info/1268/2411.htm"},

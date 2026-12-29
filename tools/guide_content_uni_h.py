@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 대학 8 (본과) : 2026-12-07 새벽 다음 카페 공개 발행분
 
-- 南京大学 2027 国际学生本科 (카페 Oul3/920, 12-07 00:24)
+- 南京大学 2027 国际学生本科 (카페 Oul3/920, 12-07 00:24) → 같은 내용 재발행 V6Iw/247 (12-30 03:58) 링크 교체(중복 페이지 미생성)
 - 上海财经大学 2027 国际学生本科 (카페 Oul3/919, 12-07 00:17)
 - 上海大学 2027 国际学生本科 (카페 Oul3/918, 12-07 00:13)
 
@@ -21,8 +21,8 @@ PAGES = [
     "slug": "nju-undergrad",
     "cat": "undergrad",
     "order": 9,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/920",
-    "checked": "2026. 12. 07",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/247",
+    "checked": "2026. 12. 30",
     "title_zh": "南京大学 2027 国际学生本科招生简章（C9 联盟 · 中文授课）",
     "title_en": "Nanjing University 2027 undergraduate admissions for international students",
     "crumb_zh": "南京大学 本科",
@@ -242,7 +242,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "label_zh": "2027 南京大学本科简章全文（韩语版）", "label_en": "Full 2027 Nanjing University undergraduate guide (Korean)", "url": "https://cafe.daum.net/nihaoabroad/Oul3/920"},
+        {"kind": "cafe", "label_zh": "다음 카페 요강 글 (V6Iw/247)", "label_en": "Cafe post (V6Iw/247)", "url": "https://cafe.daum.net/nihaoabroad/V6Iw/247"},
         {"kind": "official", "label_zh": "南京大学海外教育学院 · 自费申报指南", "label_en": "Nanjing University, self-funded application guide (Chinese)", "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html"},
         {"kind": "official", "label_zh": "2027 年本科专业目录", "label_en": "Nanjing University 2027 undergraduate major catalogue", "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/zyml/index.html"},
         {"kind": "official", "label_zh": "CSCA 来华留学本科入学学业水平测试", "label_en": "CSCA — China Scholastic Competency Assessment", "url": "https://www.csca.cn/"},

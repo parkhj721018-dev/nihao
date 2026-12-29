@@ -4,7 +4,7 @@
 - 上海海事大学 2027 年外国留学生本科·硕士·博士 — 카페 V6Iw/150
 - 广东药科大学 2027 年国际学生本科 — 카페 V6Iw/151
 - 贵州医科大学 2027 年国际学生本科·语言课程 — 카페 V6Iw/152
-- 浙江工业大学 2027 年国际学生研究生（硕士·博士）— 카페 V6Iw/153
+- 浙江工业大学 2027 年国际学生研究生（硕士·博士）— 카페 V6Iw/153 → 같은 내용 재발행 V6Iw/248 (12-30 04:31) 링크 교체(중복 페이지 미생성)
 
 원문(카페 공개 글)에 있는 값만 실었고, 학교 직통 연락처(전화·메일)는 넣지 않았다.
 """
@@ -778,8 +778,8 @@ PAGES = [
     "slug": "zjut-grad-2027",
     "cat": "grad",
     "order": 153,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/153",
-    "checked": "2026. 12. 27",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/248",
+    "checked": "2026. 12. 30",
     "title_zh": "浙江工业大学 2027 年国际学生研究生招生简章 — 硕士 16 个学院·博士 10 个学院，英文授课硕士 11 个·博士 6 个，5 月 30 日截止，学费 2.26 万~2.78 万元/年，HSK 5 级 180",
     "title_en": "Zhejiang University of Technology 2027 International Graduate Programmes — master's in 16 colleges and PhD in 10, 11 English-taught master's and 6 PhD majors, deadline 30 May, tuition 22,600–27,800 RMB a year, HSK Level 5 with 180",
     "crumb_zh": "浙江工业大学 国际学生研究生（2027）",
@@ -1043,7 +1043,7 @@ PAGES = [
         },
     ],
     "sources": [
-        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/153", "label_zh": "다음 카페 요강 글 (V6Iw/153)", "label_en": "Cafe post (V6Iw/153)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/248", "label_zh": "다음 카페 요강 글 (V6Iw/248)", "label_en": "Cafe post (V6Iw/248)", "kind": "cafe"},
     ],
 },
 
