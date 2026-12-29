@@ -1,6 +1,6 @@
 {
- "version": "2026-12-29a",
- "updated": "2026-12-29 09:00",
+ "version": "2026-12-29b",
+ "updated": "2026-12-29 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -19,102 +19,6 @@
   "en": "Close notice"
  },
  "items": [
-  {
-   "date": "2026-12-20",
-   "slug": "ouc-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/150",
-   "ko": "중국해양대 봄 중국어 연수",
-   "zh": "中国海洋大学 春季汉语进修",
-   "en": "Ocean University of China spring Chinese"
-  },
-  {
-   "date": "2026-12-20",
-   "slug": "shanghai-csc-b-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/26",
-   "ko": "동제대 CSC 고수평",
-   "zh": "同济大学 CSC 高水平",
-   "en": "Tongji CSC High-Level"
-  },
-  {
-   "date": "2026-12-20",
-   "slug": "tsinghua-leaders",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/931",
-   "ko": "칭화대 수학과학 선도인재 2차",
-   "zh": "清华大学 数学领军计划第二批",
-   "en": "Tsinghua Yau Leaders round 2"
-  },
-  {
-   "date": "2026-12-23",
-   "slug": "bfa-acting-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/988",
-   "ko": "베이징영화학원 1차",
-   "zh": "北京电影学院 第一批",
-   "en": "Beijing Film Academy, round 1"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "cau-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/131",
-   "ko": "장안대 봄 어학연수",
-   "zh": "长安大学 春季汉语",
-   "en": "Chang'an University spring Chinese"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "ecnu-language",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/125",
-   "ko": "화동사범대 봄 어학연수",
-   "zh": "华东师大 春季汉语",
-   "en": "ECNU spring Chinese"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "jinan-univ-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/146",
-   "ko": "지난대 화문학원 봄 중국어",
-   "zh": "暨南大学华文学院 春季中文",
-   "en": "Jinan University Chinese Language College spring Chinese"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "nju-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/142",
-   "ko": "남경대 봄 중국어 연수",
-   "zh": "南京大学 春季汉语",
-   "en": "Nanjing University spring Chinese"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "pku-grad",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul2/814",
-   "ko": "베이징대 석·박 1차",
-   "zh": "北京大学 硕博 第一批",
-   "en": "Peking University graduate, round 1"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "shandong-csc-b-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/29",
-   "ko": "중국석유대(화둥) CSC 고수평",
-   "zh": "中国石油大学（华东）CSC 高水平",
-   "en": "China University of Petroleum (East China) CSC High-Level"
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "ujs-undergrad",
-   "url": "https://cafe.daum.net/nihaoabroad/Oul3/947",
-   "ko": "장쑤대 봄학기 본과",
-   "zh": "江苏大学 春季本科",
-   "en": "Jiangsu University spring bachelor's"
-  },
-  {
-   "date": "2026-12-28",
-   "slug": "buaa-csc-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/156",
-   "ko": "북경항공항천대 CSC 고수평",
-   "zh": "北京航空航天大学 CSC 高水平",
-   "en": "Beihang CSC High-Level"
-  },
   {
    "date": "2026-12-30",
    "slug": "nankai-language-2027",
@@ -1140,6 +1044,14 @@
    "en": "Anhui Normal University CSC High-Level"
   },
   {
+   "date": "2027-03-31",
+   "slug": "ustc-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/226",
+   "ko": "중국과학기술대 대학원",
+   "zh": "中国科学技术大学 研究生",
+   "en": "University of Science and Technology of China Graduate"
+  },
+  {
    "date": "2027-04-01",
    "slug": "caa-phd-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/146",
@@ -1324,6 +1236,14 @@
    "en": "Chongqing University of Posts and Telecommunications Graduate"
   },
   {
+   "date": "2027-05-30",
+   "slug": "tufe-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/223",
+   "ko": "천진재경대 대학원",
+   "zh": "天津财经大学 研究生",
+   "en": "Tianjin University of Finance and Economics Graduate"
+  },
+  {
    "date": "2027-05-31",
    "slug": "cqu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/120",
@@ -1394,6 +1314,14 @@
    "ko": "상해재경대 박사",
    "zh": "上海财经大学 博士",
    "en": "SUFE PhD"
+  },
+  {
+   "date": "2027-05-31",
+   "slug": "bfsu-mia-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/224",
+   "ko": "북경외대 국제사무 석사(MIA)",
+   "zh": "北京外国语大学 国际事务硕士（MIA）",
+   "en": "Beijing Foreign Studies University Master of International Affairs (MIA)"
   },
   {
    "date": "2027-06-01",
@@ -1626,6 +1554,14 @@
    "ko": "동북임업대 대학원",
    "zh": "东北林业大学 研究生",
    "en": "Northeast Forestry University Graduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "bigc-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/225",
+   "ko": "북경인쇄학원 대학원",
+   "zh": "北京印刷学院 研究生",
+   "en": "Beijing Institute of Graphic Communication Graduate"
   },
   {
    "date": "2027-07-01",
