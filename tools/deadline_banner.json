@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30d",
- "updated": "2026-12-30 09:00",
+ "version": "2026-12-30e",
+ "updated": "2026-12-30 09:45",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -19,6 +19,14 @@
   "en": "Close notice"
  },
  "items": [
+  {
+   "date": "2026-12-30",
+   "slug": "csca-jan-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/OulS",
+   "ko": "CSCA 1월 회차 접수 (오늘 16:00 시작 · 1/7 00:59 마감)",
+   "zh": "CSCA 2027年1月考试报名（12月30日16:00起·1月7日00:59止）",
+   "en": "CSCA Jan 2027 registration (opens Dec 30 16:00, closes Jan 7 00:59 KST)"
+  },
   {
    "date": "2026-12-30",
    "slug": "nankai-language-2027",
