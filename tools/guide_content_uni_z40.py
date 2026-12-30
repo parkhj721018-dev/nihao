@@ -665,8 +665,8 @@ PAGES = [
     "slug": "ynu-grad-2027",
     "cat": "grad",
     "order": 90,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/873",
-    "checked": "2026. 12. 19",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/276",
+    "checked": "2026. 12. 31",
     "title_zh": "云南大学 2027 CSC 高水平·云南省政府奖学金 — 校内 12 月 31 日，CSC 系统 2 月 26 日（机构 10673）",
     "title_en": "Yunnan University 2027 CSC High-Level and Yunnan Provincial Government Scholarship — university portal 31 December, CSC system 26 February (agency 10673)",
     "crumb_zh": "云南大学 研究生（2027）",
@@ -784,7 +784,7 @@ PAGES = [
     "sources": [
         {"url": "http://www.sie.ynu.edu.cn/info/1052/1943.htm", "label_zh": "云南大学国际教育学院 — 云南大学 2027 年中国政府奖学金高水平研究生招生简章（2026-12-14）", "label_en": "Yunnan University College of International Education — 2027 CSC High-Level Graduate Programme guide (14 December 2026)"},
         {"url": "http://www.sie.ynu.edu.cn/info/1052/1941.htm", "label_zh": "云南大学国际教育学院 — 云南大学 2027 年外国留学生云南省政府奖学金招生简章（2026-12-14）", "label_en": "Yunnan University College of International Education — 2027 Yunnan Provincial Government Scholarship guide (14 December 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/873", "label_zh": "다음 카페 요강 글 (Oul2/873)", "label_en": "Cafe post (Oul2/873)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/276", "label_zh": "다음 카페 요강 글 (V6Iw/276)", "label_en": "Cafe post (V6Iw/276)", "kind": "cafe"},
     ],
 },
 
