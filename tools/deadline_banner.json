@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30e",
- "updated": "2026-12-30 09:45",
+ "version": "2026-12-30f",
+ "updated": "2026-12-30 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -892,6 +892,14 @@
    "en": "CUMT Beijing graduate"
   },
   {
+   "date": "2027-02-28",
+   "slug": "tsinghua-pbcsf-mba-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/255",
+   "ko": "칭화대 오도구 금융MBA",
+   "zh": "清华大学 五道口金融学院 金融MBA",
+   "en": "Tsinghua PBCSF Finance MBA"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -1122,6 +1130,22 @@
    "ko": "중국과학기술대 대학원",
    "zh": "中国科学技术大学 研究生",
    "en": "University of Science and Technology of China Graduate"
+  },
+  {
+   "date": "2027-03-31",
+   "slug": "fudan-igpp-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/254",
+   "ko": "복단대 글로벌공공정책연구원 석·박사",
+   "zh": "复旦大学 全球公共政策研究院 硕博",
+   "en": "Fudan IGPP master's and PhD"
+  },
+  {
+   "date": "2027-03-31",
+   "slug": "fudan-econ-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/256",
+   "ko": "복단대 경제학원 전공석사",
+   "zh": "复旦大学 经济学院 专业硕士",
+   "en": "Fudan School of Economics master's"
   },
   {
    "date": "2027-04-01",
@@ -1578,6 +1602,14 @@
    "ko": "장안대 학부",
    "zh": "长安大学 本科",
    "en": "Chang'an University bachelor's"
+  },
+  {
+   "date": "2027-06-15",
+   "slug": "hrbust-grad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/257",
+   "ko": "하얼빈이공대 석·박사",
+   "zh": "哈尔滨理工大学 硕博",
+   "en": "Harbin Univ. of Science and Technology graduate"
   },
   {
    "date": "2027-06-20",

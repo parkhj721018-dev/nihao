@@ -213,7 +213,7 @@ PAGES = [
         ("资助内容", "全额：**免学费 · 校内住宿（或住宿补贴）· 来华留学综合医疗保险（800 元/年）· 生活费 硕士 3,000 元/月、博士 3,500 元/月** · 按学制资助 · 每年须通过年度评审"),
         ("基本条件", "非中国籍 · 身体健康 · 未同时获得其他中国政府奖学金 · **硕士**：学士学位，不超过 35 周岁 · **博士**：硕士学位，不超过 40 周岁"),
         ("申请方式", "**两个系统都要提交**：① 中国政府奖学金来华留学管理信息系统（studyinchina.csc.edu.cn / campuschina.org）选 **Type B**、填该大学**机构代码**；② 该大学自己的国际学生申请系统。先后顺序与时间各校不同"),
-        ("只能选一所", "CSC Type B 一个申请人一年只能报一所大学 · 与 A 类（使领馆渠道）不能同时申请 · A 类韩国由国立国际教育院受理，**2027-02-05 24:00** 截止，受理机构代码 **4101**"),
+        ("只能选一所", "CSC Type B 一个申请人一年只能报一所大学 · A 类韩国由国立国际教育院受理，**2027-02-05 24:00** 截止，受理机构代码 **4101**"),
         ("同济大学", "**截止 2026-12-20 23:59（北京时间）** · 机构代码 **10247** · 报名费 **600 元（不退）** · 申请 2026-10-25 ~ 12-20 · 每位申请人只能选一个专业 · 网申系统关闭后不再接受材料修改和补充 · 上海市·卓越奖学金及自费：2027-01-10 ~ 03-20 · 住宿补贴 硕士 700 · 博士 1,000 元/月"),
         ("东华大学", "**截止 2027-01-31** · 机构代码 **10255** · 报名费 **800 元** · 学校网申 2026-12-01 ~ 2027-01-31 · 3 月 20 日左右发预录取 → 在 CSC 系统（Type B、10255）上传预录取通知书并提交 → 4~5 月 CSC 评审 · 第二轮 4 月 15 日 18:00（其他奖学金）· 未获推荐自动转入上海市政府奖学金等评审"),
         ("上海交通大学", "**最终截止 2027-02-15**（第一轮 2026-12-15 已过）· 机构代码 **10248** · 上海市政府奖学金·学校奖学金 2027-03-31 · 自费 2027-05-31 · 未获学校推荐申请 CSC 的自动进入上海市政府奖学金和学校奖学金评定 · 渠道（高校或使领馆）二选一 · 中文 HSK 5 级 200（各项 60）或 6 级 180 · 英文 IELTS 6.0（各项 5.5）· TOEFL 85 · GRE 320 · GMAT 550"),
@@ -229,7 +229,7 @@ PAGES = [
         ("Award", "Full award: **tuition, on-campus accommodation (or a housing subsidy), comprehensive medical insurance (800 RMB a year) and a monthly stipend of 3,000 RMB for master's and 3,500 RMB for doctoral students** · runs for the programme length · annual review required"),
         ("Basic eligibility", "Non-Chinese · sound health · no other Chinese Government Scholarship held · **master's**: bachelor's degree, under 35 · **doctoral**: master's degree, under 40"),
         ("How to apply", "**Both systems are required**: 1) the Chinese Government Scholarship information system (studyinchina.csc.edu.cn / campuschina.org), choosing **Type B** and entering the university's **agency number**; 2) the university's own international admissions portal. Order and timing differ by university"),
-        ("One university only", "A CSC Type B applicant names one university a year · cannot combine with Type A (embassy route) · in Korea Type A is received by NIIED until **5 February 2027, 24:00**, agency code **4101**"),
+        ("One university only", "A CSC Type B applicant names one university a year · in Korea Type A is received by NIIED until **5 February 2027, 24:00**, agency code **4101**"),
         ("Tongji University", "**Closes 20 December 2026, 23:59 Beijing time** · agency **10247** · fee **600 RMB (non-refundable)** · applications 25 October to 20 December 2026 · one programme only per applicant · no changes or additions after the portal closes · Shanghai municipal and Tongji Excellence scholarships and self-funded: 10 January to 20 March 2027 · housing subsidy 700 RMB a month (master's), 1,000 (doctoral)"),
         ("Donghua University", "**Closes 31 January 2027** · agency **10255** · fee **800 RMB** · university portal 1 December 2026 to 31 January 2027 · pre-admission letters around 20 March → upload the letter in the CSC system (Type B, 10255) and submit → CSC review April-May · second round 15 April 18:00 for other scholarships · applicants not nominated move to the Shanghai municipal scholarship review"),
         ("Shanghai Jiao Tong University", "**Final deadline 15 February 2027** (first round 15 December 2026 has passed) · agency **10248** · Shanghai municipal and SJTU scholarships 31 March 2027 · self-funded 31 May 2027 · applicants not nominated for CSC are considered automatically for the Shanghai municipal and SJTU scholarships · choose one channel only (university or embassy) · Chinese HSK 5 at 200 (60 each) or HSK 6 at 180 · English IELTS 6.0 (5.5 each), TOEFL 85, GRE 320, GMAT 550"),
@@ -265,7 +265,7 @@ PAGES = [
         ]},
         {"id": "types", "label": "TYPES", "h": "B 类由大学推荐：两个系统都要提交", "body": [
             ("p", "**高水平研究生项目（B 类）**由中国大学自己选人，向国家留学基金委（CSC）推荐。申请人要在中国政府奖学金来华留学管理信息系统里选 **Type B**，填该大学的**机构代码**，同时在该大学自己的申请系统里提交同一套材料。两步缺一步都不算完成。"),
-            ("p", "**一个申请人一年只能报一所大学**，不能同时报两所，也不能同时报名 A 类（使领馆渠道）。韩国学生走 A 类，由国立国际教育院受理，**2027 年 2 月 5 日 24:00** 截止，受理机构代码 **4101**；A 类与 B 类同时报名两边都无效。"),
+            ("p", "**一个申请人一年只能报一所大学**，不能同时报两所。韩国学生走 A 类，由国立国际教育院受理，**2027 年 2 月 5 日 24:00** 截止，受理机构代码 **4101**。"),
             ("table", {"head": ["渠道", "向谁申请", "截止", "关键条件"], "rows": [
                 ["A 类 · 国别双边", "本国派遣部门 / 中国驻外使领馆（韩国：国立国际教育院）", "2027-02-05 24:00 · 代码 4101", "至少一份预录取通知书或导师邀请函"],
                 ["B 类 · 大学推荐", "直接向大学申请（CSC 系统＋学校系统）", "各校 12-20 ~ 03-05", "填该大学机构代码 · 只能报一所 · 未获推荐有的学校自动转上海市政府奖学金"],
@@ -326,7 +326,7 @@ PAGES = [
         ]},
         {"id": "types", "label": "TYPES", "h": "Type B is a university nomination: submit to both systems", "body": [
             ("p", "Under the **High-Level Graduate Programme (Type B)** the Chinese university selects candidates and nominates them to the China Scholarship Council (CSC). Applicants choose **Type B** in the Chinese Government Scholarship information system, enter the university's **agency number**, and submit the same papers in the university's own portal. Both steps are required."),
-            ("p", "**An applicant may name only one university a year**, and cannot apply to Type A (embassy route) at the same time. In Korea, Type A is received by NIIED until **5 February 2027, 24:00**, agency code **4101**; applying to both A and B voids both."),
+            ("p", "**An applicant may name only one university a year.** In Korea, Type A is received by NIIED until **5 February 2027, 24:00**, agency code **4101**."),
             ("table", {"head": ["Route", "Apply to", "Deadline", "Key condition"], "rows": [
                 ["Type A, bilateral", "home dispatching authority or Chinese embassy (in Korea: NIIED)", "5 February 2027, 24:00 · code 4101", "at least one pre-admission letter or supervisor invitation"],
                 ["Type B, university nomination", "the university directly (CSC system plus university portal)", "each university, 20 December to 5 March", "that university's agency code · one university only · some schools move un-nominated applicants to the Shanghai municipal scholarship"],
