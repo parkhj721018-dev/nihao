@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31a",
- "updated": "2026-12-31 02:30",
+ "version": "2026-12-31b",
+ "updated": "2026-12-31 07:30",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -250,6 +250,14 @@
    "ko": "장안대 0.5+4 학부 직통",
    "zh": "长安大学 0.5+4 本科直通",
    "en": "Chang'an 0.5+4 bachelor's pathway"
+  },
+  {
+   "date": "2027-01-08",
+   "slug": "jiangnan-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/287",
+   "ko": "강남대 2027 봄 중국어 연수",
+   "zh": "江南大学 2027 春季汉语进修",
+   "en": "Jiangnan University Spring 2027 Chinese Language"
   },
   {
    "date": "2027-01-09",
@@ -1322,6 +1330,14 @@
    "ko": "남경사범대 국제학생 석·박사",
    "zh": "南京师范大学 国际学生硕博",
    "en": "Nanjing Normal University International Master's and PhD"
+  },
+  {
+   "date": "2027-05-01",
+   "slug": "hainanu-pgss-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/286",
+   "ko": "하이난대 하이난성 정부장학금",
+   "zh": "海南大学 海南省政府国际学生奖学金",
+   "en": "Hainan University Hainan Provincial Government Scholarship"
   },
   {
    "date": "2027-05-15",

@@ -313,7 +313,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/bnu.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/bnu.html"/>
@@ -475,7 +475,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/cau-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cau-grad-2027.html"/>
@@ -747,7 +747,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/csu-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csu-grad-2027.html"/>
@@ -1478,6 +1478,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hainanu-language-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/hainanu-pgss-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainanu-pgss-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/hainanu-pgss-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hainanu-pgss-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/hainanu-undergrad.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -1849,7 +1858,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hust-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hust-grad-2027.html"/>
@@ -1918,6 +1927,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/jiangnan-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/jiangnan-grad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/jiangnan-language-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-language-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/jiangnan-language-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/jiangnan-language-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/jiangnan-undergrad.html</loc>
@@ -2979,7 +2997,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sdu-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sdu-grad-2027.html"/>
@@ -3333,7 +3351,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/sjtu.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/sjtu.html"/>
@@ -4798,7 +4816,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/guide/sjtu.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/sjtu.html"/>
@@ -5148,7 +5166,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/bnu.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/bnu.html"/>
@@ -5310,7 +5328,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/cau-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/cau-grad-2027.html"/>
@@ -5582,7 +5600,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/csu-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/csu-grad-2027.html"/>
@@ -6313,6 +6331,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hainanu-language-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/hainanu-pgss-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hainanu-pgss-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/hainanu-pgss-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/hainanu-pgss-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/hainanu-undergrad.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -6684,7 +6711,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hust-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/hust-grad-2027.html"/>
@@ -6753,6 +6780,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/jiangnan-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/jiangnan-grad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/jiangnan-language-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/jiangnan-language-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/jiangnan-language-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/jiangnan-language-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/jiangnan-undergrad.html</loc>
@@ -7814,7 +7850,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sdu-grad-2027.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sdu-grad-2027.html"/>
@@ -8168,7 +8204,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/sjtu.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/sjtu.html"/>
