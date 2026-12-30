@@ -237,8 +237,8 @@ PAGES = [
     "slug": "hust-grad-2027",
     "cat": "grad",
     "order": 56,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/855",
-    "checked": "2026. 12. 17",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/281",
+    "checked": "2026. 12. 31",
     "title_zh": "华中科技大学 2027 国际研究生 — 2 月 25 日截止，中文硕士 25,000 元起",
     "title_en": "Huazhong University of Science and Technology 2027 graduate — closing 25 February, Chinese-taught master's from 25,000 RMB",
     "crumb_zh": "华中科技大学 研究生（2027）",
@@ -336,7 +336,7 @@ PAGES = [
     "sources": [
         {"url": "http://iso.hust.edu.cn/info/1194/5146.htm", "label_zh": "2027 华中科技大学国际研究生招生简章", "label_en": "HUST 2027 international graduate guide"},
         {"url": "http://admission.hust.edu.cn/", "label_zh": "华中科技大学国际学生在线申请系统", "label_en": "HUST online application system"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/855", "label_zh": "다음 카페 요강 글 (Oul2/855)", "label_en": "Cafe post (Oul2/855)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/281", "label_zh": "다음 카페 요강 글 (V6Iw/281)", "label_en": "Cafe post (V6Iw/281)", "kind": "cafe"},
     ],
 },
 

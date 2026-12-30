@@ -318,8 +318,8 @@ PAGES = [
     "slug": "csu-grad-2027",
     "cat": "grad",
     "order": 79,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/862",
-    "checked": "2026. 12. 18",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/284",
+    "checked": "2026. 12. 31",
     "title_zh": "中南大学 2027 国际学生硕士·博士 — 自费 5 月 31 日、CSC 高水平 2 月 15 日、卓越 3 月 29 日",
     "title_en": "Central South University 2027 master's and doctoral — self-funded 31 May, CSC High-Level 15 February, Excellence 29 March",
     "crumb_zh": "中南大学 研究生（2027）",
@@ -459,7 +459,7 @@ PAGES = [
     "sources": [
         {"url": "https://intl.csu.edu.cn/info/1076/4031.htm", "label_zh": "中南大学国际教育学院 — 2027 年中南大学国际学生研究生招生简章（2026-11-07）", "label_en": "CSU School of International Education — 2027 graduate admission guide (7 November 2026)"},
         {"url": "https://intl.csu.edu.cn/zwb/lhlx/xlcc/yjsxm.htm", "label_zh": "中南大学国际教育学院 — 研究生项目（学费与经费类别）", "label_en": "CSU School of International Education — graduate programmes (fees and funding)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/862", "label_zh": "다음 카페 요강 글 (Oul2/862)", "label_en": "Cafe post (Oul2/862)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/284", "label_zh": "다음 카페 요강 글 (V6Iw/284)", "label_en": "Cafe post (V6Iw/284)", "kind": "cafe"},
     ],
 },
 

@@ -105,7 +105,7 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"label": "2027 상해교통대 석사·박사 입학요강 전문", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/Oul2/835"},
+        {"label": "2027 상해교통대 석사·박사 입학요강 전문", "note": "다음 카페 정리본 (한국어)", "url": "https://cafe.daum.net/nihaoabroad/V6Iw/285"},
         {"label": "상해교통대 2027 외국인 학부 입학요강", "note": "공식 페이지", "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/834"},
         {"label": "상해교통대 유학생 지원 시스템", "note": "공식 지원 페이지", "url": "https://apply.sjtu.edu.cn"},
     ],
