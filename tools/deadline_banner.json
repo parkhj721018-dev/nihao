@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30g",
- "updated": "2026-12-30 17:00",
+ "version": "2026-12-30h",
+ "updated": "2026-12-30 21:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -532,6 +532,14 @@
    "en": "Qingdao University of Science and Technology CSC High-Level"
   },
   {
+   "date": "2027-01-31",
+   "slug": "muc-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/269",
+   "ko": "중앙민족대 CSC 고수평",
+   "zh": "中央民族大学 CSC 高水平",
+   "en": "Minzu University CSC High-Level"
+  },
+  {
    "date": "2027-02-01",
    "slug": "shou-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/108",
@@ -916,6 +924,30 @@
    "en": "Tsinghua PBCSF Finance MBA"
   },
   {
+   "date": "2027-02-28",
+   "slug": "sustech-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/264",
+   "ko": "남방과기대 2027 학부",
+   "zh": "南方科技大学 2027 本科",
+   "en": "SUSTech 2027 bachelor's"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "cpu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/266",
+   "ko": "중국약과대 CSC 고수평",
+   "zh": "中国药科大学 CSC 高水平",
+   "en": "China Pharmaceutical University CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "bjtu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/268",
+   "ko": "북경교통대 CSC 고수평",
+   "zh": "北京交通大学 CSC 高水平",
+   "en": "BJTU CSC High-Level"
+  },
+  {
    "date": "2027-03-01",
    "slug": "tjutcm-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/63",
@@ -1090,6 +1122,14 @@
    "ko": "수도체육학원 CSC 고수평",
    "zh": "首都体育学院 CSC 高水平",
    "en": "Capital University of Physical Education and Sports CSC High-Level"
+  },
+  {
+   "date": "2027-03-10",
+   "slug": "ustb-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/267",
+   "ko": "북경과기대 CSC 고수평",
+   "zh": "北京科技大学 CSC 高水平",
+   "en": "USTB CSC High-Level"
   },
   {
    "date": "2027-03-12",
@@ -1644,6 +1684,14 @@
    "en": "Harbin Univ. of Science and Technology undergraduate"
   },
   {
+   "date": "2027-06-15",
+   "slug": "hrbust-advanced-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/262",
+   "ko": "하얼빈이공대 전문 연수",
+   "zh": "哈尔滨理工大学 专业进修",
+   "en": "Harbin Univ. of Science and Technology professional advanced study"
+  },
+  {
    "date": "2027-06-20",
    "slug": "ahtcm-intl-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/159",
@@ -1778,6 +1826,14 @@
    "ko": "중국계량대 대학원",
    "zh": "中国计量大学 研究生",
    "en": "China Jiliang University Graduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "jlu-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/263",
+   "ko": "지린대 2027 학부",
+   "zh": "吉林大学 2027 本科",
+   "en": "Jilin University 2027 undergraduate"
   },
   {
    "date": "2027-07-01",

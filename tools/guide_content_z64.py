@@ -31,8 +31,8 @@ PAGES = [
     "slug": "snnu-csc-2027",
     "cat": "scholarship",
     "order": 33,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/888",
-    "checked": "2026. 12. 23",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/265",
+    "checked": "2026. 12. 23 / 12. 30",
     "title_zh": "陕西师范大学 2027/2028 中国政府奖学金高水平研究生 — 机构代码 10718，2 月 21 日截止，硕士 2~3 年·博士 4 年，月生活费 3,000·3,500 元",
     "title_en": "Shaanxi Normal University 2027/2028 Chinese Government Scholarship High-Level Graduate Programme — agency code 10718, closes 21 February, master's 2-3 years and PhD 4 years, stipend 3,000 / 3,500 RMB a month",
     "crumb_zh": "陕西师范大学 CSC 高水平研究生（2027/2028）",
@@ -104,7 +104,6 @@ PAGES = [
                 ["**生活费**", "**硕士 3,000 元/月 · 博士 3,500 元/月**"],
             ]}),
             ("p", "隐藏重复资助事实并领取奖学金的，奖学金将被取消，且 3 年内不得申请中国政府奖学金。"),
-            ("note", "学校不委托任何个人或机构代理招生，只有上述官方系统可以提交申请。"),
         ]},
         {"id": "apply", "label": "APPLY", "h": "学习计划 1,000 字、推荐信 2 封、经济担保 2 万元", "body": [
             ("ol", [
@@ -127,7 +126,7 @@ PAGES = [
                 "**研究成果**：论文、专利、获奖、作品等（可选）",
                 "**翻译**：非中文、非英文材料须附公证的中文或英文翻译件",
             ]),
-            ("note", "两处官方系统之外，学校不接受任何中介或个人代理的申请。"),
+            ("note", "两处官方系统都须在 2027 年 2 月 21 日前提交。"),
         ]},
     ],
     "secs_en": [
@@ -163,7 +162,6 @@ PAGES = [
                 ["**Stipend**", "**3,000 RMB a month for master's · 3,500 RMB a month for PhD**"],
             ]}),
             ("p", "Concealing another scholarship to receive this award leads to cancellation and bars CSC applications for three years."),
-            ("note", "The university commissions no individual or agency; only the two official systems accept applications."),
         ]},
         {"id": "apply", "label": "APPLY", "h": "Study plan of 1,000 characters, two recommendation letters, a 20,000 RMB financial guarantee", "body": [
             ("ol", [
@@ -186,12 +184,12 @@ PAGES = [
                 "**Research output**: theses, patents, awards, works (optional)",
                 "**Translation**: documents not in Chinese or English need a notarised Chinese or English translation",
             ]),
-            ("note", "Outside the two official systems, the university accepts no applications through agents or individuals."),
+            ("note", "Both official systems must be submitted before 21 February 2027."),
         ]},
     ],
     "sources": [
         {"url": "https://study.snnu.edu.cn/info/1090/4634.htm", "label_zh": "陕西师范大学 国际学生招生 — 2027/2028 学年中国政府奖学金「高水平研究生」项目招生简章（2026-11-20）", "label_en": "Shaanxi Normal University international admissions — 2027/2028 Chinese Government Scholarship High-Level Graduate Programme guide (20 November 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/888", "label_zh": "다음 카페 요강 글 (Oul2/888)", "label_en": "Cafe post (Oul2/888)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/265", "label_zh": "다음 카페 요강 글 (V6Iw/265)", "label_en": "Cafe post (V6Iw/265)", "kind": "cafe"},
     ],
 },
 
