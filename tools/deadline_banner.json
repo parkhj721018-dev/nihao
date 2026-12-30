@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30h",
- "updated": "2026-12-30 21:00",
+ "version": "2026-12-30i",
+ "updated": "2026-12-30 23:30",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -540,6 +540,22 @@
    "en": "Minzu University CSC High-Level"
   },
   {
+   "date": "2027-01-31",
+   "slug": "dhu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/270",
+   "ko": "동화대 CSC 고수평",
+   "zh": "东华大学 CSC 高水平",
+   "en": "Donghua University CSC High-Level"
+  },
+  {
+   "date": "2027-01-31",
+   "slug": "heu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/272",
+   "ko": "하얼빈공정대 CSC 고수평",
+   "zh": "哈尔滨工程大学 CSC 高水平",
+   "en": "Harbin Engineering University CSC High-Level"
+  },
+  {
    "date": "2027-02-01",
    "slug": "shou-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/108",
@@ -562,6 +578,14 @@
    "ko": "안후이의과대 CSC 고수평",
    "zh": "安徽医科大学 CSC 高水平",
    "en": "Anhui Medical University CSC High-Level"
+  },
+  {
+   "date": "2027-02-10",
+   "slug": "hebut-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/273",
+   "ko": "허베이공업대 CSC 고수평",
+   "zh": "河北工业大学 CSC 高水平",
+   "en": "Hebei University of Technology CSC High-Level"
   },
   {
    "date": "2027-02-14",
@@ -722,6 +746,14 @@
    "ko": "남경임업대 CSC 고수평",
    "zh": "南京林业大学 CSC 高水平",
    "en": "Nanjing Forestry University CSC High-Level"
+  },
+  {
+   "date": "2027-02-21",
+   "slug": "hnnu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/274",
+   "ko": "호남사범대 CSC 고수평",
+   "zh": "湖南师范大学 CSC 高水平",
+   "en": "Hunan Normal University CSC High-Level"
   },
   {
    "date": "2027-02-22",
@@ -946,6 +978,14 @@
    "ko": "북경교통대 CSC 고수평",
    "zh": "北京交通大学 CSC 高水平",
    "en": "BJTU CSC High-Level"
+  },
+  {
+   "date": "2027-02-28",
+   "slug": "zzu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/271",
+   "ko": "정주대 CSC 고수평",
+   "zh": "郑州大学 CSC 高水平",
+   "en": "Zhengzhou University CSC High-Level"
   },
   {
    "date": "2027-03-01",
