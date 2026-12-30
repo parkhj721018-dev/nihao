@@ -1,6 +1,6 @@
 {
- "version": "2026-12-30f",
- "updated": "2026-12-30 13:00",
+ "version": "2026-12-30g",
+ "updated": "2026-12-30 17:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -58,6 +58,22 @@
    "ko": "하문대 봄 어학연수",
    "zh": "厦门大学 春季汉语",
    "en": "Xiamen University spring Chinese"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "hrbust-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/259",
+   "ko": "하얼빈이공대 중국어 연수",
+   "zh": "哈尔滨理工大学 汉语进修",
+   "en": "Harbin Univ. of Science and Technology Chinese Language"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "hrbust-short-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/261",
+   "ko": "하얼빈이공대 중국어 단기 연수",
+   "zh": "哈尔滨理工大学 汉语短期",
+   "en": "Harbin Univ. of Science and Technology short-term Chinese"
   },
   {
    "date": "2026-12-31",
@@ -1116,6 +1132,14 @@
    "en": "Northeast Agricultural University CSC High-Level"
   },
   {
+   "date": "2027-03-15",
+   "slug": "hrbust-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/260",
+   "ko": "하얼빈이공대 CSC 고수평",
+   "zh": "哈尔滨理工大学 CSC 高水平",
+   "en": "Harbin Univ. of Science and Technology CSC High-Level"
+  },
+  {
    "date": "2027-03-20",
    "slug": "ahnu-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/107",
@@ -1610,6 +1634,14 @@
    "ko": "하얼빈이공대 석·박사",
    "zh": "哈尔滨理工大学 硕博",
    "en": "Harbin Univ. of Science and Technology graduate"
+  },
+  {
+   "date": "2027-06-15",
+   "slug": "hrbust-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/258",
+   "ko": "하얼빈이공대 학부",
+   "zh": "哈尔滨理工大学 本科",
+   "en": "Harbin Univ. of Science and Technology undergraduate"
   },
   {
    "date": "2027-06-20",
