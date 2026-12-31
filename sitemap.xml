@@ -3368,6 +3368,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sisu-undergrad-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/sjtu-summer-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sjtu-summer-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/sjtu-summer-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sjtu-summer-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/sjtu.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -4036,6 +4045,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ustb-csc-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/ustb-csc-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ustb-csc-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/ustb-dingxin-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ustb-dingxin-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/ustb-dingxin-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ustb-dingxin-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/ustb-language-2027.html</loc>
@@ -8257,6 +8275,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sisu-undergrad-2027.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/zh/guide/sjtu-summer-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/sjtu-summer-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/sjtu-summer-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/sjtu-summer-2027.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/zh/guide/sjtu.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -8925,6 +8952,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ustb-csc-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/ustb-csc-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ustb-csc-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/ustb-dingxin-2027.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ustb-dingxin-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/ustb-dingxin-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ustb-dingxin-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/ustb-language-2027.html</loc>

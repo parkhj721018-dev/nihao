@@ -3,7 +3,7 @@
 
 - 湖北大学 2027 国际学生本科 — 카페 Oul3/1041 (12-22 14:09 공개 발행)
 - 上海理工大学 2027 国际学生本科 — 카페 Oul3/1042 (12-22 14:46 공개 발행)
-- 北京理工大学 2027 国际学生本科 — 카페 Oul3/1043 (12-22 16:53 공개 발행)
+- 北京理工大学 2027 国际学生本科 — 카페 V6Iw/295 (12-31 12:3x 공개·재발행분. 원글 Oul3/1043)
 - 华北电力大学 2027 国际学生本科 — 카페 Oul3/1044 (12-22 17:30 공개 발행)
 - 电子科技大学 2027 国际学生本科 — 카페 Oul3/1045 (12-22 18:00 공개 발행)
 - 华南理工大学 2027 国际学生硕士·博士 — 카페 Oul2/884 (12-22 14:08 공개 발행)
@@ -72,7 +72,7 @@ PAGES = [
     "cat": "undergrad",
     "order": 100,
     "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1041",
-    "checked": "2026. 12. 22",
+    "checked": "2026. 12. 22 / 12. 31",
     "title_zh": "湖北大学 2027 国际学生本科 — 12 个专业，中·英文授课，学费 1.8 万元起",
     "title_en": "Hubei University 2027 international bachelor's — 12 programmes, Chinese and English tracks, tuition from 18,000 RMB",
     "crumb_zh": "湖北大学 本科（2027）",
@@ -431,13 +431,13 @@ PAGES = [
     "slug": "bit-undergrad-2027",
     "cat": "undergrad",
     "order": 102,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1043",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/295",
     "checked": "2026. 12. 22",
     "title_zh": "北京理工大学 2027 国际学生本科 — 6 月 1 日截止，中文学费 2.3 万、英文学费 3 万元，全员 CSCA",
     "title_en": "Beijing Institute of Technology 2027 international bachelor's — closes 1 June, 23,000 RMB Chinese-taught or 30,000 RMB English-taught, CSCA for all",
     "crumb_zh": "北京理工大学 本科（2027）",
     "crumb_en": "Beijing Institute of Technology — Bachelor's (2027)",
-    "eyebrow_zh": "北京 · 1940 年延安 · 211 · 985 · 世界一流大学 A 类 · 工业和信息化部直属 / 中关村·良乡·珠海 3 个校区 · 23 个专业学院 · 77 个本科专业 / 2027 国际学生本科 · 4 年 · 2027-06-01 截止 · apply.isc.bit.edu.cn / 中文授课 HSK 5 级 180 · 英文授课 IELTS 6.0 / TOEFL 85 / Duolingo 110 / 全体申请人 CSCA（数学 + 物理 / 物理或化学 / 数学） / 年龄 18~25 周岁 · 高中毕业以上 · 84 国 5,000 余名国际学生 / 学费 中文 23,000 · 英文 30,000 · 珠海 2+2 中俄 57,000 元/年 · 报名费 600 元 / 奖学金：中国政府奖学金 · 北京市政府奖学金 · 广东省政府来粤奖学金 · 「留学北理」奖学金",
+    "eyebrow_zh": "北京 · 1940 年延安 · 211 · 985 · 世界一流大学 A 类 · 工业和信息化部直属 / 中关村·良乡·珠海 3 个校区 · 23 个专业学院 · 77 个本科专业 / 2027 国际学生本科 · 4 年 · 2027-06-01 截止 · apply.isc.bit.edu.cn / 中文授课 HSK 5 级 180 · 英文授课 IELTS 6.0 / TOEFL 85 / Duolingo 110 / 全体申请人 CSCA（数学 + 物理 / 物理或化学 / 数学） / 年龄 18~25 周岁 · 高中毕业以上 · 148 国 5,000 余名国际学生 / 学费 中文 23,000 · 英文 30,000 · 珠海 2+2 中俄 57,000 元/年 · 报名费 600 元 / 奖学金：中国政府奖学金 · 北京市政府奖学金 · 广东省政府来粤奖学金 · 「留学北理」奖学金",
     "eyebrow_en": "BEIJING · YAN'AN 1940 · 211 · 985 · WORLD-CLASS UNIVERSITY A · UNDER THE MINISTRY OF INDUSTRY AND INFORMATION TECHNOLOGY / THREE CAMPUSES: ZHONGGUANCUN, LIANGXIANG AND ZHUHAI · 23 SCHOOLS · 77 UNDERGRADUATE PROGRAMMES / 2027 INTERNATIONAL BACHELOR'S · FOUR YEARS · CLOSES 1 JUNE 2027 · apply.isc.bit.edu.cn / HSK 5 (180) CHINESE-TAUGHT · IELTS 6.0 / TOEFL 85 / DUOLINGO 110 ENGLISH-TAUGHT / CSCA FOR EVERY APPLICANT (MATHS PLUS PHYSICS, PHYSICS OR CHEMISTRY, OR MATHS) / AGE 18-25 · SENIOR HIGH SCHOOL OR ABOVE · 5,000 INTERNATIONAL STUDENTS FROM 148 COUNTRIES / TUITION 23,000 CHINESE-TAUGHT · 30,000 ENGLISH-TAUGHT · 57,000 ZHUHAI 2+2 CHINA-RUSSIA DOUBLE DEGREE · APPLICATION FEE 600 RMB / SCHOLARSHIPS: CHINESE GOVERNMENT · BEIJING MUNICIPAL · GUANGDONG PROVINCIAL · STUDY IN BIT",
     "h1_zh": "北京理工大学 2027 年国际学生本科",
     "h1_en": "Beijing Institute of Technology 2027 international bachelor's programmes",
@@ -637,7 +637,7 @@ PAGES = [
         {"url": "https://isc.bit.edu.cn/aboutbit/faq/70fe36ccf5f64defb9ecda409efd2b71.htm", "label_zh": "北京理工大学留学生中心 — How to apply for 2027 BIT Undergraduate Program", "label_en": "BIT Office of International Students — How to apply for the 2027 BIT Undergraduate Program"},
         {"url": "https://isc.bit.edu.cn/eventsnotices/969805853df048bfa3c500f1eccbfa4f.htm", "label_zh": "北京理工大学留学生中心 — 2027 Study in BIT Program Introduction（2026-10-14）", "label_en": "BIT Office of International Students — 2027 Study in BIT Program Introduction (14 October 2026)"},
         {"url": "https://gsc.bitzh.edu.cn/zjbl/zsjz/7945bd7f0fa046d99c35bba1ce5e4f61.htm", "label_zh": "北京理工大学（珠海）留学生中心 — 2027 国际学生（本科生）项目介绍（2026-11-11）", "label_en": "BIT Zhuhai International Students Centre — 2027 BIT Undergraduate Programs (11 November 2026)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1043", "label_zh": "다음 카페 요강 글 (Oul3/1043)", "label_en": "Cafe post (Oul3/1043)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/295", "label_zh": "다음 카페 요강 글 (V6Iw/295)", "label_en": "Cafe post (V6Iw/295)", "kind": "cafe"},
     ],
 },
 

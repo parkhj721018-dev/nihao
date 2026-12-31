@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 2026-12-13 17시 동기화분 (본과 3편)
 
-- 山东大学 2027 本科 — 카페 Oul3/957 (2026. 12. 13 15:46 공개)
+- 山东大学 2027 本科 — 카페 V6Iw/292 (2026. 12. 31 09:50 공개·2027-2028 학년도 재발행분. 원글 Oul3/957)
 - 南京师范大学 2027 本科 — 카페 Oul3/956 (15:44)
 - 东华大学 2027 本科 — 카페 Oul3/955 (13:23) → 12-18 11:51 재발행 Oul3/1005로 링크 교체(값 변화 없음; 재발행 글의 전공 합계 51은 페이지 PDF 집계 52와 차이)
 
@@ -35,8 +35,8 @@ PAGES = [
     "slug": "sdu-undergrad",
     "cat": "undergrad",
     "order": 42,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/957",
-    "checked": "2026. 12. 13",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/292",
+    "checked": "2026. 12. 13 / 12. 31",
     "title_zh": "山东大学 2027 本科（17 个专业 · CSC B 类 2 月 6 日 · 自费 5 月 31 日 · 学费 1.8 万元起）",
     "title_en": "Shandong University 2027 bachelor's (17 majors, CSC Type B on 6 February, self-funded to 31 May, tuition from 18,000 RMB)",
     "crumb_zh": "山东大学 本科",
@@ -59,7 +59,7 @@ PAGES = [
         ("招生专业", "**17 个** · 中文授课 **14** · 英文授课 **3**（临床医学 6 年·口腔医学 5 年·英语 4 年）· **只能选 1 个**"),
         ("截止日", "自费 **2027. 05. 31** · CSC B 类 **2027. 02. 06** · 国际中文教师 **05. 15** · 济南友城 **03. 01** · 山大优秀 **04. 01**"),
         ("语言", "中文授课 **HSK 五级 180**（汉语国际教育 HSK 四级 210）· 英文授课 **IELTS 6.0 / TOEFL 80**（DI C296）"),
-        ("CSCA", "**全员必考** · 科目按学校公布的专业对照表 · 中文授课中文卷、英文授课英文卷"),
+        ("CSCA", "**全员必考** · 文科类 文科中文 + 数学 · 理工类 理科中文 + 数学 + 物理 · 医学类（中文授课）理科中文 + 数学 + 化学 · 英文授课 临床·口腔 数学 + 化学 / 英语 数学"),
         ("学费（元/年）", "人文社科·经济·管理 **18,000** · 理工 **21,000** · 医学（临床除外）**25,000** · 艺术·体育 **29,000** · 英文临床 **45,000** · 英文口腔 **32,000** · 英文英语 **26,000**"),
         ("其他费用", "报名费 **400 元**（收到预录取邮件后缴纳）· 住宿 **23~45 元/人/天** · 保险按学校指定平台（lxbx.net）"),
         ("材料", "**12 种**：护照（2028. 03. 01 以后有效）、公证高中毕业证、高中成绩单、CSCA 成绩、自我介绍、语言成绩、体格检查表、无犯罪记录证明、5 万元存款证明等"),
@@ -72,7 +72,7 @@ PAGES = [
         ("Majors", "**17**: **14** in Chinese and **3** in English (clinical medicine six years, stomatology five, English four) · **one choice only**"),
         ("Deadlines", "Self-funded **31 May 2027** · CSC Type B **6 February 2027** · International Chinese Language Teachers **15 May** · Jinan sister-city **1 March** · SDU outstanding student **1 April**"),
         ("Language", "**HSK level 5 at 180** for Chinese-taught (HSK level 4 at 210 for international Chinese language education) · **IELTS 6.0 or TOEFL 80** (DI code C296) for English-taught"),
-        ("CSCA", "**Required of all**; subjects follow the university's major-by-major table, on the Chinese paper for Chinese-taught and the English paper for English-taught"),
+        ("CSCA", "**Required of all**: arts majors take arts Chinese plus mathematics, science and engineering take science Chinese plus mathematics and physics, medical majors (Chinese-taught) take science Chinese plus mathematics and chemistry, and in English-taught tracks clinical medicine and stomatology take mathematics and chemistry while English takes mathematics"),
         ("Tuition (RMB/year)", "Humanities, social sciences, economics, management **18,000** · science and engineering **21,000** · medicine except clinical **25,000** · arts and sport **29,000** · clinical medicine in English **45,000** · stomatology in English **32,000** · English in English **26,000**"),
         ("Other costs", "Application **400 RMB**, paid after the pre-admission email · housing **23-45 RMB per person per day** · insurance through the university's platform (lxbx.net)"),
         ("Documents", "**Twelve**: passport valid beyond 1 March 2028, notarised high school diploma, transcripts, CSCA result, personal statement, language certificate, physical examination form, police record certificate, a bank statement of 50,000 RMB or more"),
@@ -294,8 +294,8 @@ PAGES = [
         ]},
     ],
     "sources": [
-        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/Oul3/957",
-         "label_zh": "韩语原版简章 — 山东大学 2027 本科", "label_en": "Korean original — Shandong University 2027 bachelor's"},
+        {"kind": "cafe", "url": "https://cafe.daum.net/nihaoabroad/V6Iw/292",
+         "label_zh": "다음 카페 요강 글 (V6Iw/292)", "label_en": "Cafe post (V6Iw/292)"},
         {"kind": "official", "url": "https://istudy.sdu.edu.cn/info/1282/4053.htm",
          "label_zh": "山东大学 2027 年国际学生（本科）招生简章", "label_en": "Shandong University 2027 international undergraduate admission guide"},
         {"kind": "official", "url": "https://istudy.sdu.edu.cn/__local/F/8A/BE/810F91A1E26B6DEACE2D4934C07_4FDED3CD_117ED.pdf",
