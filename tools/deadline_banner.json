@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31b",
- "updated": "2026-12-31 07:30",
+ "version": "2026-12-31c",
+ "updated": "2026-12-31 09:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -516,6 +516,14 @@
    "en": "Harbin Engineering University CSC High-Level"
   },
   {
+   "date": "2027-01-31",
+   "slug": "buct-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/289",
+   "ko": "베이징화공대 2027 중국어 연수",
+   "zh": "北京化工大学 2027 年汉语项目",
+   "en": "BUCT 2027 Chinese Language Programme"
+  },
+  {
    "date": "2027-02-01",
    "slug": "shou-csc-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/108",
@@ -714,6 +722,14 @@
    "ko": "호남사범대 CSC 고수평",
    "zh": "湖南师范大学 CSC 高水平",
    "en": "Hunan Normal University CSC High-Level"
+  },
+  {
+   "date": "2027-02-21",
+   "slug": "bsu-csc-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/290",
+   "ko": "북경체육대 2027 CSC 고수평",
+   "zh": "北京体育大学 2027 年 CSC 高水平",
+   "en": "Beijing Sport University 2027 CSC High-Level Graduate"
   },
   {
    "date": "2027-02-22",
@@ -1356,6 +1372,14 @@
    "en": "Shanghai University of TCM Graduate"
   },
   {
+   "date": "2027-05-15",
+   "slug": "zju-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/291",
+   "ko": "절강대 2027 중국어 연수",
+   "zh": "浙江大学 2027 年汉语言进修",
+   "en": "Zhejiang University 2027 Chinese Language Programme"
+  },
+  {
    "date": "2027-05-20",
    "slug": "hqu-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/196",
@@ -1866,6 +1890,14 @@
    "ko": "지린대 2027 학부",
    "zh": "吉林大学 2027 本科",
    "en": "Jilin University 2027 undergraduate"
+  },
+  {
+   "date": "2027-06-30",
+   "slug": "ustb-language-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/288",
+   "ko": "북경과기대 2027 중국어 연수·예과",
+   "zh": "北京科技大学 2027 年汉语进修·预科",
+   "en": "USTB 2027 Chinese Language Training and Foundation"
   },
   {
    "date": "2027-07-01",
