@@ -140,8 +140,8 @@ PAGES = [
     "slug": "nju-grad-2027",
     "cat": "grad",
     "order": 75,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul2/857",
-    "checked": "2026. 12. 17",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/299",
+    "checked": "2026. 12. 17 / 12. 31",
     "title_zh": "南京大学 2027 硕士·博士（自费）— 3 月 1 日至 5 月 20 日，文科 HSK 5 级",
     "title_en": "Nanjing University 2027 master's and doctoral (self-funded) — 1 March to 20 May, HSK 5 for humanities",
     "crumb_zh": "南京大学 研究生（2027）",
@@ -242,7 +242,7 @@ PAGES = [
     ],
     "sources": [
         {"url": "https://nju.17gz.org/", "label_zh": "南京大学 外国留学生在线申请系统", "label_en": "Nanjing University online application for international students"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul2/857", "label_zh": "다음 카페 요강 글 (Oul2/857)", "label_en": "Cafe post (Oul2/857)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/299", "label_zh": "다음 카페 요강 글 (V6Iw/299)", "label_en": "Cafe post (V6Iw/299)", "kind": "cafe"},
     ],
 },
 

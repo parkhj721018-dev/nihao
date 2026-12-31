@@ -1007,8 +1007,8 @@ ZJU_LANG = {
                 ["初级（1~3 级）", "精读·会话·听力·阅读等", "汉字知识·中国故事阅读·中国传统舞蹈·八段锦等"],
                 ["中级（4~5 级）", "精读·会话·听力·阅读·作文等", "中国城市·中国围棋·趣味汉语·书法欣赏与体验·歌学汉语·中国传统舞蹈·趣味体育等"],
                 ["高级（6~7 级）", "精读·会话·听力·阅读·作文等", "中国数字经济·认识当代中国·中国神话传说等"],
-                ["备注", "选修课每学期实际开课科目可能有变动", ""],
             ]),
+            _n("选修课每学期实际开课科目可能有变动。"),
         ]},
         {"id": "cost", "label": "COST", "h": "学费 9,000 元/学期 · 申请费 400 元（不退）· 保险费 400 元/学期 · 宿舍费另计", "body": [
             _p("**学费 9,000 元/学期。申请费 400 元不论录取与否均不退还，保险费 400 元/学期。** 宿舍费不含在学费内需另缴，具体在国际教育学院网站「在校住宿信息」中说明。"),
@@ -1113,8 +1113,8 @@ ZJU_LANG = {
                 ["Elementary (1–3)", "Intensive reading · conversation · listening · reading", "Chinese characters · Chinese story reading · traditional Chinese dance · baduanjin"],
                 ["Intermediate (4–5)", "Intensive reading · conversation · listening · reading · composition", "Chinese cities · Chinese go · fun Chinese · calligraphy appreciation · learning Chinese through songs · traditional Chinese dance · fun sports"],
                 ["Advanced (6–7)", "Intensive reading · conversation · listening · reading · composition", "China digital economy · understanding modern China · Chinese myths and legends"],
-                ["Note", "Electives actually offered vary from semester to semester", ""],
             ]),
+            _n("Electives actually offered vary from semester to semester."),
         ]},
         {"id": "cost", "label": "COST", "h": "Tuition 9,000 RMB a semester · application fee 400 RMB (non-refundable) · insurance 400 RMB a semester · accommodation extra", "body": [
             _p("**Tuition is 9,000 RMB a semester. The 400 RMB application fee is non-refundable whether admitted or not, and insurance is 400 RMB a semester.** Accommodation is NOT included in tuition and is paid separately; details are on the college site under accommodation."),

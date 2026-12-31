@@ -21,8 +21,8 @@ PAGES = [
     "slug": "nankai-undergrad-2027",
     "cat": "undergrad",
     "order": 79,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1011",
-    "checked": "2026. 12. 19",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/298",
+    "checked": "2026. 12. 19 / 12. 31",
     "title_zh": "南开大学 2027 国际学生本科 — 45 个专业全中文授课，6 月 4 日截止，HSK 4 级 180",
     "title_en": "Nankai University 2027 international bachelor's — 45 Chinese-taught majors, closes 4 June, HSK 4 at 180",
     "crumb_zh": "南开大学 本科（2027）",
@@ -151,7 +151,7 @@ PAGES = [
     ],
     "sources": [
         {"url": "https://sie.nankai.edu.cn/info/1097/1162.htm", "label_zh": "南开大学国际教育学院 — 2027 年南开大学国际本科生招生简章", "label_en": "Nankai University College of International Education — 2027 international bachelor's guide"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1011", "label_zh": "다음 카페 요강 글 (Oul3/1011)", "label_en": "Cafe post (Oul3/1011)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/298", "label_zh": "다음 카페 요강 글 (V6Iw/298)", "label_en": "Cafe post (V6Iw/298)", "kind": "cafe"},
     ],
 },
 

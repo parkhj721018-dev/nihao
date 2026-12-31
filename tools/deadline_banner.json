@@ -1,6 +1,6 @@
 {
- "version": "2026-12-31d",
- "updated": "2026-12-31 13:00",
+ "version": "2026-12-31e",
+ "updated": "2026-12-31 17:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -262,7 +262,7 @@
   {
    "date": "2027-01-09",
    "slug": "bit-zhuhai-language-2027",
-   "url": "https://cafe.daum.net/nihaoabroad/7jVm/164",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/297",
    "ko": "북경이공대(주하이) 2027 봄 중국어 연수",
    "zh": "北京理工大学（珠海）2027 春季汉语进修",
    "en": "BIT Zhuhai 2027 spring Chinese language"
@@ -1250,6 +1250,14 @@
    "ko": "복단대 경제학원 전공석사",
    "zh": "复旦大学 经济学院 专业硕士",
    "en": "Fudan School of Economics master's"
+  },
+  {
+   "date": "2027-03-31",
+   "slug": "ruc-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/301",
+   "ko": "인민대 2027 학부",
+   "zh": "中国人民大学 2027 本科",
+   "en": "Renmin University 2027 bachelor's"
   },
   {
    "date": "2027-04-01",
