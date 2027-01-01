@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """요강 상세 페이지 콘텐츠 — 2026-12-22 02:30 야간 동기화분 (학부 1편)
 
-- 西南大学 2027-2028 国际学生本科 — 카페 Oul3/1039 (12-21 23:49 공개 발행)
+- 西南大学 2027-2028 国际学生本科 — 카페 Oul3/1039 (12-21 23:49 공개 발행) → 같은 요강 재발행 V6Iw/306 (12-31 공개) 링크 교체·신실크로드 장학금 보강 (2027-01-01 09:00)
 
 근거(직접 확인)
   西南大学国际学院 — 本科生 Bachelor Programs (2027-2028 招生简章)
@@ -22,8 +22,8 @@ PAGES = [
     "slug": "swu-undergrad-2027",
     "cat": "undergrad",
     "order": 98,
-    "ko_url": "https://cafe.daum.net/nihaoabroad/Oul3/1039",
-    "checked": "2026. 12. 22",
+    "ko_url": "https://cafe.daum.net/nihaoabroad/V6Iw/306",
+    "checked": "2026. 12. 22 / 2027. 01. 01",
     "title_zh": "西南大学 2027-2028 国际学生本科 — 中文 49·英文 4 个专业，6 月 15 日截止，学费 1.8 万元起",
     "title_en": "Southwest University 2027-2028 international bachelor's — 49 Chinese-taught and 4 English-taught majors, closes 15 June, tuition from 18,000 RMB",
     "crumb_zh": "西南大学 本科（2027-2028）",
@@ -158,6 +158,7 @@ PAGES = [
                 ["**中国政府奖学金 A 类**", "由中国驻当地大使馆或指定机构确定"],
                 ["**西南大学校长奖学金**", "详见学校招生页面"],
             ]}),
+            ("p", "**新丝路奖学金**资助本科 4 年，每年 **13,200 元**，按 10 个月发放生活费；学费、住宿费和保险费由本人承担。申请资格：非中国籍、身体健康，**本科申请人 25 周岁以下**、高中毕业，提交 **CSCA 成绩**，GPA 3.0/4.0 以上（百分制 80 分以上），且未享受其他中国政府奖学金。每年 5 月按上一学年成绩年审，决定下一年是否继续发放。"),
             ("note", "自费申请截止 6 月 15 日；奖学金日程与自费不同，须提前准备。学校招生页面仅列奖学金类别与通道。"),
         ]},
     ],
@@ -251,6 +252,7 @@ PAGES = [
                 ["**CSC Type A**", "set by the Chinese Embassy or an assigned institution"],
                 ["**SWU President Scholarship**", "see the university's admissions page"],
             ]}),
+            ("p", "The **New Silk Road Scholarship** covers **four years of bachelor's study** with **13,200 RMB a year**, paid as a living allowance over ten months; tuition, dormitory and insurance are paid by the student. Eligibility: non-Chinese nationality and good health, **bachelor's applicants aged 25 or under** with a high school diploma, a **CSCA result**, a GPA of at least 3.0 out of 4.0 (80 out of 100), and no other Chinese government scholarship. It is reviewed each May on the previous year's results to decide whether it continues."),
             ("note", "The self-sponsored deadline is 15 June; scholarship dates differ and need earlier preparation. The admissions page lists scholarship categories and application channels."),
         ]},
     ],
@@ -258,7 +260,7 @@ PAGES = [
         {"url": "https://gjxy.swu.edu.cn/zsxx/bks.htm", "label_zh": "西南大学国际学院 — 本科生 Bachelor Programs（2027-2028 招生简章）", "label_en": "Southwest University International College — Bachelor Programs (2027-2028 admissions guide)"},
         {"url": "https://gjxy.swu.edu.cn/info/1003/5363.htm", "label_zh": "西南大学国际学院 — 2027 年秋季学期国际学生招生通告（2026-11-06）", "label_en": "Southwest University International College — Notice on International Students for Fall 2027 In-Take (6 November 2026)"},
         {"url": "https://www.swu.edu.cn/xxgk/xxjj.htm", "label_zh": "西南大学 — 学校简介（1906 年·教育部直属·211·双一流·3 个校区）", "label_en": "Southwest University — university profile (founded 1906, Ministry of Education, 211, Double First-Class, three campuses)"},
-        {"url": "https://cafe.daum.net/nihaoabroad/Oul3/1039", "label_zh": "다음 카페 요강 글 (Oul3/1039)", "label_en": "Cafe post (Oul3/1039)", "kind": "cafe"},
+        {"url": "https://cafe.daum.net/nihaoabroad/V6Iw/306", "label_zh": "다음 카페 요강 글 (V6Iw/306)", "label_en": "Cafe post (V6Iw/306)", "kind": "cafe"},
     ],
 },
 
