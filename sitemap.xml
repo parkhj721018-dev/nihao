@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nihaouhak.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/"/>
@@ -382,6 +382,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buaa-language-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buaa-language-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buaa-language-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/buaa-undergrad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buaa-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buaa-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buaa-undergrad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/buaa.html</loc>
@@ -1467,6 +1476,24 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-grad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/gzucm-silkroad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-silkroad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-silkroad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-silkroad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/en/guide/gzucm-undergrad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-undergrad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/hactcm-csc-2027.html</loc>
@@ -3259,7 +3286,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/shsmu-grad-2027.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shsmu-grad-2027.html"/>
@@ -3640,7 +3667,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/en/guide/swu-undergrad-2027.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swu-undergrad-2027.html"/>
@@ -4965,7 +4992,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/"/>
@@ -4975,7 +5002,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://nihaouhak.com/guide/"/>
@@ -5334,6 +5361,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buaa-language-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buaa-language-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buaa-language-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/buaa-undergrad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/buaa-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/buaa-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/buaa-undergrad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/buaa.html</loc>
@@ -6419,6 +6455,24 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-grad-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-grad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/gzucm-silkroad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-silkroad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-silkroad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-silkroad-2027.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/gzucm-undergrad-2027.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/gzucm-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/gzucm-undergrad-2027.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/gzucm-undergrad-2027.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/hactcm-csc-2027.html</loc>
@@ -8211,7 +8265,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/shsmu-grad-2027.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/shsmu-grad-2027.html"/>
@@ -8592,7 +8646,7 @@
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/swu-undergrad-2027.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/swu-undergrad-2027.html"/>

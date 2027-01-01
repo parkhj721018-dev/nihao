@@ -1,6 +1,6 @@
 {
- "version": "2027-01-01a",
- "updated": "2027-01-01 09:00",
+ "version": "2027-01-01b",
+ "updated": "2027-01-01 13:00",
  "max": 8,
  "source": "work/중국-유학-일정-캘린더.md + 홈페이지 daybar 기준 (2026-12-20)",
  "labels": {
@@ -1292,6 +1292,14 @@
    "en": "Huaqiao University Graduate"
   },
   {
+   "date": "2027-05-21",
+   "slug": "gzucm-silkroad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/309",
+   "ko": "광주중의약대 2027 실크로드 장학금",
+   "zh": "广州中医药大学 2027 丝绸之路奖学金",
+   "en": "GZUCM 2027 Silk Road Scholarship"
+  },
+  {
    "date": "2027-05-30",
    "slug": "zjut-grad-2027",
    "url": "https://cafe.daum.net/nihaoabroad/V6Iw/153",
@@ -1386,6 +1394,14 @@
    "ko": "윈난농업대 대학원",
    "zh": "云南农业大学 研究生",
    "en": "Yunnan Agricultural University Graduate"
+  },
+  {
+   "date": "2027-05-30",
+   "slug": "buaa-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/310",
+   "ko": "북경항공항천대 2027 학부",
+   "zh": "北京航空航天大学 2027 本科",
+   "en": "Beihang 2027 bachelor's"
   },
   {
    "date": "2027-05-31",
@@ -1490,6 +1506,14 @@
    "ko": "중국지질대(무한) 대학원",
    "zh": "中国地质大学（武汉） 研究生",
    "en": "CUG Wuhan Graduate"
+  },
+  {
+   "date": "2027-06-01",
+   "slug": "gzucm-undergrad-2027",
+   "url": "https://cafe.daum.net/nihaoabroad/V6Iw/308",
+   "ko": "광주중의약대 2027 학부",
+   "zh": "广州中医药大学 2027 本科",
+   "en": "GZUCM 2027 bachelor's"
   },
   {
    "date": "2027-06-06",
