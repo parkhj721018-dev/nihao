@@ -4082,6 +4082,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ujs-undergrad.html"/>
   </url>
   <url>
+    <loc>https://nihaouhak.com/en/guide/undergrad-2027-overview.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/undergrad-2027-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/undergrad-2027-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/undergrad-2027-overview.html"/>
+  </url>
+  <url>
     <loc>https://nihaouhak.com/en/guide/undergraduate.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -9068,6 +9077,15 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/ujs-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/ujs-undergrad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/ujs-undergrad.html"/>
+  </url>
+  <url>
+    <loc>https://nihaouhak.com/zh/guide/undergrad-2027-overview.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihaouhak.com/zh/guide/undergrad-2027-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihaouhak.com/en/guide/undergrad-2027-overview.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihaouhak.com/zh/guide/undergrad-2027-overview.html"/>
   </url>
   <url>
     <loc>https://nihaouhak.com/zh/guide/undergraduate.html</loc>
